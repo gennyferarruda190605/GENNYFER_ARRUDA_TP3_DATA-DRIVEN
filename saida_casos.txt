@@ -1,0 +1,81 @@
+
+----------------------------------------------------------------------
+Consulta simples
+----------------------------------------------------------------------
+
+Usuário: Qual foi o faturamento total de novembro de 2026?
+  [Ação] resumir_vendas({'mes': '2026-11'})
+  [Observação] Período 2026-11 | categoria todas: faturamento R$ 268.960,00, 1312 unidades, 12 produtos (dados simulados).
+Agente: O faturamento total de novembro de 2026 foi de **R$ 268.960,00** (dados simulados que cobrem o período de 01/01/2026 a 01/12/2026).
+
+----------------------------------------------------------------------
+Encadeamento ReAct (ranking -> estoque -> reposição)
+----------------------------------------------------------------------
+
+Usuário: Quais os 3 produtos mais vendidos em novembro por unidades? Algum deles precisa de reposição?
+  [Ação] ranking_produtos({'criterio': 'unidades', 'mes': '2026-11', 'top_n': 3})
+  [Observação] Top 3 por quantidade em 2026-11 (dados simulados):
+1. Cabo HDMI: 251 unidades
+2. Mouse Gamer: 192 unidades
+3. Hub USB-C: 155 unidades
+  [Ação] consultar_estoque({'produto': 'Cabo HDMI'})
+  [Observação] Cabo HDMI: estoque atual 200 un., mínimo 80 un., prazo de reposição 5 dias (simulado).
+  [Ação] consultar_estoque({'produto': 'Mouse Gamer'})
+  [Observação] Mouse Gamer: estoque atual 25 un., mínimo 30 un., prazo de reposição 7 dias (simulado).
+  [Ação] consultar_estoque({'produto': 'Hub USB-C'})
+  [Observação] Hub USB-C: estoque atual 90 un., mínimo 40 un., prazo de reposição 6 dias (simulado).
+Agente: **Top 3 produtos mais vendidos em novembro (por unidades)**  
+| Rank | Produto          | Unidades vendidas |
+|------|------------------|-------------------|
+| 1    | Cabo HDMI        | 251 unidades |
+| 2    | Mouse Gamer      | 192 unidades |
+| 3    | Hub USB‑C        | 155 unidades |
+
+**Verificação de estoque**
+
+| Produto          | Estoque atual | Estoque mínimo | Precisa de reposição? |
+|------------------|---------------|----------------|-----------------------|
+| Cabo HDMI        | 200 un.       | 80 un.         | **Não** |
+| Mouse Gamer      | 25 un.        | 30 un.         | **Sim** |
+| Hub USB‑C        | 90 un.        | 40 un.         | **Não** |
+
+*Os dados são simulados e cobrem o período de 01/01/2026 a 01/12/2026.*
+
+**Recomendação objetiva**  
+Recomendo iniciar a reposição do **Mouse Gamer** imediatamente, pois o estoque atual está abaixo do mínimo exigido. Isso garantirá que o produto continue disponível para atender à demanda de novembro.
+
+----------------------------------------------------------------------
+Memória conversacional
+----------------------------------------------------------------------
+
+Usuário: Qual o faturamento da categoria Áudio em outubro de 2026?
+  [Ação] resumir_vendas({'categoria': 'Áudio', 'mes': '2026-10'})
+  [Observação] Período 2026-10 | categoria Áudio: faturamento R$ 38.790,00, 170 unidades, 3 produtos (dados simulados).
+Agente: O faturamento da categoria **Áudio** em outubro de 2026 foi de **R$ 38.790,00** (170 unidades vendidas, 3 produtos).  
+> *Observação: esses valores são simulados e cobrem o período de 01/01/2026 a 01/12/2026.*
+
+Usuário: E em novembro?
+  [Ação] resumir_vendas({'categoria': 'Áudio', 'mes': '2026-11'})
+  [Observação] Período 2026-11 | categoria Áudio: faturamento R$ 49.380,00, 217 unidades, 3 produtos (dados simulados).
+Agente: Em **novembro de 2026**, a categoria **Áudio** gerou **R$ 49.380,00** de faturamento (217 unidades vendidas, 3 produtos).  
+> *Observação: esses valores são simulados e cobrem o período de 01/01/2026 a 01/12/2026.*
+
+Usuário: Qual dos dois meses foi melhor?
+Agente: O mês **melhor** foi **novembro de 2026**, com faturamento de **R$ 49.380,00** (versus R$ 38.790,00 em outubro).  
+
+**Recomendação objetiva:**  
+- Analise os fatores que impulsionaram as vendas em novembro (promoções, lançamentos, sazonalidade) e aplique estratégias semelhantes em outubro ou em outros períodos de baixa.  
+- Mantenha o estoque de produtos que tiveram maior desempenho em novembro para evitar rupturas.  
+
+> *Observação: os valores são simulados e cobrem o período de 01/01/2026 a 01/12/2026.*
+
+----------------------------------------------------------------------
+Tratamento de erro (produto inexistente)
+----------------------------------------------------------------------
+
+Usuário: Quanto tenho em estoque de geladeira?
+  [Ação] consultar_estoque({'produto': 'geladeira'})
+  [Observação] Produto 'geladeira' não encontrado no estoque.
+Agente: Desculpe, mas não encontrei nenhum produto chamado **geladeira** no nosso estoque simulado (dados disponíveis de 01/01/2026 a 01/12/2026).  
+
+Pode ser que o nome esteja incompleto ou que o item não esteja cadastrado na loja. Se você tiver outra descrição ou quiser verificar produtos relacionados (por exemplo, “geladeira” em um nome mais longo ou “geladeira” dentro de uma categoria específica), me avise que eu faço a busca novamente.

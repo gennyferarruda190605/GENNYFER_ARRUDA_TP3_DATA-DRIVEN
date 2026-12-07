@@ -1,0 +1,3801 @@
+data,produto,categoria,quantidade,preco_unitario
+2026-01-01,Teclado Mecânico,Periféricos,3,320.0
+2026-01-01,Mouse Gamer,Periféricos,5,150.0
+2026-01-01,Webcam Full HD,Periféricos,1,280.0
+2026-01-01,Headset USB,Áudio,3,210.0
+2026-01-01,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-01-01,Monitor 24 pol,Monitores,1,980.0
+2026-01-01,Monitor 27 pol,Monitores,1,1450.0
+2026-01-01,Hub USB-C,Acessórios,4,120.0
+2026-01-01,Cabo HDMI,Acessórios,6,35.0
+2026-01-01,Mousepad Grande,Acessórios,4,60.0
+2026-01-01,Suporte para Notebook,Acessórios,3,95.0
+2026-01-02,Teclado Mecânico,Periféricos,4,320.0
+2026-01-02,Mouse Gamer,Periféricos,5,150.0
+2026-01-02,Webcam Full HD,Periféricos,1,280.0
+2026-01-02,Headset USB,Áudio,1,210.0
+2026-01-02,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-01-02,Microfone Condensador,Áudio,1,390.0
+2026-01-02,Monitor 24 pol,Monitores,1,980.0
+2026-01-02,Monitor 27 pol,Monitores,1,1450.0
+2026-01-02,Hub USB-C,Acessórios,5,120.0
+2026-01-02,Cabo HDMI,Acessórios,3,35.0
+2026-01-02,Mousepad Grande,Acessórios,3,60.0
+2026-01-02,Suporte para Notebook,Acessórios,3,95.0
+2026-01-03,Teclado Mecânico,Periféricos,4,320.0
+2026-01-03,Mouse Gamer,Periféricos,5,150.0
+2026-01-03,Webcam Full HD,Periféricos,2,280.0
+2026-01-03,Headset USB,Áudio,3,210.0
+2026-01-03,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-01-03,Monitor 24 pol,Monitores,1,980.0
+2026-01-03,Cabo HDMI,Acessórios,5,35.0
+2026-01-03,Mousepad Grande,Acessórios,2,60.0
+2026-01-03,Suporte para Notebook,Acessórios,3,95.0
+2026-01-04,Teclado Mecânico,Periféricos,4,320.0
+2026-01-04,Mouse Gamer,Periféricos,3,150.0
+2026-01-04,Webcam Full HD,Periféricos,2,280.0
+2026-01-04,Headset USB,Áudio,1,210.0
+2026-01-04,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-01-04,Microfone Condensador,Áudio,1,390.0
+2026-01-04,Monitor 24 pol,Monitores,1,980.0
+2026-01-04,Monitor 27 pol,Monitores,1,1450.0
+2026-01-04,Hub USB-C,Acessórios,5,120.0
+2026-01-04,Cabo HDMI,Acessórios,7,35.0
+2026-01-04,Mousepad Grande,Acessórios,4,60.0
+2026-01-04,Suporte para Notebook,Acessórios,3,95.0
+2026-01-05,Teclado Mecânico,Periféricos,2,320.0
+2026-01-05,Mouse Gamer,Periféricos,4,150.0
+2026-01-05,Webcam Full HD,Periféricos,1,280.0
+2026-01-05,Headset USB,Áudio,3,210.0
+2026-01-05,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-01-05,Microfone Condensador,Áudio,2,390.0
+2026-01-05,Monitor 24 pol,Monitores,1,980.0
+2026-01-05,Hub USB-C,Acessórios,5,120.0
+2026-01-05,Cabo HDMI,Acessórios,9,35.0
+2026-01-05,Mousepad Grande,Acessórios,4,60.0
+2026-01-05,Suporte para Notebook,Acessórios,3,95.0
+2026-01-06,Teclado Mecânico,Periféricos,5,320.0
+2026-01-06,Mouse Gamer,Periféricos,5,150.0
+2026-01-06,Webcam Full HD,Periféricos,1,280.0
+2026-01-06,Headset USB,Áudio,2,210.0
+2026-01-06,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-01-06,Monitor 24 pol,Monitores,1,980.0
+2026-01-06,Monitor 27 pol,Monitores,1,1450.0
+2026-01-06,Hub USB-C,Acessórios,3,120.0
+2026-01-06,Cabo HDMI,Acessórios,8,35.0
+2026-01-06,Mousepad Grande,Acessórios,4,60.0
+2026-01-06,Suporte para Notebook,Acessórios,4,95.0
+2026-01-07,Teclado Mecânico,Periféricos,4,320.0
+2026-01-07,Mouse Gamer,Periféricos,4,150.0
+2026-01-07,Webcam Full HD,Periféricos,1,280.0
+2026-01-07,Headset USB,Áudio,2,210.0
+2026-01-07,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-01-07,Microfone Condensador,Áudio,1,390.0
+2026-01-07,Monitor 24 pol,Monitores,1,980.0
+2026-01-07,Monitor 27 pol,Monitores,1,1450.0
+2026-01-07,Hub USB-C,Acessórios,3,120.0
+2026-01-07,Cabo HDMI,Acessórios,5,35.0
+2026-01-07,Mousepad Grande,Acessórios,1,60.0
+2026-01-07,Suporte para Notebook,Acessórios,1,95.0
+2026-01-08,Teclado Mecânico,Periféricos,2,320.0
+2026-01-08,Mouse Gamer,Periféricos,6,150.0
+2026-01-08,Webcam Full HD,Periféricos,2,280.0
+2026-01-08,Headset USB,Áudio,2,210.0
+2026-01-08,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-01-08,Microfone Condensador,Áudio,1,390.0
+2026-01-08,Monitor 24 pol,Monitores,2,980.0
+2026-01-08,Monitor 27 pol,Monitores,1,1450.0
+2026-01-08,Hub USB-C,Acessórios,4,120.0
+2026-01-08,Cabo HDMI,Acessórios,4,35.0
+2026-01-08,Mousepad Grande,Acessórios,5,60.0
+2026-01-08,Suporte para Notebook,Acessórios,3,95.0
+2026-01-09,Teclado Mecânico,Periféricos,4,320.0
+2026-01-09,Mouse Gamer,Periféricos,5,150.0
+2026-01-09,Webcam Full HD,Periféricos,3,280.0
+2026-01-09,Headset USB,Áudio,2,210.0
+2026-01-09,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-01-09,Microfone Condensador,Áudio,1,390.0
+2026-01-09,Monitor 24 pol,Monitores,1,980.0
+2026-01-09,Hub USB-C,Acessórios,4,120.0
+2026-01-09,Cabo HDMI,Acessórios,9,35.0
+2026-01-09,Mousepad Grande,Acessórios,5,60.0
+2026-01-09,Suporte para Notebook,Acessórios,3,95.0
+2026-01-10,Mouse Gamer,Periféricos,6,150.0
+2026-01-10,Webcam Full HD,Periféricos,2,280.0
+2026-01-10,Headset USB,Áudio,2,210.0
+2026-01-10,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-01-10,Microfone Condensador,Áudio,1,390.0
+2026-01-10,Monitor 24 pol,Monitores,2,980.0
+2026-01-10,Hub USB-C,Acessórios,3,120.0
+2026-01-10,Cabo HDMI,Acessórios,9,35.0
+2026-01-10,Mousepad Grande,Acessórios,3,60.0
+2026-01-10,Suporte para Notebook,Acessórios,2,95.0
+2026-01-11,Teclado Mecânico,Periféricos,3,320.0
+2026-01-11,Mouse Gamer,Periféricos,3,150.0
+2026-01-11,Webcam Full HD,Periféricos,2,280.0
+2026-01-11,Headset USB,Áudio,1,210.0
+2026-01-11,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-01-11,Microfone Condensador,Áudio,1,390.0
+2026-01-11,Monitor 24 pol,Monitores,2,980.0
+2026-01-11,Monitor 27 pol,Monitores,1,1450.0
+2026-01-11,Hub USB-C,Acessórios,6,120.0
+2026-01-11,Cabo HDMI,Acessórios,3,35.0
+2026-01-11,Mousepad Grande,Acessórios,3,60.0
+2026-01-11,Suporte para Notebook,Acessórios,2,95.0
+2026-01-12,Teclado Mecânico,Periféricos,5,320.0
+2026-01-12,Mouse Gamer,Periféricos,2,150.0
+2026-01-12,Webcam Full HD,Periféricos,2,280.0
+2026-01-12,Headset USB,Áudio,3,210.0
+2026-01-12,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-01-12,Microfone Condensador,Áudio,1,390.0
+2026-01-12,Monitor 24 pol,Monitores,1,980.0
+2026-01-12,Monitor 27 pol,Monitores,1,1450.0
+2026-01-12,Hub USB-C,Acessórios,2,120.0
+2026-01-12,Cabo HDMI,Acessórios,6,35.0
+2026-01-12,Mousepad Grande,Acessórios,3,60.0
+2026-01-12,Suporte para Notebook,Acessórios,4,95.0
+2026-01-13,Teclado Mecânico,Periféricos,2,320.0
+2026-01-13,Mouse Gamer,Periféricos,6,150.0
+2026-01-13,Webcam Full HD,Periféricos,1,280.0
+2026-01-13,Headset USB,Áudio,2,210.0
+2026-01-13,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-01-13,Microfone Condensador,Áudio,1,390.0
+2026-01-13,Monitor 24 pol,Monitores,2,980.0
+2026-01-13,Monitor 27 pol,Monitores,1,1450.0
+2026-01-13,Hub USB-C,Acessórios,2,120.0
+2026-01-13,Cabo HDMI,Acessórios,7,35.0
+2026-01-13,Mousepad Grande,Acessórios,4,60.0
+2026-01-13,Suporte para Notebook,Acessórios,3,95.0
+2026-01-14,Teclado Mecânico,Periféricos,2,320.0
+2026-01-14,Mouse Gamer,Periféricos,7,150.0
+2026-01-14,Webcam Full HD,Periféricos,2,280.0
+2026-01-14,Headset USB,Áudio,3,210.0
+2026-01-14,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-01-14,Microfone Condensador,Áudio,1,390.0
+2026-01-14,Monitor 24 pol,Monitores,1,980.0
+2026-01-14,Monitor 27 pol,Monitores,1,1450.0
+2026-01-14,Hub USB-C,Acessórios,4,120.0
+2026-01-14,Cabo HDMI,Acessórios,5,35.0
+2026-01-14,Mousepad Grande,Acessórios,4,60.0
+2026-01-14,Suporte para Notebook,Acessórios,4,95.0
+2026-01-15,Teclado Mecânico,Periféricos,3,320.0
+2026-01-15,Mouse Gamer,Periféricos,6,150.0
+2026-01-15,Webcam Full HD,Periféricos,2,280.0
+2026-01-15,Headset USB,Áudio,2,210.0
+2026-01-15,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-01-15,Microfone Condensador,Áudio,1,390.0
+2026-01-15,Monitor 24 pol,Monitores,1,980.0
+2026-01-15,Monitor 27 pol,Monitores,1,1450.0
+2026-01-15,Hub USB-C,Acessórios,5,120.0
+2026-01-15,Cabo HDMI,Acessórios,7,35.0
+2026-01-15,Mousepad Grande,Acessórios,2,60.0
+2026-01-15,Suporte para Notebook,Acessórios,3,95.0
+2026-01-16,Teclado Mecânico,Periféricos,3,320.0
+2026-01-16,Mouse Gamer,Periféricos,2,150.0
+2026-01-16,Webcam Full HD,Periféricos,2,280.0
+2026-01-16,Headset USB,Áudio,2,210.0
+2026-01-16,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-01-16,Microfone Condensador,Áudio,1,390.0
+2026-01-16,Monitor 24 pol,Monitores,1,980.0
+2026-01-16,Monitor 27 pol,Monitores,1,1450.0
+2026-01-16,Hub USB-C,Acessórios,5,120.0
+2026-01-16,Cabo HDMI,Acessórios,8,35.0
+2026-01-16,Mousepad Grande,Acessórios,3,60.0
+2026-01-16,Suporte para Notebook,Acessórios,3,95.0
+2026-01-17,Teclado Mecânico,Periféricos,3,320.0
+2026-01-17,Mouse Gamer,Periféricos,10,150.0
+2026-01-17,Headset USB,Áudio,3,210.0
+2026-01-17,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-01-17,Microfone Condensador,Áudio,1,390.0
+2026-01-17,Monitor 24 pol,Monitores,2,980.0
+2026-01-17,Monitor 27 pol,Monitores,1,1450.0
+2026-01-17,Hub USB-C,Acessórios,8,120.0
+2026-01-17,Cabo HDMI,Acessórios,5,35.0
+2026-01-17,Mousepad Grande,Acessórios,4,60.0
+2026-01-17,Suporte para Notebook,Acessórios,2,95.0
+2026-01-18,Teclado Mecânico,Periféricos,2,320.0
+2026-01-18,Mouse Gamer,Periféricos,5,150.0
+2026-01-18,Webcam Full HD,Periféricos,1,280.0
+2026-01-18,Headset USB,Áudio,3,210.0
+2026-01-18,Microfone Condensador,Áudio,1,390.0
+2026-01-18,Monitor 24 pol,Monitores,1,980.0
+2026-01-18,Monitor 27 pol,Monitores,1,1450.0
+2026-01-18,Hub USB-C,Acessórios,2,120.0
+2026-01-18,Cabo HDMI,Acessórios,7,35.0
+2026-01-18,Mousepad Grande,Acessórios,8,60.0
+2026-01-18,Suporte para Notebook,Acessórios,1,95.0
+2026-01-19,Teclado Mecânico,Periféricos,1,320.0
+2026-01-19,Mouse Gamer,Periféricos,4,150.0
+2026-01-19,Webcam Full HD,Periféricos,2,280.0
+2026-01-19,Headset USB,Áudio,3,210.0
+2026-01-19,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-01-19,Microfone Condensador,Áudio,1,390.0
+2026-01-19,Monitor 27 pol,Monitores,1,1450.0
+2026-01-19,Hub USB-C,Acessórios,6,120.0
+2026-01-19,Cabo HDMI,Acessórios,7,35.0
+2026-01-19,Mousepad Grande,Acessórios,1,60.0
+2026-01-19,Suporte para Notebook,Acessórios,2,95.0
+2026-01-20,Teclado Mecânico,Periféricos,5,320.0
+2026-01-20,Mouse Gamer,Periféricos,9,150.0
+2026-01-20,Webcam Full HD,Periféricos,2,280.0
+2026-01-20,Headset USB,Áudio,3,210.0
+2026-01-20,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-01-20,Microfone Condensador,Áudio,1,390.0
+2026-01-20,Monitor 24 pol,Monitores,1,980.0
+2026-01-20,Monitor 27 pol,Monitores,1,1450.0
+2026-01-20,Hub USB-C,Acessórios,5,120.0
+2026-01-20,Cabo HDMI,Acessórios,5,35.0
+2026-01-20,Mousepad Grande,Acessórios,2,60.0
+2026-01-20,Suporte para Notebook,Acessórios,2,95.0
+2026-01-21,Teclado Mecânico,Periféricos,2,320.0
+2026-01-21,Mouse Gamer,Periféricos,6,150.0
+2026-01-21,Headset USB,Áudio,2,210.0
+2026-01-21,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-01-21,Microfone Condensador,Áudio,1,390.0
+2026-01-21,Monitor 24 pol,Monitores,1,980.0
+2026-01-21,Monitor 27 pol,Monitores,1,1450.0
+2026-01-21,Hub USB-C,Acessórios,3,120.0
+2026-01-21,Cabo HDMI,Acessórios,4,35.0
+2026-01-21,Mousepad Grande,Acessórios,3,60.0
+2026-01-21,Suporte para Notebook,Acessórios,4,95.0
+2026-01-22,Teclado Mecânico,Periféricos,4,320.0
+2026-01-22,Mouse Gamer,Periféricos,6,150.0
+2026-01-22,Webcam Full HD,Periféricos,3,280.0
+2026-01-22,Headset USB,Áudio,2,210.0
+2026-01-22,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-01-22,Microfone Condensador,Áudio,1,390.0
+2026-01-22,Monitor 24 pol,Monitores,1,980.0
+2026-01-22,Monitor 27 pol,Monitores,1,1450.0
+2026-01-22,Hub USB-C,Acessórios,6,120.0
+2026-01-22,Cabo HDMI,Acessórios,3,35.0
+2026-01-22,Mousepad Grande,Acessórios,3,60.0
+2026-01-22,Suporte para Notebook,Acessórios,3,95.0
+2026-01-23,Teclado Mecânico,Periféricos,4,320.0
+2026-01-23,Mouse Gamer,Periféricos,2,150.0
+2026-01-23,Headset USB,Áudio,1,210.0
+2026-01-23,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-01-23,Microfone Condensador,Áudio,1,390.0
+2026-01-23,Monitor 24 pol,Monitores,1,980.0
+2026-01-23,Hub USB-C,Acessórios,2,120.0
+2026-01-23,Cabo HDMI,Acessórios,1,35.0
+2026-01-23,Mousepad Grande,Acessórios,4,60.0
+2026-01-23,Suporte para Notebook,Acessórios,3,95.0
+2026-01-24,Teclado Mecânico,Periféricos,4,320.0
+2026-01-24,Mouse Gamer,Periféricos,7,150.0
+2026-01-24,Webcam Full HD,Periféricos,1,280.0
+2026-01-24,Headset USB,Áudio,4,210.0
+2026-01-24,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-01-24,Microfone Condensador,Áudio,1,390.0
+2026-01-24,Monitor 24 pol,Monitores,1,980.0
+2026-01-24,Monitor 27 pol,Monitores,1,1450.0
+2026-01-24,Hub USB-C,Acessórios,1,120.0
+2026-01-24,Cabo HDMI,Acessórios,6,35.0
+2026-01-24,Mousepad Grande,Acessórios,4,60.0
+2026-01-24,Suporte para Notebook,Acessórios,2,95.0
+2026-01-25,Teclado Mecânico,Periféricos,2,320.0
+2026-01-25,Mouse Gamer,Periféricos,6,150.0
+2026-01-25,Webcam Full HD,Periféricos,3,280.0
+2026-01-25,Headset USB,Áudio,3,210.0
+2026-01-25,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-01-25,Microfone Condensador,Áudio,1,390.0
+2026-01-25,Monitor 24 pol,Monitores,1,980.0
+2026-01-25,Hub USB-C,Acessórios,4,120.0
+2026-01-25,Cabo HDMI,Acessórios,6,35.0
+2026-01-25,Mousepad Grande,Acessórios,6,60.0
+2026-01-25,Suporte para Notebook,Acessórios,3,95.0
+2026-01-26,Teclado Mecânico,Periféricos,4,320.0
+2026-01-26,Mouse Gamer,Periféricos,4,150.0
+2026-01-26,Webcam Full HD,Periféricos,2,280.0
+2026-01-26,Headset USB,Áudio,1,210.0
+2026-01-26,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-01-26,Microfone Condensador,Áudio,1,390.0
+2026-01-26,Monitor 24 pol,Monitores,1,980.0
+2026-01-26,Monitor 27 pol,Monitores,1,1450.0
+2026-01-26,Hub USB-C,Acessórios,5,120.0
+2026-01-26,Cabo HDMI,Acessórios,1,35.0
+2026-01-26,Mousepad Grande,Acessórios,4,60.0
+2026-01-26,Suporte para Notebook,Acessórios,2,95.0
+2026-01-27,Teclado Mecânico,Periféricos,3,320.0
+2026-01-27,Mouse Gamer,Periféricos,6,150.0
+2026-01-27,Webcam Full HD,Periféricos,2,280.0
+2026-01-27,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-01-27,Microfone Condensador,Áudio,1,390.0
+2026-01-27,Monitor 24 pol,Monitores,2,980.0
+2026-01-27,Monitor 27 pol,Monitores,1,1450.0
+2026-01-27,Hub USB-C,Acessórios,7,120.0
+2026-01-27,Cabo HDMI,Acessórios,1,35.0
+2026-01-27,Mousepad Grande,Acessórios,5,60.0
+2026-01-27,Suporte para Notebook,Acessórios,1,95.0
+2026-01-28,Teclado Mecânico,Periféricos,5,320.0
+2026-01-28,Mouse Gamer,Periféricos,6,150.0
+2026-01-28,Webcam Full HD,Periféricos,1,280.0
+2026-01-28,Headset USB,Áudio,5,210.0
+2026-01-28,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-01-28,Monitor 24 pol,Monitores,1,980.0
+2026-01-28,Hub USB-C,Acessórios,4,120.0
+2026-01-28,Cabo HDMI,Acessórios,5,35.0
+2026-01-28,Mousepad Grande,Acessórios,5,60.0
+2026-01-28,Suporte para Notebook,Acessórios,1,95.0
+2026-01-29,Teclado Mecânico,Periféricos,3,320.0
+2026-01-29,Mouse Gamer,Periféricos,9,150.0
+2026-01-29,Webcam Full HD,Periféricos,1,280.0
+2026-01-29,Headset USB,Áudio,3,210.0
+2026-01-29,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-01-29,Microfone Condensador,Áudio,1,390.0
+2026-01-29,Monitor 24 pol,Monitores,2,980.0
+2026-01-29,Monitor 27 pol,Monitores,1,1450.0
+2026-01-29,Hub USB-C,Acessórios,2,120.0
+2026-01-29,Cabo HDMI,Acessórios,10,35.0
+2026-01-29,Mousepad Grande,Acessórios,5,60.0
+2026-01-29,Suporte para Notebook,Acessórios,2,95.0
+2026-01-30,Teclado Mecânico,Periféricos,2,320.0
+2026-01-30,Mouse Gamer,Periféricos,3,150.0
+2026-01-30,Webcam Full HD,Periféricos,2,280.0
+2026-01-30,Headset USB,Áudio,2,210.0
+2026-01-30,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-01-30,Microfone Condensador,Áudio,1,390.0
+2026-01-30,Monitor 24 pol,Monitores,1,980.0
+2026-01-30,Monitor 27 pol,Monitores,1,1450.0
+2026-01-30,Hub USB-C,Acessórios,5,120.0
+2026-01-30,Cabo HDMI,Acessórios,6,35.0
+2026-01-30,Mousepad Grande,Acessórios,5,60.0
+2026-01-30,Suporte para Notebook,Acessórios,3,95.0
+2026-01-31,Teclado Mecânico,Periféricos,3,320.0
+2026-01-31,Mouse Gamer,Periféricos,3,150.0
+2026-01-31,Webcam Full HD,Periféricos,1,280.0
+2026-01-31,Headset USB,Áudio,2,210.0
+2026-01-31,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-01-31,Microfone Condensador,Áudio,1,390.0
+2026-01-31,Monitor 24 pol,Monitores,1,980.0
+2026-01-31,Monitor 27 pol,Monitores,1,1450.0
+2026-01-31,Hub USB-C,Acessórios,8,120.0
+2026-01-31,Cabo HDMI,Acessórios,6,35.0
+2026-01-31,Mousepad Grande,Acessórios,1,60.0
+2026-01-31,Suporte para Notebook,Acessórios,2,95.0
+2026-02-01,Teclado Mecânico,Periféricos,3,320.0
+2026-02-01,Mouse Gamer,Periféricos,2,150.0
+2026-02-01,Webcam Full HD,Periféricos,1,280.0
+2026-02-01,Headset USB,Áudio,3,210.0
+2026-02-01,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-02-01,Microfone Condensador,Áudio,1,390.0
+2026-02-01,Monitor 24 pol,Monitores,1,980.0
+2026-02-01,Monitor 27 pol,Monitores,1,1450.0
+2026-02-01,Hub USB-C,Acessórios,4,120.0
+2026-02-01,Cabo HDMI,Acessórios,4,35.0
+2026-02-01,Mousepad Grande,Acessórios,3,60.0
+2026-02-01,Suporte para Notebook,Acessórios,3,95.0
+2026-02-02,Teclado Mecânico,Periféricos,2,320.0
+2026-02-02,Mouse Gamer,Periféricos,6,150.0
+2026-02-02,Webcam Full HD,Periféricos,2,280.0
+2026-02-02,Headset USB,Áudio,3,210.0
+2026-02-02,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-02-02,Microfone Condensador,Áudio,1,390.0
+2026-02-02,Monitor 24 pol,Monitores,2,980.0
+2026-02-02,Hub USB-C,Acessórios,3,120.0
+2026-02-02,Cabo HDMI,Acessórios,9,35.0
+2026-02-02,Mousepad Grande,Acessórios,5,60.0
+2026-02-02,Suporte para Notebook,Acessórios,2,95.0
+2026-02-03,Teclado Mecânico,Periféricos,2,320.0
+2026-02-03,Mouse Gamer,Periféricos,6,150.0
+2026-02-03,Webcam Full HD,Periféricos,1,280.0
+2026-02-03,Headset USB,Áudio,2,210.0
+2026-02-03,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-02-03,Microfone Condensador,Áudio,1,390.0
+2026-02-03,Monitor 27 pol,Monitores,1,1450.0
+2026-02-03,Hub USB-C,Acessórios,4,120.0
+2026-02-03,Cabo HDMI,Acessórios,5,35.0
+2026-02-03,Mousepad Grande,Acessórios,5,60.0
+2026-02-03,Suporte para Notebook,Acessórios,3,95.0
+2026-02-04,Teclado Mecânico,Periféricos,2,320.0
+2026-02-04,Mouse Gamer,Periféricos,4,150.0
+2026-02-04,Webcam Full HD,Periféricos,2,280.0
+2026-02-04,Headset USB,Áudio,1,210.0
+2026-02-04,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-02-04,Microfone Condensador,Áudio,1,390.0
+2026-02-04,Monitor 24 pol,Monitores,1,980.0
+2026-02-04,Monitor 27 pol,Monitores,1,1450.0
+2026-02-04,Hub USB-C,Acessórios,4,120.0
+2026-02-04,Cabo HDMI,Acessórios,9,35.0
+2026-02-04,Mousepad Grande,Acessórios,4,60.0
+2026-02-04,Suporte para Notebook,Acessórios,2,95.0
+2026-02-05,Teclado Mecânico,Periféricos,2,320.0
+2026-02-05,Mouse Gamer,Periféricos,6,150.0
+2026-02-05,Webcam Full HD,Periféricos,2,280.0
+2026-02-05,Headset USB,Áudio,4,210.0
+2026-02-05,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-02-05,Microfone Condensador,Áudio,1,390.0
+2026-02-05,Monitor 24 pol,Monitores,1,980.0
+2026-02-05,Monitor 27 pol,Monitores,1,1450.0
+2026-02-05,Hub USB-C,Acessórios,4,120.0
+2026-02-05,Cabo HDMI,Acessórios,2,35.0
+2026-02-05,Mousepad Grande,Acessórios,5,60.0
+2026-02-05,Suporte para Notebook,Acessórios,3,95.0
+2026-02-06,Teclado Mecânico,Periféricos,4,320.0
+2026-02-06,Mouse Gamer,Periféricos,9,150.0
+2026-02-06,Webcam Full HD,Periféricos,1,280.0
+2026-02-06,Headset USB,Áudio,2,210.0
+2026-02-06,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-02-06,Microfone Condensador,Áudio,1,390.0
+2026-02-06,Monitor 27 pol,Monitores,1,1450.0
+2026-02-06,Hub USB-C,Acessórios,2,120.0
+2026-02-06,Mousepad Grande,Acessórios,1,60.0
+2026-02-06,Suporte para Notebook,Acessórios,1,95.0
+2026-02-07,Teclado Mecânico,Periféricos,4,320.0
+2026-02-07,Mouse Gamer,Periféricos,3,150.0
+2026-02-07,Webcam Full HD,Periféricos,1,280.0
+2026-02-07,Headset USB,Áudio,1,210.0
+2026-02-07,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-02-07,Monitor 24 pol,Monitores,2,980.0
+2026-02-07,Hub USB-C,Acessórios,3,120.0
+2026-02-07,Cabo HDMI,Acessórios,6,35.0
+2026-02-07,Mousepad Grande,Acessórios,4,60.0
+2026-02-07,Suporte para Notebook,Acessórios,3,95.0
+2026-02-08,Teclado Mecânico,Periféricos,3,320.0
+2026-02-08,Mouse Gamer,Periféricos,3,150.0
+2026-02-08,Webcam Full HD,Periféricos,1,280.0
+2026-02-08,Headset USB,Áudio,2,210.0
+2026-02-08,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-02-08,Microfone Condensador,Áudio,1,390.0
+2026-02-08,Monitor 24 pol,Monitores,1,980.0
+2026-02-08,Monitor 27 pol,Monitores,1,1450.0
+2026-02-08,Hub USB-C,Acessórios,3,120.0
+2026-02-08,Cabo HDMI,Acessórios,6,35.0
+2026-02-08,Mousepad Grande,Acessórios,4,60.0
+2026-02-08,Suporte para Notebook,Acessórios,4,95.0
+2026-02-09,Teclado Mecânico,Periféricos,3,320.0
+2026-02-09,Mouse Gamer,Periféricos,4,150.0
+2026-02-09,Webcam Full HD,Periféricos,1,280.0
+2026-02-09,Headset USB,Áudio,3,210.0
+2026-02-09,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-02-09,Microfone Condensador,Áudio,1,390.0
+2026-02-09,Monitor 27 pol,Monitores,1,1450.0
+2026-02-09,Hub USB-C,Acessórios,2,120.0
+2026-02-09,Cabo HDMI,Acessórios,4,35.0
+2026-02-09,Mousepad Grande,Acessórios,5,60.0
+2026-02-09,Suporte para Notebook,Acessórios,1,95.0
+2026-02-10,Teclado Mecânico,Periféricos,3,320.0
+2026-02-10,Mouse Gamer,Periféricos,5,150.0
+2026-02-10,Webcam Full HD,Periféricos,1,280.0
+2026-02-10,Headset USB,Áudio,4,210.0
+2026-02-10,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-02-10,Monitor 24 pol,Monitores,1,980.0
+2026-02-10,Monitor 27 pol,Monitores,1,1450.0
+2026-02-10,Hub USB-C,Acessórios,2,120.0
+2026-02-10,Cabo HDMI,Acessórios,5,35.0
+2026-02-10,Mousepad Grande,Acessórios,4,60.0
+2026-02-10,Suporte para Notebook,Acessórios,3,95.0
+2026-02-11,Teclado Mecânico,Periféricos,3,320.0
+2026-02-11,Mouse Gamer,Periféricos,5,150.0
+2026-02-11,Webcam Full HD,Periféricos,1,280.0
+2026-02-11,Headset USB,Áudio,4,210.0
+2026-02-11,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-02-11,Microfone Condensador,Áudio,1,390.0
+2026-02-11,Monitor 24 pol,Monitores,1,980.0
+2026-02-11,Monitor 27 pol,Monitores,1,1450.0
+2026-02-11,Hub USB-C,Acessórios,4,120.0
+2026-02-11,Cabo HDMI,Acessórios,6,35.0
+2026-02-11,Mousepad Grande,Acessórios,2,60.0
+2026-02-11,Suporte para Notebook,Acessórios,3,95.0
+2026-02-12,Teclado Mecânico,Periféricos,5,320.0
+2026-02-12,Mouse Gamer,Periféricos,5,150.0
+2026-02-12,Webcam Full HD,Periféricos,2,280.0
+2026-02-12,Headset USB,Áudio,3,210.0
+2026-02-12,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-02-12,Microfone Condensador,Áudio,1,390.0
+2026-02-12,Monitor 24 pol,Monitores,1,980.0
+2026-02-12,Monitor 27 pol,Monitores,1,1450.0
+2026-02-12,Hub USB-C,Acessórios,4,120.0
+2026-02-12,Cabo HDMI,Acessórios,4,35.0
+2026-02-12,Mousepad Grande,Acessórios,4,60.0
+2026-02-12,Suporte para Notebook,Acessórios,1,95.0
+2026-02-13,Teclado Mecânico,Periféricos,3,320.0
+2026-02-13,Mouse Gamer,Periféricos,6,150.0
+2026-02-13,Webcam Full HD,Periféricos,2,280.0
+2026-02-13,Headset USB,Áudio,3,210.0
+2026-02-13,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-02-13,Microfone Condensador,Áudio,1,390.0
+2026-02-13,Monitor 24 pol,Monitores,1,980.0
+2026-02-13,Hub USB-C,Acessórios,2,120.0
+2026-02-13,Cabo HDMI,Acessórios,3,35.0
+2026-02-13,Mousepad Grande,Acessórios,4,60.0
+2026-02-13,Suporte para Notebook,Acessórios,2,95.0
+2026-02-14,Teclado Mecânico,Periféricos,4,320.0
+2026-02-14,Mouse Gamer,Periféricos,5,150.0
+2026-02-14,Webcam Full HD,Periféricos,2,280.0
+2026-02-14,Headset USB,Áudio,4,210.0
+2026-02-14,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-02-14,Microfone Condensador,Áudio,1,390.0
+2026-02-14,Monitor 24 pol,Monitores,1,980.0
+2026-02-14,Hub USB-C,Acessórios,5,120.0
+2026-02-14,Cabo HDMI,Acessórios,9,35.0
+2026-02-14,Mousepad Grande,Acessórios,3,60.0
+2026-02-14,Suporte para Notebook,Acessórios,2,95.0
+2026-02-15,Teclado Mecânico,Periféricos,4,320.0
+2026-02-15,Webcam Full HD,Periféricos,2,280.0
+2026-02-15,Headset USB,Áudio,3,210.0
+2026-02-15,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-02-15,Microfone Condensador,Áudio,1,390.0
+2026-02-15,Monitor 24 pol,Monitores,2,980.0
+2026-02-15,Monitor 27 pol,Monitores,1,1450.0
+2026-02-15,Hub USB-C,Acessórios,4,120.0
+2026-02-15,Cabo HDMI,Acessórios,5,35.0
+2026-02-15,Mousepad Grande,Acessórios,3,60.0
+2026-02-15,Suporte para Notebook,Acessórios,1,95.0
+2026-02-16,Teclado Mecânico,Periféricos,5,320.0
+2026-02-16,Mouse Gamer,Periféricos,7,150.0
+2026-02-16,Webcam Full HD,Periféricos,2,280.0
+2026-02-16,Headset USB,Áudio,1,210.0
+2026-02-16,Caixa de Som Bluetooth,Áudio,4,180.0
+2026-02-16,Microfone Condensador,Áudio,1,390.0
+2026-02-16,Monitor 24 pol,Monitores,1,980.0
+2026-02-16,Hub USB-C,Acessórios,3,120.0
+2026-02-16,Cabo HDMI,Acessórios,7,35.0
+2026-02-16,Mousepad Grande,Acessórios,2,60.0
+2026-02-16,Suporte para Notebook,Acessórios,2,95.0
+2026-02-17,Teclado Mecânico,Periféricos,4,320.0
+2026-02-17,Mouse Gamer,Periféricos,2,150.0
+2026-02-17,Webcam Full HD,Periféricos,3,280.0
+2026-02-17,Headset USB,Áudio,4,210.0
+2026-02-17,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-02-17,Monitor 24 pol,Monitores,1,980.0
+2026-02-17,Hub USB-C,Acessórios,4,120.0
+2026-02-17,Mousepad Grande,Acessórios,3,60.0
+2026-02-17,Suporte para Notebook,Acessórios,4,95.0
+2026-02-18,Teclado Mecânico,Periféricos,2,320.0
+2026-02-18,Mouse Gamer,Periféricos,4,150.0
+2026-02-18,Webcam Full HD,Periféricos,1,280.0
+2026-02-18,Headset USB,Áudio,3,210.0
+2026-02-18,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-02-18,Microfone Condensador,Áudio,1,390.0
+2026-02-18,Monitor 24 pol,Monitores,1,980.0
+2026-02-18,Monitor 27 pol,Monitores,1,1450.0
+2026-02-18,Hub USB-C,Acessórios,5,120.0
+2026-02-18,Cabo HDMI,Acessórios,5,35.0
+2026-02-18,Mousepad Grande,Acessórios,2,60.0
+2026-02-18,Suporte para Notebook,Acessórios,2,95.0
+2026-02-19,Teclado Mecânico,Periféricos,3,320.0
+2026-02-19,Mouse Gamer,Periféricos,5,150.0
+2026-02-19,Webcam Full HD,Periféricos,2,280.0
+2026-02-19,Headset USB,Áudio,2,210.0
+2026-02-19,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-02-19,Microfone Condensador,Áudio,1,390.0
+2026-02-19,Monitor 24 pol,Monitores,1,980.0
+2026-02-19,Monitor 27 pol,Monitores,1,1450.0
+2026-02-19,Hub USB-C,Acessórios,4,120.0
+2026-02-19,Cabo HDMI,Acessórios,4,35.0
+2026-02-19,Mousepad Grande,Acessórios,7,60.0
+2026-02-19,Suporte para Notebook,Acessórios,2,95.0
+2026-02-20,Teclado Mecânico,Periféricos,5,320.0
+2026-02-20,Mouse Gamer,Periféricos,7,150.0
+2026-02-20,Headset USB,Áudio,3,210.0
+2026-02-20,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-02-20,Monitor 27 pol,Monitores,1,1450.0
+2026-02-20,Hub USB-C,Acessórios,5,120.0
+2026-02-20,Cabo HDMI,Acessórios,7,35.0
+2026-02-20,Mousepad Grande,Acessórios,3,60.0
+2026-02-20,Suporte para Notebook,Acessórios,1,95.0
+2026-02-21,Teclado Mecânico,Periféricos,2,320.0
+2026-02-21,Mouse Gamer,Periféricos,4,150.0
+2026-02-21,Webcam Full HD,Periféricos,1,280.0
+2026-02-21,Headset USB,Áudio,2,210.0
+2026-02-21,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-02-21,Microfone Condensador,Áudio,1,390.0
+2026-02-21,Monitor 24 pol,Monitores,1,980.0
+2026-02-21,Hub USB-C,Acessórios,4,120.0
+2026-02-21,Cabo HDMI,Acessórios,7,35.0
+2026-02-21,Mousepad Grande,Acessórios,4,60.0
+2026-02-21,Suporte para Notebook,Acessórios,3,95.0
+2026-02-22,Teclado Mecânico,Periféricos,1,320.0
+2026-02-22,Mouse Gamer,Periféricos,4,150.0
+2026-02-22,Webcam Full HD,Periféricos,2,280.0
+2026-02-22,Headset USB,Áudio,3,210.0
+2026-02-22,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-02-22,Microfone Condensador,Áudio,1,390.0
+2026-02-22,Monitor 24 pol,Monitores,2,980.0
+2026-02-22,Monitor 27 pol,Monitores,1,1450.0
+2026-02-22,Hub USB-C,Acessórios,4,120.0
+2026-02-22,Cabo HDMI,Acessórios,7,35.0
+2026-02-22,Mousepad Grande,Acessórios,4,60.0
+2026-02-22,Suporte para Notebook,Acessórios,3,95.0
+2026-02-23,Teclado Mecânico,Periféricos,3,320.0
+2026-02-23,Mouse Gamer,Periféricos,5,150.0
+2026-02-23,Webcam Full HD,Periféricos,1,280.0
+2026-02-23,Headset USB,Áudio,2,210.0
+2026-02-23,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-02-23,Microfone Condensador,Áudio,1,390.0
+2026-02-23,Monitor 24 pol,Monitores,1,980.0
+2026-02-23,Monitor 27 pol,Monitores,1,1450.0
+2026-02-23,Hub USB-C,Acessórios,5,120.0
+2026-02-23,Cabo HDMI,Acessórios,4,35.0
+2026-02-23,Mousepad Grande,Acessórios,5,60.0
+2026-02-23,Suporte para Notebook,Acessórios,1,95.0
+2026-02-24,Teclado Mecânico,Periféricos,2,320.0
+2026-02-24,Mouse Gamer,Periféricos,5,150.0
+2026-02-24,Webcam Full HD,Periféricos,2,280.0
+2026-02-24,Headset USB,Áudio,3,210.0
+2026-02-24,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-02-24,Microfone Condensador,Áudio,1,390.0
+2026-02-24,Monitor 24 pol,Monitores,1,980.0
+2026-02-24,Hub USB-C,Acessórios,6,120.0
+2026-02-24,Cabo HDMI,Acessórios,8,35.0
+2026-02-24,Mousepad Grande,Acessórios,4,60.0
+2026-02-24,Suporte para Notebook,Acessórios,2,95.0
+2026-02-25,Teclado Mecânico,Periféricos,2,320.0
+2026-02-25,Mouse Gamer,Periféricos,4,150.0
+2026-02-25,Webcam Full HD,Periféricos,2,280.0
+2026-02-25,Headset USB,Áudio,2,210.0
+2026-02-25,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-02-25,Monitor 24 pol,Monitores,1,980.0
+2026-02-25,Monitor 27 pol,Monitores,1,1450.0
+2026-02-25,Hub USB-C,Acessórios,2,120.0
+2026-02-25,Cabo HDMI,Acessórios,6,35.0
+2026-02-25,Mousepad Grande,Acessórios,1,60.0
+2026-02-25,Suporte para Notebook,Acessórios,3,95.0
+2026-02-26,Teclado Mecânico,Periféricos,4,320.0
+2026-02-26,Mouse Gamer,Periféricos,5,150.0
+2026-02-26,Webcam Full HD,Periféricos,1,280.0
+2026-02-26,Headset USB,Áudio,2,210.0
+2026-02-26,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-02-26,Monitor 24 pol,Monitores,1,980.0
+2026-02-26,Monitor 27 pol,Monitores,1,1450.0
+2026-02-26,Hub USB-C,Acessórios,4,120.0
+2026-02-26,Cabo HDMI,Acessórios,5,35.0
+2026-02-26,Mousepad Grande,Acessórios,4,60.0
+2026-02-26,Suporte para Notebook,Acessórios,3,95.0
+2026-02-27,Teclado Mecânico,Periféricos,4,320.0
+2026-02-27,Mouse Gamer,Periféricos,5,150.0
+2026-02-27,Webcam Full HD,Periféricos,1,280.0
+2026-02-27,Headset USB,Áudio,2,210.0
+2026-02-27,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-02-27,Microfone Condensador,Áudio,1,390.0
+2026-02-27,Monitor 24 pol,Monitores,1,980.0
+2026-02-27,Hub USB-C,Acessórios,3,120.0
+2026-02-27,Cabo HDMI,Acessórios,1,35.0
+2026-02-27,Mousepad Grande,Acessórios,4,60.0
+2026-02-27,Suporte para Notebook,Acessórios,1,95.0
+2026-02-28,Teclado Mecânico,Periféricos,2,320.0
+2026-02-28,Mouse Gamer,Periféricos,1,150.0
+2026-02-28,Webcam Full HD,Periféricos,1,280.0
+2026-02-28,Headset USB,Áudio,3,210.0
+2026-02-28,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-02-28,Monitor 24 pol,Monitores,1,980.0
+2026-02-28,Monitor 27 pol,Monitores,1,1450.0
+2026-02-28,Hub USB-C,Acessórios,5,120.0
+2026-02-28,Cabo HDMI,Acessórios,8,35.0
+2026-02-28,Mousepad Grande,Acessórios,3,60.0
+2026-02-28,Suporte para Notebook,Acessórios,1,95.0
+2026-03-01,Teclado Mecânico,Periféricos,3,320.0
+2026-03-01,Mouse Gamer,Periféricos,6,150.0
+2026-03-01,Webcam Full HD,Periféricos,1,280.0
+2026-03-01,Headset USB,Áudio,1,210.0
+2026-03-01,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-03-01,Microfone Condensador,Áudio,1,390.0
+2026-03-01,Monitor 24 pol,Monitores,1,980.0
+2026-03-01,Monitor 27 pol,Monitores,1,1450.0
+2026-03-01,Hub USB-C,Acessórios,6,120.0
+2026-03-01,Cabo HDMI,Acessórios,7,35.0
+2026-03-01,Mousepad Grande,Acessórios,3,60.0
+2026-03-01,Suporte para Notebook,Acessórios,3,95.0
+2026-03-02,Teclado Mecânico,Periféricos,6,320.0
+2026-03-02,Mouse Gamer,Periféricos,8,150.0
+2026-03-02,Webcam Full HD,Periféricos,2,280.0
+2026-03-02,Headset USB,Áudio,1,210.0
+2026-03-02,Caixa de Som Bluetooth,Áudio,5,180.0
+2026-03-02,Monitor 24 pol,Monitores,1,980.0
+2026-03-02,Monitor 27 pol,Monitores,1,1450.0
+2026-03-02,Hub USB-C,Acessórios,7,120.0
+2026-03-02,Cabo HDMI,Acessórios,7,35.0
+2026-03-02,Mousepad Grande,Acessórios,2,60.0
+2026-03-02,Suporte para Notebook,Acessórios,2,95.0
+2026-03-03,Teclado Mecânico,Periféricos,4,320.0
+2026-03-03,Mouse Gamer,Periféricos,4,150.0
+2026-03-03,Webcam Full HD,Periféricos,1,280.0
+2026-03-03,Headset USB,Áudio,2,210.0
+2026-03-03,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-03-03,Microfone Condensador,Áudio,1,390.0
+2026-03-03,Monitor 24 pol,Monitores,1,980.0
+2026-03-03,Monitor 27 pol,Monitores,1,1450.0
+2026-03-03,Hub USB-C,Acessórios,2,120.0
+2026-03-03,Cabo HDMI,Acessórios,2,35.0
+2026-03-03,Mousepad Grande,Acessórios,2,60.0
+2026-03-03,Suporte para Notebook,Acessórios,3,95.0
+2026-03-04,Teclado Mecânico,Periféricos,2,320.0
+2026-03-04,Mouse Gamer,Periféricos,10,150.0
+2026-03-04,Webcam Full HD,Periféricos,2,280.0
+2026-03-04,Headset USB,Áudio,1,210.0
+2026-03-04,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-03-04,Microfone Condensador,Áudio,1,390.0
+2026-03-04,Monitor 24 pol,Monitores,1,980.0
+2026-03-04,Monitor 27 pol,Monitores,1,1450.0
+2026-03-04,Hub USB-C,Acessórios,2,120.0
+2026-03-04,Cabo HDMI,Acessórios,8,35.0
+2026-03-04,Mousepad Grande,Acessórios,6,60.0
+2026-03-04,Suporte para Notebook,Acessórios,2,95.0
+2026-03-05,Teclado Mecânico,Periféricos,2,320.0
+2026-03-05,Mouse Gamer,Periféricos,4,150.0
+2026-03-05,Webcam Full HD,Periféricos,2,280.0
+2026-03-05,Headset USB,Áudio,3,210.0
+2026-03-05,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-03-05,Monitor 24 pol,Monitores,1,980.0
+2026-03-05,Monitor 27 pol,Monitores,1,1450.0
+2026-03-05,Hub USB-C,Acessórios,1,120.0
+2026-03-05,Cabo HDMI,Acessórios,4,35.0
+2026-03-05,Mousepad Grande,Acessórios,1,60.0
+2026-03-05,Suporte para Notebook,Acessórios,3,95.0
+2026-03-06,Teclado Mecânico,Periféricos,5,320.0
+2026-03-06,Mouse Gamer,Periféricos,9,150.0
+2026-03-06,Webcam Full HD,Periféricos,1,280.0
+2026-03-06,Headset USB,Áudio,2,210.0
+2026-03-06,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-03-06,Microfone Condensador,Áudio,1,390.0
+2026-03-06,Monitor 24 pol,Monitores,1,980.0
+2026-03-06,Monitor 27 pol,Monitores,1,1450.0
+2026-03-06,Hub USB-C,Acessórios,8,120.0
+2026-03-06,Cabo HDMI,Acessórios,6,35.0
+2026-03-06,Mousepad Grande,Acessórios,3,60.0
+2026-03-06,Suporte para Notebook,Acessórios,2,95.0
+2026-03-07,Teclado Mecânico,Periféricos,4,320.0
+2026-03-07,Mouse Gamer,Periféricos,3,150.0
+2026-03-07,Webcam Full HD,Periféricos,1,280.0
+2026-03-07,Headset USB,Áudio,1,210.0
+2026-03-07,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-03-07,Microfone Condensador,Áudio,1,390.0
+2026-03-07,Monitor 24 pol,Monitores,2,980.0
+2026-03-07,Monitor 27 pol,Monitores,1,1450.0
+2026-03-07,Hub USB-C,Acessórios,3,120.0
+2026-03-07,Cabo HDMI,Acessórios,5,35.0
+2026-03-07,Mousepad Grande,Acessórios,5,60.0
+2026-03-07,Suporte para Notebook,Acessórios,2,95.0
+2026-03-08,Teclado Mecânico,Periféricos,5,320.0
+2026-03-08,Mouse Gamer,Periféricos,2,150.0
+2026-03-08,Webcam Full HD,Periféricos,1,280.0
+2026-03-08,Headset USB,Áudio,4,210.0
+2026-03-08,Microfone Condensador,Áudio,1,390.0
+2026-03-08,Monitor 27 pol,Monitores,1,1450.0
+2026-03-08,Hub USB-C,Acessórios,4,120.0
+2026-03-08,Cabo HDMI,Acessórios,8,35.0
+2026-03-08,Suporte para Notebook,Acessórios,1,95.0
+2026-03-09,Teclado Mecânico,Periféricos,2,320.0
+2026-03-09,Mouse Gamer,Periféricos,5,150.0
+2026-03-09,Webcam Full HD,Periféricos,1,280.0
+2026-03-09,Headset USB,Áudio,2,210.0
+2026-03-09,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-03-09,Microfone Condensador,Áudio,1,390.0
+2026-03-09,Monitor 24 pol,Monitores,1,980.0
+2026-03-09,Monitor 27 pol,Monitores,1,1450.0
+2026-03-09,Hub USB-C,Acessórios,5,120.0
+2026-03-09,Cabo HDMI,Acessórios,9,35.0
+2026-03-09,Mousepad Grande,Acessórios,3,60.0
+2026-03-09,Suporte para Notebook,Acessórios,2,95.0
+2026-03-10,Teclado Mecânico,Periféricos,3,320.0
+2026-03-10,Mouse Gamer,Periféricos,4,150.0
+2026-03-10,Webcam Full HD,Periféricos,1,280.0
+2026-03-10,Headset USB,Áudio,1,210.0
+2026-03-10,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-03-10,Microfone Condensador,Áudio,1,390.0
+2026-03-10,Monitor 24 pol,Monitores,1,980.0
+2026-03-10,Hub USB-C,Acessórios,6,120.0
+2026-03-10,Cabo HDMI,Acessórios,6,35.0
+2026-03-10,Mousepad Grande,Acessórios,5,60.0
+2026-03-10,Suporte para Notebook,Acessórios,2,95.0
+2026-03-11,Teclado Mecânico,Periféricos,1,320.0
+2026-03-11,Mouse Gamer,Periféricos,3,150.0
+2026-03-11,Webcam Full HD,Periféricos,2,280.0
+2026-03-11,Headset USB,Áudio,2,210.0
+2026-03-11,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-03-11,Microfone Condensador,Áudio,1,390.0
+2026-03-11,Monitor 24 pol,Monitores,1,980.0
+2026-03-11,Hub USB-C,Acessórios,3,120.0
+2026-03-11,Cabo HDMI,Acessórios,5,35.0
+2026-03-11,Suporte para Notebook,Acessórios,3,95.0
+2026-03-12,Teclado Mecânico,Periféricos,2,320.0
+2026-03-12,Mouse Gamer,Periféricos,8,150.0
+2026-03-12,Webcam Full HD,Periféricos,1,280.0
+2026-03-12,Headset USB,Áudio,1,210.0
+2026-03-12,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-03-12,Monitor 24 pol,Monitores,1,980.0
+2026-03-12,Monitor 27 pol,Monitores,1,1450.0
+2026-03-12,Hub USB-C,Acessórios,3,120.0
+2026-03-12,Cabo HDMI,Acessórios,2,35.0
+2026-03-12,Mousepad Grande,Acessórios,4,60.0
+2026-03-12,Suporte para Notebook,Acessórios,2,95.0
+2026-03-13,Teclado Mecânico,Periféricos,5,320.0
+2026-03-13,Mouse Gamer,Periféricos,6,150.0
+2026-03-13,Webcam Full HD,Periféricos,3,280.0
+2026-03-13,Headset USB,Áudio,1,210.0
+2026-03-13,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-03-13,Monitor 24 pol,Monitores,2,980.0
+2026-03-13,Monitor 27 pol,Monitores,1,1450.0
+2026-03-13,Hub USB-C,Acessórios,5,120.0
+2026-03-13,Cabo HDMI,Acessórios,4,35.0
+2026-03-13,Mousepad Grande,Acessórios,2,60.0
+2026-03-14,Teclado Mecânico,Periféricos,5,320.0
+2026-03-14,Mouse Gamer,Periféricos,6,150.0
+2026-03-14,Webcam Full HD,Periféricos,1,280.0
+2026-03-14,Headset USB,Áudio,3,210.0
+2026-03-14,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-03-14,Microfone Condensador,Áudio,1,390.0
+2026-03-14,Monitor 27 pol,Monitores,1,1450.0
+2026-03-14,Hub USB-C,Acessórios,4,120.0
+2026-03-14,Cabo HDMI,Acessórios,7,35.0
+2026-03-14,Mousepad Grande,Acessórios,5,60.0
+2026-03-14,Suporte para Notebook,Acessórios,1,95.0
+2026-03-15,Teclado Mecânico,Periféricos,3,320.0
+2026-03-15,Mouse Gamer,Periféricos,9,150.0
+2026-03-15,Webcam Full HD,Periféricos,2,280.0
+2026-03-15,Headset USB,Áudio,3,210.0
+2026-03-15,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-03-15,Microfone Condensador,Áudio,1,390.0
+2026-03-15,Monitor 24 pol,Monitores,2,980.0
+2026-03-15,Monitor 27 pol,Monitores,1,1450.0
+2026-03-15,Hub USB-C,Acessórios,6,120.0
+2026-03-15,Cabo HDMI,Acessórios,4,35.0
+2026-03-15,Mousepad Grande,Acessórios,4,60.0
+2026-03-15,Suporte para Notebook,Acessórios,3,95.0
+2026-03-16,Teclado Mecânico,Periféricos,2,320.0
+2026-03-16,Mouse Gamer,Periféricos,7,150.0
+2026-03-16,Webcam Full HD,Periféricos,1,280.0
+2026-03-16,Headset USB,Áudio,2,210.0
+2026-03-16,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-03-16,Microfone Condensador,Áudio,1,390.0
+2026-03-16,Monitor 24 pol,Monitores,1,980.0
+2026-03-16,Monitor 27 pol,Monitores,1,1450.0
+2026-03-16,Hub USB-C,Acessórios,3,120.0
+2026-03-16,Cabo HDMI,Acessórios,6,35.0
+2026-03-16,Mousepad Grande,Acessórios,2,60.0
+2026-03-16,Suporte para Notebook,Acessórios,2,95.0
+2026-03-17,Teclado Mecânico,Periféricos,4,320.0
+2026-03-17,Mouse Gamer,Periféricos,5,150.0
+2026-03-17,Webcam Full HD,Periféricos,2,280.0
+2026-03-17,Headset USB,Áudio,2,210.0
+2026-03-17,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-03-17,Microfone Condensador,Áudio,1,390.0
+2026-03-17,Monitor 24 pol,Monitores,1,980.0
+2026-03-17,Hub USB-C,Acessórios,6,120.0
+2026-03-17,Cabo HDMI,Acessórios,7,35.0
+2026-03-17,Suporte para Notebook,Acessórios,2,95.0
+2026-03-18,Teclado Mecânico,Periféricos,3,320.0
+2026-03-18,Mouse Gamer,Periféricos,8,150.0
+2026-03-18,Webcam Full HD,Periféricos,1,280.0
+2026-03-18,Headset USB,Áudio,2,210.0
+2026-03-18,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-03-18,Monitor 24 pol,Monitores,1,980.0
+2026-03-18,Hub USB-C,Acessórios,2,120.0
+2026-03-18,Cabo HDMI,Acessórios,2,35.0
+2026-03-18,Mousepad Grande,Acessórios,1,60.0
+2026-03-18,Suporte para Notebook,Acessórios,1,95.0
+2026-03-19,Teclado Mecânico,Periféricos,2,320.0
+2026-03-19,Mouse Gamer,Periféricos,4,150.0
+2026-03-19,Webcam Full HD,Periféricos,1,280.0
+2026-03-19,Headset USB,Áudio,3,210.0
+2026-03-19,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-03-19,Microfone Condensador,Áudio,1,390.0
+2026-03-19,Monitor 24 pol,Monitores,1,980.0
+2026-03-19,Monitor 27 pol,Monitores,1,1450.0
+2026-03-19,Hub USB-C,Acessórios,4,120.0
+2026-03-19,Cabo HDMI,Acessórios,7,35.0
+2026-03-19,Suporte para Notebook,Acessórios,2,95.0
+2026-03-20,Mouse Gamer,Periféricos,4,150.0
+2026-03-20,Webcam Full HD,Periféricos,2,280.0
+2026-03-20,Headset USB,Áudio,2,210.0
+2026-03-20,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-03-20,Monitor 24 pol,Monitores,1,980.0
+2026-03-20,Hub USB-C,Acessórios,4,120.0
+2026-03-20,Cabo HDMI,Acessórios,7,35.0
+2026-03-20,Mousepad Grande,Acessórios,4,60.0
+2026-03-20,Suporte para Notebook,Acessórios,2,95.0
+2026-03-21,Teclado Mecânico,Periféricos,5,320.0
+2026-03-21,Mouse Gamer,Periféricos,4,150.0
+2026-03-21,Webcam Full HD,Periféricos,1,280.0
+2026-03-21,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-03-21,Microfone Condensador,Áudio,1,390.0
+2026-03-21,Monitor 24 pol,Monitores,1,980.0
+2026-03-21,Monitor 27 pol,Monitores,1,1450.0
+2026-03-21,Hub USB-C,Acessórios,6,120.0
+2026-03-21,Cabo HDMI,Acessórios,6,35.0
+2026-03-21,Mousepad Grande,Acessórios,1,60.0
+2026-03-21,Suporte para Notebook,Acessórios,3,95.0
+2026-03-22,Teclado Mecânico,Periféricos,2,320.0
+2026-03-22,Mouse Gamer,Periféricos,3,150.0
+2026-03-22,Webcam Full HD,Periféricos,2,280.0
+2026-03-22,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-03-22,Microfone Condensador,Áudio,1,390.0
+2026-03-22,Monitor 24 pol,Monitores,2,980.0
+2026-03-22,Monitor 27 pol,Monitores,1,1450.0
+2026-03-22,Hub USB-C,Acessórios,1,120.0
+2026-03-22,Cabo HDMI,Acessórios,4,35.0
+2026-03-22,Mousepad Grande,Acessórios,4,60.0
+2026-03-22,Suporte para Notebook,Acessórios,3,95.0
+2026-03-23,Teclado Mecânico,Periféricos,4,320.0
+2026-03-23,Mouse Gamer,Periféricos,1,150.0
+2026-03-23,Webcam Full HD,Periféricos,1,280.0
+2026-03-23,Headset USB,Áudio,3,210.0
+2026-03-23,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-03-23,Microfone Condensador,Áudio,1,390.0
+2026-03-23,Monitor 24 pol,Monitores,1,980.0
+2026-03-23,Monitor 27 pol,Monitores,1,1450.0
+2026-03-23,Hub USB-C,Acessórios,7,120.0
+2026-03-23,Cabo HDMI,Acessórios,9,35.0
+2026-03-23,Mousepad Grande,Acessórios,5,60.0
+2026-03-23,Suporte para Notebook,Acessórios,3,95.0
+2026-03-24,Teclado Mecânico,Periféricos,2,320.0
+2026-03-24,Mouse Gamer,Periféricos,2,150.0
+2026-03-24,Webcam Full HD,Periféricos,2,280.0
+2026-03-24,Headset USB,Áudio,2,210.0
+2026-03-24,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-03-24,Microfone Condensador,Áudio,1,390.0
+2026-03-24,Monitor 24 pol,Monitores,1,980.0
+2026-03-24,Monitor 27 pol,Monitores,1,1450.0
+2026-03-24,Hub USB-C,Acessórios,2,120.0
+2026-03-24,Cabo HDMI,Acessórios,6,35.0
+2026-03-24,Mousepad Grande,Acessórios,4,60.0
+2026-03-24,Suporte para Notebook,Acessórios,2,95.0
+2026-03-25,Teclado Mecânico,Periféricos,2,320.0
+2026-03-25,Mouse Gamer,Periféricos,7,150.0
+2026-03-25,Webcam Full HD,Periféricos,3,280.0
+2026-03-25,Headset USB,Áudio,2,210.0
+2026-03-25,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-03-25,Microfone Condensador,Áudio,1,390.0
+2026-03-25,Hub USB-C,Acessórios,3,120.0
+2026-03-25,Cabo HDMI,Acessórios,8,35.0
+2026-03-25,Mousepad Grande,Acessórios,4,60.0
+2026-03-25,Suporte para Notebook,Acessórios,3,95.0
+2026-03-26,Teclado Mecânico,Periféricos,4,320.0
+2026-03-26,Mouse Gamer,Periféricos,3,150.0
+2026-03-26,Webcam Full HD,Periféricos,1,280.0
+2026-03-26,Headset USB,Áudio,1,210.0
+2026-03-26,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-03-26,Microfone Condensador,Áudio,1,390.0
+2026-03-26,Monitor 24 pol,Monitores,1,980.0
+2026-03-26,Hub USB-C,Acessórios,5,120.0
+2026-03-26,Cabo HDMI,Acessórios,8,35.0
+2026-03-26,Mousepad Grande,Acessórios,6,60.0
+2026-03-26,Suporte para Notebook,Acessórios,3,95.0
+2026-03-27,Teclado Mecânico,Periféricos,3,320.0
+2026-03-27,Mouse Gamer,Periféricos,6,150.0
+2026-03-27,Webcam Full HD,Periféricos,2,280.0
+2026-03-27,Headset USB,Áudio,2,210.0
+2026-03-27,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-03-27,Microfone Condensador,Áudio,1,390.0
+2026-03-27,Monitor 24 pol,Monitores,2,980.0
+2026-03-27,Monitor 27 pol,Monitores,1,1450.0
+2026-03-27,Hub USB-C,Acessórios,5,120.0
+2026-03-27,Cabo HDMI,Acessórios,7,35.0
+2026-03-27,Mousepad Grande,Acessórios,3,60.0
+2026-03-27,Suporte para Notebook,Acessórios,3,95.0
+2026-03-28,Teclado Mecânico,Periféricos,3,320.0
+2026-03-28,Mouse Gamer,Periféricos,5,150.0
+2026-03-28,Webcam Full HD,Periféricos,3,280.0
+2026-03-28,Headset USB,Áudio,3,210.0
+2026-03-28,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-03-28,Microfone Condensador,Áudio,1,390.0
+2026-03-28,Monitor 24 pol,Monitores,1,980.0
+2026-03-28,Monitor 27 pol,Monitores,1,1450.0
+2026-03-28,Hub USB-C,Acessórios,4,120.0
+2026-03-28,Cabo HDMI,Acessórios,3,35.0
+2026-03-28,Mousepad Grande,Acessórios,3,60.0
+2026-03-28,Suporte para Notebook,Acessórios,1,95.0
+2026-03-29,Teclado Mecânico,Periféricos,3,320.0
+2026-03-29,Mouse Gamer,Periféricos,3,150.0
+2026-03-29,Webcam Full HD,Periféricos,2,280.0
+2026-03-29,Headset USB,Áudio,3,210.0
+2026-03-29,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-03-29,Microfone Condensador,Áudio,1,390.0
+2026-03-29,Monitor 24 pol,Monitores,1,980.0
+2026-03-29,Hub USB-C,Acessórios,2,120.0
+2026-03-29,Cabo HDMI,Acessórios,6,35.0
+2026-03-29,Mousepad Grande,Acessórios,4,60.0
+2026-03-29,Suporte para Notebook,Acessórios,2,95.0
+2026-03-30,Teclado Mecânico,Periféricos,2,320.0
+2026-03-30,Mouse Gamer,Periféricos,5,150.0
+2026-03-30,Webcam Full HD,Periféricos,1,280.0
+2026-03-30,Headset USB,Áudio,1,210.0
+2026-03-30,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-03-30,Microfone Condensador,Áudio,1,390.0
+2026-03-30,Monitor 24 pol,Monitores,2,980.0
+2026-03-30,Monitor 27 pol,Monitores,1,1450.0
+2026-03-30,Hub USB-C,Acessórios,5,120.0
+2026-03-30,Cabo HDMI,Acessórios,7,35.0
+2026-03-30,Mousepad Grande,Acessórios,2,60.0
+2026-03-30,Suporte para Notebook,Acessórios,1,95.0
+2026-03-31,Teclado Mecânico,Periféricos,1,320.0
+2026-03-31,Mouse Gamer,Periféricos,11,150.0
+2026-03-31,Webcam Full HD,Periféricos,1,280.0
+2026-03-31,Headset USB,Áudio,2,210.0
+2026-03-31,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-03-31,Microfone Condensador,Áudio,1,390.0
+2026-03-31,Monitor 24 pol,Monitores,1,980.0
+2026-03-31,Hub USB-C,Acessórios,2,120.0
+2026-03-31,Cabo HDMI,Acessórios,3,35.0
+2026-03-31,Mousepad Grande,Acessórios,3,60.0
+2026-03-31,Suporte para Notebook,Acessórios,2,95.0
+2026-04-01,Teclado Mecânico,Periféricos,2,320.0
+2026-04-01,Mouse Gamer,Periféricos,5,150.0
+2026-04-01,Webcam Full HD,Periféricos,1,280.0
+2026-04-01,Headset USB,Áudio,3,210.0
+2026-04-01,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-04-01,Microfone Condensador,Áudio,1,390.0
+2026-04-01,Monitor 24 pol,Monitores,1,980.0
+2026-04-01,Monitor 27 pol,Monitores,1,1450.0
+2026-04-01,Hub USB-C,Acessórios,3,120.0
+2026-04-01,Cabo HDMI,Acessórios,7,35.0
+2026-04-01,Mousepad Grande,Acessórios,4,60.0
+2026-04-01,Suporte para Notebook,Acessórios,2,95.0
+2026-04-02,Teclado Mecânico,Periféricos,3,320.0
+2026-04-02,Mouse Gamer,Periféricos,4,150.0
+2026-04-02,Webcam Full HD,Periféricos,2,280.0
+2026-04-02,Headset USB,Áudio,3,210.0
+2026-04-02,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-04-02,Monitor 24 pol,Monitores,1,980.0
+2026-04-02,Monitor 27 pol,Monitores,1,1450.0
+2026-04-02,Hub USB-C,Acessórios,4,120.0
+2026-04-02,Cabo HDMI,Acessórios,7,35.0
+2026-04-02,Mousepad Grande,Acessórios,2,60.0
+2026-04-02,Suporte para Notebook,Acessórios,3,95.0
+2026-04-03,Teclado Mecânico,Periféricos,3,320.0
+2026-04-03,Mouse Gamer,Periféricos,1,150.0
+2026-04-03,Webcam Full HD,Periféricos,1,280.0
+2026-04-03,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-04-03,Microfone Condensador,Áudio,1,390.0
+2026-04-03,Monitor 24 pol,Monitores,1,980.0
+2026-04-03,Monitor 27 pol,Monitores,1,1450.0
+2026-04-03,Hub USB-C,Acessórios,3,120.0
+2026-04-03,Cabo HDMI,Acessórios,5,35.0
+2026-04-03,Mousepad Grande,Acessórios,6,60.0
+2026-04-03,Suporte para Notebook,Acessórios,3,95.0
+2026-04-04,Teclado Mecânico,Periféricos,2,320.0
+2026-04-04,Mouse Gamer,Periféricos,8,150.0
+2026-04-04,Webcam Full HD,Periféricos,1,280.0
+2026-04-04,Headset USB,Áudio,2,210.0
+2026-04-04,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-04-04,Monitor 24 pol,Monitores,1,980.0
+2026-04-04,Hub USB-C,Acessórios,4,120.0
+2026-04-04,Cabo HDMI,Acessórios,6,35.0
+2026-04-04,Mousepad Grande,Acessórios,6,60.0
+2026-04-04,Suporte para Notebook,Acessórios,1,95.0
+2026-04-05,Teclado Mecânico,Periféricos,3,320.0
+2026-04-05,Mouse Gamer,Periféricos,6,150.0
+2026-04-05,Webcam Full HD,Periféricos,1,280.0
+2026-04-05,Headset USB,Áudio,2,210.0
+2026-04-05,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-04-05,Microfone Condensador,Áudio,1,390.0
+2026-04-05,Monitor 24 pol,Monitores,2,980.0
+2026-04-05,Hub USB-C,Acessórios,3,120.0
+2026-04-05,Cabo HDMI,Acessórios,7,35.0
+2026-04-05,Mousepad Grande,Acessórios,3,60.0
+2026-04-05,Suporte para Notebook,Acessórios,2,95.0
+2026-04-06,Teclado Mecânico,Periféricos,3,320.0
+2026-04-06,Mouse Gamer,Periféricos,4,150.0
+2026-04-06,Webcam Full HD,Periféricos,1,280.0
+2026-04-06,Headset USB,Áudio,3,210.0
+2026-04-06,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-04-06,Microfone Condensador,Áudio,1,390.0
+2026-04-06,Monitor 24 pol,Monitores,1,980.0
+2026-04-06,Hub USB-C,Acessórios,4,120.0
+2026-04-06,Cabo HDMI,Acessórios,6,35.0
+2026-04-06,Mousepad Grande,Acessórios,5,60.0
+2026-04-06,Suporte para Notebook,Acessórios,3,95.0
+2026-04-07,Teclado Mecânico,Periféricos,3,320.0
+2026-04-07,Mouse Gamer,Periféricos,4,150.0
+2026-04-07,Webcam Full HD,Periféricos,1,280.0
+2026-04-07,Headset USB,Áudio,2,210.0
+2026-04-07,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-04-07,Microfone Condensador,Áudio,1,390.0
+2026-04-07,Monitor 24 pol,Monitores,1,980.0
+2026-04-07,Monitor 27 pol,Monitores,1,1450.0
+2026-04-07,Hub USB-C,Acessórios,3,120.0
+2026-04-07,Cabo HDMI,Acessórios,7,35.0
+2026-04-07,Mousepad Grande,Acessórios,3,60.0
+2026-04-07,Suporte para Notebook,Acessórios,1,95.0
+2026-04-08,Teclado Mecânico,Periféricos,3,320.0
+2026-04-08,Mouse Gamer,Periféricos,4,150.0
+2026-04-08,Webcam Full HD,Periféricos,1,280.0
+2026-04-08,Headset USB,Áudio,3,210.0
+2026-04-08,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-04-08,Microfone Condensador,Áudio,1,390.0
+2026-04-08,Monitor 24 pol,Monitores,1,980.0
+2026-04-08,Monitor 27 pol,Monitores,1,1450.0
+2026-04-08,Hub USB-C,Acessórios,4,120.0
+2026-04-08,Cabo HDMI,Acessórios,8,35.0
+2026-04-08,Mousepad Grande,Acessórios,6,60.0
+2026-04-08,Suporte para Notebook,Acessórios,2,95.0
+2026-04-09,Teclado Mecânico,Periféricos,4,320.0
+2026-04-09,Mouse Gamer,Periféricos,7,150.0
+2026-04-09,Webcam Full HD,Periféricos,1,280.0
+2026-04-09,Headset USB,Áudio,1,210.0
+2026-04-09,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-04-09,Monitor 24 pol,Monitores,2,980.0
+2026-04-09,Monitor 27 pol,Monitores,1,1450.0
+2026-04-09,Hub USB-C,Acessórios,4,120.0
+2026-04-09,Cabo HDMI,Acessórios,6,35.0
+2026-04-09,Mousepad Grande,Acessórios,6,60.0
+2026-04-09,Suporte para Notebook,Acessórios,1,95.0
+2026-04-10,Teclado Mecânico,Periféricos,2,320.0
+2026-04-10,Mouse Gamer,Periféricos,4,150.0
+2026-04-10,Webcam Full HD,Periféricos,1,280.0
+2026-04-10,Headset USB,Áudio,1,210.0
+2026-04-10,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-04-10,Microfone Condensador,Áudio,1,390.0
+2026-04-10,Monitor 24 pol,Monitores,1,980.0
+2026-04-10,Monitor 27 pol,Monitores,1,1450.0
+2026-04-10,Hub USB-C,Acessórios,2,120.0
+2026-04-10,Cabo HDMI,Acessórios,3,35.0
+2026-04-10,Mousepad Grande,Acessórios,4,60.0
+2026-04-10,Suporte para Notebook,Acessórios,2,95.0
+2026-04-11,Teclado Mecânico,Periféricos,4,320.0
+2026-04-11,Mouse Gamer,Periféricos,4,150.0
+2026-04-11,Webcam Full HD,Periféricos,1,280.0
+2026-04-11,Headset USB,Áudio,2,210.0
+2026-04-11,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-04-11,Microfone Condensador,Áudio,1,390.0
+2026-04-11,Monitor 24 pol,Monitores,1,980.0
+2026-04-11,Monitor 27 pol,Monitores,1,1450.0
+2026-04-11,Hub USB-C,Acessórios,5,120.0
+2026-04-11,Cabo HDMI,Acessórios,8,35.0
+2026-04-11,Mousepad Grande,Acessórios,5,60.0
+2026-04-11,Suporte para Notebook,Acessórios,3,95.0
+2026-04-12,Teclado Mecânico,Periféricos,4,320.0
+2026-04-12,Mouse Gamer,Periféricos,4,150.0
+2026-04-12,Webcam Full HD,Periféricos,1,280.0
+2026-04-12,Headset USB,Áudio,1,210.0
+2026-04-12,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-04-12,Microfone Condensador,Áudio,1,390.0
+2026-04-12,Monitor 24 pol,Monitores,1,980.0
+2026-04-12,Monitor 27 pol,Monitores,1,1450.0
+2026-04-12,Hub USB-C,Acessórios,2,120.0
+2026-04-12,Cabo HDMI,Acessórios,4,35.0
+2026-04-12,Mousepad Grande,Acessórios,3,60.0
+2026-04-12,Suporte para Notebook,Acessórios,2,95.0
+2026-04-13,Teclado Mecânico,Periféricos,3,320.0
+2026-04-13,Mouse Gamer,Periféricos,3,150.0
+2026-04-13,Webcam Full HD,Periféricos,2,280.0
+2026-04-13,Headset USB,Áudio,1,210.0
+2026-04-13,Microfone Condensador,Áudio,1,390.0
+2026-04-13,Monitor 24 pol,Monitores,1,980.0
+2026-04-13,Monitor 27 pol,Monitores,1,1450.0
+2026-04-13,Hub USB-C,Acessórios,2,120.0
+2026-04-13,Cabo HDMI,Acessórios,3,35.0
+2026-04-13,Mousepad Grande,Acessórios,3,60.0
+2026-04-13,Suporte para Notebook,Acessórios,2,95.0
+2026-04-14,Teclado Mecânico,Periféricos,4,320.0
+2026-04-14,Mouse Gamer,Periféricos,6,150.0
+2026-04-14,Webcam Full HD,Periféricos,1,280.0
+2026-04-14,Headset USB,Áudio,3,210.0
+2026-04-14,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-04-14,Microfone Condensador,Áudio,1,390.0
+2026-04-14,Monitor 24 pol,Monitores,1,980.0
+2026-04-14,Monitor 27 pol,Monitores,1,1450.0
+2026-04-14,Hub USB-C,Acessórios,7,120.0
+2026-04-14,Cabo HDMI,Acessórios,8,35.0
+2026-04-14,Mousepad Grande,Acessórios,6,60.0
+2026-04-14,Suporte para Notebook,Acessórios,3,95.0
+2026-04-15,Teclado Mecânico,Periféricos,4,320.0
+2026-04-15,Mouse Gamer,Periféricos,3,150.0
+2026-04-15,Webcam Full HD,Periféricos,1,280.0
+2026-04-15,Headset USB,Áudio,2,210.0
+2026-04-15,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-04-15,Microfone Condensador,Áudio,1,390.0
+2026-04-15,Monitor 24 pol,Monitores,2,980.0
+2026-04-15,Monitor 27 pol,Monitores,1,1450.0
+2026-04-15,Hub USB-C,Acessórios,5,120.0
+2026-04-15,Cabo HDMI,Acessórios,3,35.0
+2026-04-15,Mousepad Grande,Acessórios,3,60.0
+2026-04-15,Suporte para Notebook,Acessórios,3,95.0
+2026-04-16,Teclado Mecânico,Periféricos,3,320.0
+2026-04-16,Mouse Gamer,Periféricos,6,150.0
+2026-04-16,Webcam Full HD,Periféricos,3,280.0
+2026-04-16,Headset USB,Áudio,4,210.0
+2026-04-16,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-04-16,Microfone Condensador,Áudio,1,390.0
+2026-04-16,Monitor 24 pol,Monitores,1,980.0
+2026-04-16,Monitor 27 pol,Monitores,1,1450.0
+2026-04-16,Hub USB-C,Acessórios,4,120.0
+2026-04-16,Cabo HDMI,Acessórios,9,35.0
+2026-04-16,Mousepad Grande,Acessórios,2,60.0
+2026-04-16,Suporte para Notebook,Acessórios,3,95.0
+2026-04-17,Teclado Mecânico,Periféricos,4,320.0
+2026-04-17,Mouse Gamer,Periféricos,7,150.0
+2026-04-17,Webcam Full HD,Periféricos,1,280.0
+2026-04-17,Headset USB,Áudio,4,210.0
+2026-04-17,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-04-17,Microfone Condensador,Áudio,1,390.0
+2026-04-17,Monitor 24 pol,Monitores,1,980.0
+2026-04-17,Hub USB-C,Acessórios,5,120.0
+2026-04-17,Cabo HDMI,Acessórios,6,35.0
+2026-04-17,Mousepad Grande,Acessórios,3,60.0
+2026-04-17,Suporte para Notebook,Acessórios,2,95.0
+2026-04-18,Teclado Mecânico,Periféricos,3,320.0
+2026-04-18,Mouse Gamer,Periféricos,2,150.0
+2026-04-18,Webcam Full HD,Periféricos,3,280.0
+2026-04-18,Headset USB,Áudio,1,210.0
+2026-04-18,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-04-18,Microfone Condensador,Áudio,1,390.0
+2026-04-18,Monitor 24 pol,Monitores,1,980.0
+2026-04-18,Monitor 27 pol,Monitores,1,1450.0
+2026-04-18,Hub USB-C,Acessórios,6,120.0
+2026-04-18,Cabo HDMI,Acessórios,5,35.0
+2026-04-18,Mousepad Grande,Acessórios,2,60.0
+2026-04-18,Suporte para Notebook,Acessórios,3,95.0
+2026-04-19,Teclado Mecânico,Periféricos,4,320.0
+2026-04-19,Mouse Gamer,Periféricos,4,150.0
+2026-04-19,Webcam Full HD,Periféricos,1,280.0
+2026-04-19,Headset USB,Áudio,4,210.0
+2026-04-19,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-04-19,Monitor 24 pol,Monitores,2,980.0
+2026-04-19,Hub USB-C,Acessórios,3,120.0
+2026-04-19,Cabo HDMI,Acessórios,3,35.0
+2026-04-19,Mousepad Grande,Acessórios,3,60.0
+2026-04-19,Suporte para Notebook,Acessórios,1,95.0
+2026-04-20,Teclado Mecânico,Periféricos,2,320.0
+2026-04-20,Mouse Gamer,Periféricos,6,150.0
+2026-04-20,Webcam Full HD,Periféricos,2,280.0
+2026-04-20,Headset USB,Áudio,3,210.0
+2026-04-20,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-04-20,Microfone Condensador,Áudio,1,390.0
+2026-04-20,Monitor 24 pol,Monitores,1,980.0
+2026-04-20,Monitor 27 pol,Monitores,1,1450.0
+2026-04-20,Hub USB-C,Acessórios,7,120.0
+2026-04-20,Cabo HDMI,Acessórios,8,35.0
+2026-04-20,Mousepad Grande,Acessórios,5,60.0
+2026-04-20,Suporte para Notebook,Acessórios,3,95.0
+2026-04-21,Teclado Mecânico,Periféricos,4,320.0
+2026-04-21,Mouse Gamer,Periféricos,1,150.0
+2026-04-21,Webcam Full HD,Periféricos,2,280.0
+2026-04-21,Headset USB,Áudio,3,210.0
+2026-04-21,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-04-21,Microfone Condensador,Áudio,1,390.0
+2026-04-21,Monitor 24 pol,Monitores,1,980.0
+2026-04-21,Monitor 27 pol,Monitores,1,1450.0
+2026-04-21,Hub USB-C,Acessórios,5,120.0
+2026-04-21,Cabo HDMI,Acessórios,2,35.0
+2026-04-21,Mousepad Grande,Acessórios,4,60.0
+2026-04-21,Suporte para Notebook,Acessórios,2,95.0
+2026-04-22,Teclado Mecânico,Periféricos,2,320.0
+2026-04-22,Mouse Gamer,Periféricos,6,150.0
+2026-04-22,Webcam Full HD,Periféricos,1,280.0
+2026-04-22,Headset USB,Áudio,2,210.0
+2026-04-22,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-04-22,Microfone Condensador,Áudio,1,390.0
+2026-04-22,Monitor 24 pol,Monitores,1,980.0
+2026-04-22,Hub USB-C,Acessórios,3,120.0
+2026-04-22,Cabo HDMI,Acessórios,6,35.0
+2026-04-22,Mousepad Grande,Acessórios,4,60.0
+2026-04-22,Suporte para Notebook,Acessórios,1,95.0
+2026-04-23,Teclado Mecânico,Periféricos,4,320.0
+2026-04-23,Mouse Gamer,Periféricos,3,150.0
+2026-04-23,Webcam Full HD,Periféricos,3,280.0
+2026-04-23,Headset USB,Áudio,2,210.0
+2026-04-23,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-04-23,Microfone Condensador,Áudio,1,390.0
+2026-04-23,Monitor 24 pol,Monitores,1,980.0
+2026-04-23,Monitor 27 pol,Monitores,1,1450.0
+2026-04-23,Hub USB-C,Acessórios,7,120.0
+2026-04-23,Cabo HDMI,Acessórios,5,35.0
+2026-04-23,Mousepad Grande,Acessórios,4,60.0
+2026-04-23,Suporte para Notebook,Acessórios,2,95.0
+2026-04-24,Teclado Mecânico,Periféricos,3,320.0
+2026-04-24,Mouse Gamer,Periféricos,8,150.0
+2026-04-24,Webcam Full HD,Periféricos,2,280.0
+2026-04-24,Headset USB,Áudio,2,210.0
+2026-04-24,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-04-24,Microfone Condensador,Áudio,1,390.0
+2026-04-24,Monitor 24 pol,Monitores,1,980.0
+2026-04-24,Monitor 27 pol,Monitores,1,1450.0
+2026-04-24,Hub USB-C,Acessórios,4,120.0
+2026-04-24,Cabo HDMI,Acessórios,4,35.0
+2026-04-24,Mousepad Grande,Acessórios,4,60.0
+2026-04-24,Suporte para Notebook,Acessórios,2,95.0
+2026-04-25,Mouse Gamer,Periféricos,7,150.0
+2026-04-25,Webcam Full HD,Periféricos,2,280.0
+2026-04-25,Headset USB,Áudio,4,210.0
+2026-04-25,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-04-25,Microfone Condensador,Áudio,1,390.0
+2026-04-25,Monitor 24 pol,Monitores,2,980.0
+2026-04-25,Monitor 27 pol,Monitores,1,1450.0
+2026-04-25,Hub USB-C,Acessórios,4,120.0
+2026-04-25,Cabo HDMI,Acessórios,14,35.0
+2026-04-25,Mousepad Grande,Acessórios,3,60.0
+2026-04-25,Suporte para Notebook,Acessórios,2,95.0
+2026-04-26,Teclado Mecânico,Periféricos,5,320.0
+2026-04-26,Mouse Gamer,Periféricos,3,150.0
+2026-04-26,Webcam Full HD,Periféricos,1,280.0
+2026-04-26,Headset USB,Áudio,1,210.0
+2026-04-26,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-04-26,Microfone Condensador,Áudio,1,390.0
+2026-04-26,Monitor 24 pol,Monitores,2,980.0
+2026-04-26,Hub USB-C,Acessórios,6,120.0
+2026-04-26,Cabo HDMI,Acessórios,9,35.0
+2026-04-26,Mousepad Grande,Acessórios,3,60.0
+2026-04-26,Suporte para Notebook,Acessórios,2,95.0
+2026-04-27,Teclado Mecânico,Periféricos,4,320.0
+2026-04-27,Mouse Gamer,Periféricos,6,150.0
+2026-04-27,Webcam Full HD,Periféricos,2,280.0
+2026-04-27,Headset USB,Áudio,1,210.0
+2026-04-27,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-04-27,Monitor 24 pol,Monitores,2,980.0
+2026-04-27,Monitor 27 pol,Monitores,1,1450.0
+2026-04-27,Hub USB-C,Acessórios,4,120.0
+2026-04-27,Cabo HDMI,Acessórios,7,35.0
+2026-04-27,Mousepad Grande,Acessórios,1,60.0
+2026-04-27,Suporte para Notebook,Acessórios,3,95.0
+2026-04-28,Teclado Mecânico,Periféricos,2,320.0
+2026-04-28,Mouse Gamer,Periféricos,5,150.0
+2026-04-28,Webcam Full HD,Periféricos,2,280.0
+2026-04-28,Headset USB,Áudio,2,210.0
+2026-04-28,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-04-28,Microfone Condensador,Áudio,1,390.0
+2026-04-28,Monitor 24 pol,Monitores,1,980.0
+2026-04-28,Monitor 27 pol,Monitores,1,1450.0
+2026-04-28,Hub USB-C,Acessórios,2,120.0
+2026-04-28,Cabo HDMI,Acessórios,7,35.0
+2026-04-28,Mousepad Grande,Acessórios,4,60.0
+2026-04-28,Suporte para Notebook,Acessórios,3,95.0
+2026-04-29,Teclado Mecânico,Periféricos,3,320.0
+2026-04-29,Mouse Gamer,Periféricos,4,150.0
+2026-04-29,Webcam Full HD,Periféricos,2,280.0
+2026-04-29,Headset USB,Áudio,2,210.0
+2026-04-29,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-04-29,Microfone Condensador,Áudio,1,390.0
+2026-04-29,Monitor 24 pol,Monitores,2,980.0
+2026-04-29,Monitor 27 pol,Monitores,1,1450.0
+2026-04-29,Hub USB-C,Acessórios,3,120.0
+2026-04-29,Cabo HDMI,Acessórios,8,35.0
+2026-04-29,Mousepad Grande,Acessórios,1,60.0
+2026-04-30,Teclado Mecânico,Periféricos,3,320.0
+2026-04-30,Mouse Gamer,Periféricos,5,150.0
+2026-04-30,Webcam Full HD,Periféricos,2,280.0
+2026-04-30,Headset USB,Áudio,2,210.0
+2026-04-30,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-04-30,Monitor 24 pol,Monitores,1,980.0
+2026-04-30,Hub USB-C,Acessórios,4,120.0
+2026-04-30,Cabo HDMI,Acessórios,7,35.0
+2026-04-30,Mousepad Grande,Acessórios,1,60.0
+2026-04-30,Suporte para Notebook,Acessórios,2,95.0
+2026-05-01,Teclado Mecânico,Periféricos,4,320.0
+2026-05-01,Mouse Gamer,Periféricos,8,150.0
+2026-05-01,Webcam Full HD,Periféricos,1,280.0
+2026-05-01,Headset USB,Áudio,3,210.0
+2026-05-01,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-05-01,Monitor 24 pol,Monitores,2,980.0
+2026-05-01,Monitor 27 pol,Monitores,1,1450.0
+2026-05-01,Hub USB-C,Acessórios,3,120.0
+2026-05-01,Cabo HDMI,Acessórios,7,35.0
+2026-05-01,Mousepad Grande,Acessórios,4,60.0
+2026-05-01,Suporte para Notebook,Acessórios,2,95.0
+2026-05-02,Teclado Mecânico,Periféricos,6,320.0
+2026-05-02,Mouse Gamer,Periféricos,6,150.0
+2026-05-02,Headset USB,Áudio,2,210.0
+2026-05-02,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-05-02,Microfone Condensador,Áudio,1,390.0
+2026-05-02,Monitor 24 pol,Monitores,1,980.0
+2026-05-02,Monitor 27 pol,Monitores,1,1450.0
+2026-05-02,Hub USB-C,Acessórios,2,120.0
+2026-05-02,Cabo HDMI,Acessórios,9,35.0
+2026-05-02,Mousepad Grande,Acessórios,4,60.0
+2026-05-02,Suporte para Notebook,Acessórios,2,95.0
+2026-05-03,Teclado Mecânico,Periféricos,4,320.0
+2026-05-03,Mouse Gamer,Periféricos,6,150.0
+2026-05-03,Webcam Full HD,Periféricos,2,280.0
+2026-05-03,Headset USB,Áudio,1,210.0
+2026-05-03,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-05-03,Microfone Condensador,Áudio,1,390.0
+2026-05-03,Monitor 24 pol,Monitores,2,980.0
+2026-05-03,Monitor 27 pol,Monitores,1,1450.0
+2026-05-03,Cabo HDMI,Acessórios,6,35.0
+2026-05-03,Mousepad Grande,Acessórios,1,60.0
+2026-05-03,Suporte para Notebook,Acessórios,2,95.0
+2026-05-04,Teclado Mecânico,Periféricos,3,320.0
+2026-05-04,Mouse Gamer,Periféricos,4,150.0
+2026-05-04,Webcam Full HD,Periféricos,1,280.0
+2026-05-04,Headset USB,Áudio,1,210.0
+2026-05-04,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-05-04,Microfone Condensador,Áudio,1,390.0
+2026-05-04,Monitor 24 pol,Monitores,2,980.0
+2026-05-04,Monitor 27 pol,Monitores,1,1450.0
+2026-05-04,Hub USB-C,Acessórios,3,120.0
+2026-05-04,Cabo HDMI,Acessórios,9,35.0
+2026-05-04,Mousepad Grande,Acessórios,2,60.0
+2026-05-04,Suporte para Notebook,Acessórios,3,95.0
+2026-05-05,Teclado Mecânico,Periféricos,3,320.0
+2026-05-05,Mouse Gamer,Periféricos,5,150.0
+2026-05-05,Webcam Full HD,Periféricos,2,280.0
+2026-05-05,Headset USB,Áudio,2,210.0
+2026-05-05,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-05-05,Microfone Condensador,Áudio,1,390.0
+2026-05-05,Monitor 24 pol,Monitores,2,980.0
+2026-05-05,Monitor 27 pol,Monitores,1,1450.0
+2026-05-05,Hub USB-C,Acessórios,6,120.0
+2026-05-05,Cabo HDMI,Acessórios,8,35.0
+2026-05-05,Mousepad Grande,Acessórios,2,60.0
+2026-05-05,Suporte para Notebook,Acessórios,3,95.0
+2026-05-06,Teclado Mecânico,Periféricos,2,320.0
+2026-05-06,Mouse Gamer,Periféricos,1,150.0
+2026-05-06,Webcam Full HD,Periféricos,2,280.0
+2026-05-06,Headset USB,Áudio,4,210.0
+2026-05-06,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-05-06,Microfone Condensador,Áudio,1,390.0
+2026-05-06,Monitor 24 pol,Monitores,2,980.0
+2026-05-06,Monitor 27 pol,Monitores,1,1450.0
+2026-05-06,Hub USB-C,Acessórios,3,120.0
+2026-05-06,Cabo HDMI,Acessórios,8,35.0
+2026-05-06,Mousepad Grande,Acessórios,2,60.0
+2026-05-06,Suporte para Notebook,Acessórios,2,95.0
+2026-05-07,Teclado Mecânico,Periféricos,2,320.0
+2026-05-07,Mouse Gamer,Periféricos,1,150.0
+2026-05-07,Webcam Full HD,Periféricos,1,280.0
+2026-05-07,Headset USB,Áudio,4,210.0
+2026-05-07,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-05-07,Microfone Condensador,Áudio,1,390.0
+2026-05-07,Monitor 24 pol,Monitores,1,980.0
+2026-05-07,Monitor 27 pol,Monitores,1,1450.0
+2026-05-07,Hub USB-C,Acessórios,4,120.0
+2026-05-07,Cabo HDMI,Acessórios,7,35.0
+2026-05-07,Mousepad Grande,Acessórios,3,60.0
+2026-05-07,Suporte para Notebook,Acessórios,1,95.0
+2026-05-08,Teclado Mecânico,Periféricos,2,320.0
+2026-05-08,Mouse Gamer,Periféricos,7,150.0
+2026-05-08,Webcam Full HD,Periféricos,1,280.0
+2026-05-08,Headset USB,Áudio,3,210.0
+2026-05-08,Microfone Condensador,Áudio,1,390.0
+2026-05-08,Monitor 24 pol,Monitores,1,980.0
+2026-05-08,Monitor 27 pol,Monitores,1,1450.0
+2026-05-08,Hub USB-C,Acessórios,3,120.0
+2026-05-08,Cabo HDMI,Acessórios,6,35.0
+2026-05-08,Mousepad Grande,Acessórios,4,60.0
+2026-05-08,Suporte para Notebook,Acessórios,1,95.0
+2026-05-09,Teclado Mecânico,Periféricos,4,320.0
+2026-05-09,Mouse Gamer,Periféricos,4,150.0
+2026-05-09,Webcam Full HD,Periféricos,2,280.0
+2026-05-09,Headset USB,Áudio,3,210.0
+2026-05-09,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-05-09,Microfone Condensador,Áudio,1,390.0
+2026-05-09,Monitor 24 pol,Monitores,1,980.0
+2026-05-09,Monitor 27 pol,Monitores,1,1450.0
+2026-05-09,Hub USB-C,Acessórios,1,120.0
+2026-05-09,Cabo HDMI,Acessórios,5,35.0
+2026-05-09,Mousepad Grande,Acessórios,5,60.0
+2026-05-09,Suporte para Notebook,Acessórios,1,95.0
+2026-05-10,Teclado Mecânico,Periféricos,5,320.0
+2026-05-10,Mouse Gamer,Periféricos,4,150.0
+2026-05-10,Webcam Full HD,Periféricos,2,280.0
+2026-05-10,Headset USB,Áudio,1,210.0
+2026-05-10,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-05-10,Microfone Condensador,Áudio,1,390.0
+2026-05-10,Monitor 24 pol,Monitores,2,980.0
+2026-05-10,Monitor 27 pol,Monitores,1,1450.0
+2026-05-10,Hub USB-C,Acessórios,6,120.0
+2026-05-10,Cabo HDMI,Acessórios,7,35.0
+2026-05-10,Mousepad Grande,Acessórios,2,60.0
+2026-05-10,Suporte para Notebook,Acessórios,3,95.0
+2026-05-11,Teclado Mecânico,Periféricos,1,320.0
+2026-05-11,Mouse Gamer,Periféricos,4,150.0
+2026-05-11,Webcam Full HD,Periféricos,2,280.0
+2026-05-11,Headset USB,Áudio,3,210.0
+2026-05-11,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-05-11,Microfone Condensador,Áudio,1,390.0
+2026-05-11,Monitor 27 pol,Monitores,1,1450.0
+2026-05-11,Hub USB-C,Acessórios,4,120.0
+2026-05-11,Cabo HDMI,Acessórios,5,35.0
+2026-05-11,Mousepad Grande,Acessórios,5,60.0
+2026-05-11,Suporte para Notebook,Acessórios,2,95.0
+2026-05-12,Teclado Mecânico,Periféricos,1,320.0
+2026-05-12,Mouse Gamer,Periféricos,6,150.0
+2026-05-12,Webcam Full HD,Periféricos,1,280.0
+2026-05-12,Headset USB,Áudio,4,210.0
+2026-05-12,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-05-12,Monitor 24 pol,Monitores,2,980.0
+2026-05-12,Monitor 27 pol,Monitores,1,1450.0
+2026-05-12,Hub USB-C,Acessórios,1,120.0
+2026-05-12,Cabo HDMI,Acessórios,8,35.0
+2026-05-12,Mousepad Grande,Acessórios,4,60.0
+2026-05-12,Suporte para Notebook,Acessórios,2,95.0
+2026-05-13,Teclado Mecânico,Periféricos,3,320.0
+2026-05-13,Mouse Gamer,Periféricos,6,150.0
+2026-05-13,Webcam Full HD,Periféricos,1,280.0
+2026-05-13,Headset USB,Áudio,4,210.0
+2026-05-13,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-05-13,Microfone Condensador,Áudio,1,390.0
+2026-05-13,Monitor 24 pol,Monitores,2,980.0
+2026-05-13,Hub USB-C,Acessórios,4,120.0
+2026-05-13,Cabo HDMI,Acessórios,9,35.0
+2026-05-13,Mousepad Grande,Acessórios,3,60.0
+2026-05-13,Suporte para Notebook,Acessórios,2,95.0
+2026-05-14,Teclado Mecânico,Periféricos,3,320.0
+2026-05-14,Mouse Gamer,Periféricos,7,150.0
+2026-05-14,Webcam Full HD,Periféricos,1,280.0
+2026-05-14,Headset USB,Áudio,2,210.0
+2026-05-14,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-05-14,Microfone Condensador,Áudio,1,390.0
+2026-05-14,Monitor 24 pol,Monitores,1,980.0
+2026-05-14,Hub USB-C,Acessórios,2,120.0
+2026-05-14,Cabo HDMI,Acessórios,3,35.0
+2026-05-14,Mousepad Grande,Acessórios,1,60.0
+2026-05-14,Suporte para Notebook,Acessórios,2,95.0
+2026-05-15,Teclado Mecânico,Periféricos,3,320.0
+2026-05-15,Mouse Gamer,Periféricos,5,150.0
+2026-05-15,Webcam Full HD,Periféricos,1,280.0
+2026-05-15,Headset USB,Áudio,1,210.0
+2026-05-15,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-05-15,Monitor 24 pol,Monitores,1,980.0
+2026-05-15,Monitor 27 pol,Monitores,1,1450.0
+2026-05-15,Hub USB-C,Acessórios,2,120.0
+2026-05-15,Cabo HDMI,Acessórios,6,35.0
+2026-05-15,Mousepad Grande,Acessórios,3,60.0
+2026-05-15,Suporte para Notebook,Acessórios,4,95.0
+2026-05-16,Teclado Mecânico,Periféricos,1,320.0
+2026-05-16,Mouse Gamer,Periféricos,5,150.0
+2026-05-16,Webcam Full HD,Periféricos,1,280.0
+2026-05-16,Headset USB,Áudio,2,210.0
+2026-05-16,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-05-16,Microfone Condensador,Áudio,1,390.0
+2026-05-16,Monitor 24 pol,Monitores,1,980.0
+2026-05-16,Monitor 27 pol,Monitores,1,1450.0
+2026-05-16,Hub USB-C,Acessórios,5,120.0
+2026-05-16,Cabo HDMI,Acessórios,9,35.0
+2026-05-16,Mousepad Grande,Acessórios,3,60.0
+2026-05-16,Suporte para Notebook,Acessórios,3,95.0
+2026-05-17,Teclado Mecânico,Periféricos,3,320.0
+2026-05-17,Mouse Gamer,Periféricos,1,150.0
+2026-05-17,Webcam Full HD,Periféricos,2,280.0
+2026-05-17,Headset USB,Áudio,2,210.0
+2026-05-17,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-05-17,Microfone Condensador,Áudio,1,390.0
+2026-05-17,Monitor 24 pol,Monitores,1,980.0
+2026-05-17,Monitor 27 pol,Monitores,1,1450.0
+2026-05-17,Hub USB-C,Acessórios,4,120.0
+2026-05-17,Cabo HDMI,Acessórios,8,35.0
+2026-05-17,Mousepad Grande,Acessórios,4,60.0
+2026-05-17,Suporte para Notebook,Acessórios,3,95.0
+2026-05-18,Teclado Mecânico,Periféricos,2,320.0
+2026-05-18,Mouse Gamer,Periféricos,7,150.0
+2026-05-18,Webcam Full HD,Periféricos,2,280.0
+2026-05-18,Headset USB,Áudio,5,210.0
+2026-05-18,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-05-18,Microfone Condensador,Áudio,1,390.0
+2026-05-18,Monitor 24 pol,Monitores,1,980.0
+2026-05-18,Monitor 27 pol,Monitores,1,1450.0
+2026-05-18,Hub USB-C,Acessórios,4,120.0
+2026-05-18,Cabo HDMI,Acessórios,3,35.0
+2026-05-18,Mousepad Grande,Acessórios,2,60.0
+2026-05-18,Suporte para Notebook,Acessórios,2,95.0
+2026-05-19,Teclado Mecânico,Periféricos,3,320.0
+2026-05-19,Mouse Gamer,Periféricos,5,150.0
+2026-05-19,Webcam Full HD,Periféricos,2,280.0
+2026-05-19,Headset USB,Áudio,2,210.0
+2026-05-19,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-05-19,Microfone Condensador,Áudio,1,390.0
+2026-05-19,Monitor 24 pol,Monitores,1,980.0
+2026-05-19,Monitor 27 pol,Monitores,1,1450.0
+2026-05-19,Hub USB-C,Acessórios,1,120.0
+2026-05-19,Cabo HDMI,Acessórios,6,35.0
+2026-05-19,Mousepad Grande,Acessórios,3,60.0
+2026-05-19,Suporte para Notebook,Acessórios,1,95.0
+2026-05-20,Teclado Mecânico,Periféricos,1,320.0
+2026-05-20,Mouse Gamer,Periféricos,4,150.0
+2026-05-20,Headset USB,Áudio,3,210.0
+2026-05-20,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-05-20,Monitor 24 pol,Monitores,1,980.0
+2026-05-20,Monitor 27 pol,Monitores,1,1450.0
+2026-05-20,Hub USB-C,Acessórios,3,120.0
+2026-05-20,Cabo HDMI,Acessórios,5,35.0
+2026-05-20,Mousepad Grande,Acessórios,3,60.0
+2026-05-20,Suporte para Notebook,Acessórios,2,95.0
+2026-05-21,Teclado Mecânico,Periféricos,1,320.0
+2026-05-21,Mouse Gamer,Periféricos,5,150.0
+2026-05-21,Webcam Full HD,Periféricos,1,280.0
+2026-05-21,Headset USB,Áudio,5,210.0
+2026-05-21,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-05-21,Microfone Condensador,Áudio,1,390.0
+2026-05-21,Monitor 24 pol,Monitores,2,980.0
+2026-05-21,Monitor 27 pol,Monitores,1,1450.0
+2026-05-21,Hub USB-C,Acessórios,4,120.0
+2026-05-21,Cabo HDMI,Acessórios,4,35.0
+2026-05-21,Mousepad Grande,Acessórios,6,60.0
+2026-05-21,Suporte para Notebook,Acessórios,2,95.0
+2026-05-22,Teclado Mecânico,Periféricos,3,320.0
+2026-05-22,Mouse Gamer,Periféricos,7,150.0
+2026-05-22,Webcam Full HD,Periféricos,1,280.0
+2026-05-22,Headset USB,Áudio,2,210.0
+2026-05-22,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-05-22,Microfone Condensador,Áudio,1,390.0
+2026-05-22,Monitor 24 pol,Monitores,1,980.0
+2026-05-22,Monitor 27 pol,Monitores,1,1450.0
+2026-05-22,Hub USB-C,Acessórios,2,120.0
+2026-05-22,Cabo HDMI,Acessórios,4,35.0
+2026-05-22,Mousepad Grande,Acessórios,3,60.0
+2026-05-22,Suporte para Notebook,Acessórios,3,95.0
+2026-05-23,Teclado Mecânico,Periféricos,5,320.0
+2026-05-23,Mouse Gamer,Periféricos,10,150.0
+2026-05-23,Webcam Full HD,Periféricos,1,280.0
+2026-05-23,Headset USB,Áudio,2,210.0
+2026-05-23,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-05-23,Microfone Condensador,Áudio,1,390.0
+2026-05-23,Monitor 27 pol,Monitores,1,1450.0
+2026-05-23,Hub USB-C,Acessórios,3,120.0
+2026-05-23,Cabo HDMI,Acessórios,10,35.0
+2026-05-23,Mousepad Grande,Acessórios,2,60.0
+2026-05-23,Suporte para Notebook,Acessórios,3,95.0
+2026-05-24,Teclado Mecânico,Periféricos,5,320.0
+2026-05-24,Mouse Gamer,Periféricos,5,150.0
+2026-05-24,Webcam Full HD,Periféricos,2,280.0
+2026-05-24,Headset USB,Áudio,1,210.0
+2026-05-24,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-05-24,Microfone Condensador,Áudio,1,390.0
+2026-05-24,Monitor 27 pol,Monitores,1,1450.0
+2026-05-24,Hub USB-C,Acessórios,5,120.0
+2026-05-24,Cabo HDMI,Acessórios,2,35.0
+2026-05-24,Mousepad Grande,Acessórios,2,60.0
+2026-05-24,Suporte para Notebook,Acessórios,2,95.0
+2026-05-25,Teclado Mecânico,Periféricos,2,320.0
+2026-05-25,Mouse Gamer,Periféricos,4,150.0
+2026-05-25,Webcam Full HD,Periféricos,1,280.0
+2026-05-25,Headset USB,Áudio,1,210.0
+2026-05-25,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-05-25,Microfone Condensador,Áudio,1,390.0
+2026-05-25,Monitor 24 pol,Monitores,1,980.0
+2026-05-25,Monitor 27 pol,Monitores,1,1450.0
+2026-05-25,Hub USB-C,Acessórios,5,120.0
+2026-05-25,Cabo HDMI,Acessórios,6,35.0
+2026-05-25,Mousepad Grande,Acessórios,5,60.0
+2026-05-25,Suporte para Notebook,Acessórios,2,95.0
+2026-05-26,Teclado Mecânico,Periféricos,4,320.0
+2026-05-26,Mouse Gamer,Periféricos,7,150.0
+2026-05-26,Webcam Full HD,Periféricos,1,280.0
+2026-05-26,Headset USB,Áudio,3,210.0
+2026-05-26,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-05-26,Monitor 24 pol,Monitores,1,980.0
+2026-05-26,Monitor 27 pol,Monitores,1,1450.0
+2026-05-26,Hub USB-C,Acessórios,5,120.0
+2026-05-26,Cabo HDMI,Acessórios,7,35.0
+2026-05-26,Mousepad Grande,Acessórios,3,60.0
+2026-05-26,Suporte para Notebook,Acessórios,3,95.0
+2026-05-27,Teclado Mecânico,Periféricos,2,320.0
+2026-05-27,Mouse Gamer,Periféricos,5,150.0
+2026-05-27,Webcam Full HD,Periféricos,2,280.0
+2026-05-27,Headset USB,Áudio,4,210.0
+2026-05-27,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-05-27,Microfone Condensador,Áudio,1,390.0
+2026-05-27,Monitor 24 pol,Monitores,1,980.0
+2026-05-27,Hub USB-C,Acessórios,2,120.0
+2026-05-27,Cabo HDMI,Acessórios,3,35.0
+2026-05-27,Mousepad Grande,Acessórios,3,60.0
+2026-05-27,Suporte para Notebook,Acessórios,2,95.0
+2026-05-28,Teclado Mecânico,Periféricos,3,320.0
+2026-05-28,Mouse Gamer,Periféricos,8,150.0
+2026-05-28,Webcam Full HD,Periféricos,2,280.0
+2026-05-28,Headset USB,Áudio,5,210.0
+2026-05-28,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-05-28,Microfone Condensador,Áudio,1,390.0
+2026-05-28,Monitor 24 pol,Monitores,1,980.0
+2026-05-28,Monitor 27 pol,Monitores,1,1450.0
+2026-05-28,Hub USB-C,Acessórios,3,120.0
+2026-05-28,Cabo HDMI,Acessórios,8,35.0
+2026-05-28,Mousepad Grande,Acessórios,6,60.0
+2026-05-28,Suporte para Notebook,Acessórios,2,95.0
+2026-05-29,Teclado Mecânico,Periféricos,3,320.0
+2026-05-29,Mouse Gamer,Periféricos,6,150.0
+2026-05-29,Webcam Full HD,Periféricos,1,280.0
+2026-05-29,Headset USB,Áudio,2,210.0
+2026-05-29,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-05-29,Microfone Condensador,Áudio,1,390.0
+2026-05-29,Monitor 24 pol,Monitores,2,980.0
+2026-05-29,Monitor 27 pol,Monitores,1,1450.0
+2026-05-29,Hub USB-C,Acessórios,4,120.0
+2026-05-29,Cabo HDMI,Acessórios,8,35.0
+2026-05-29,Mousepad Grande,Acessórios,3,60.0
+2026-05-29,Suporte para Notebook,Acessórios,1,95.0
+2026-05-30,Teclado Mecânico,Periféricos,2,320.0
+2026-05-30,Mouse Gamer,Periféricos,6,150.0
+2026-05-30,Webcam Full HD,Periféricos,1,280.0
+2026-05-30,Headset USB,Áudio,3,210.0
+2026-05-30,Microfone Condensador,Áudio,1,390.0
+2026-05-30,Monitor 24 pol,Monitores,1,980.0
+2026-05-30,Monitor 27 pol,Monitores,1,1450.0
+2026-05-30,Hub USB-C,Acessórios,2,120.0
+2026-05-30,Cabo HDMI,Acessórios,4,35.0
+2026-05-30,Mousepad Grande,Acessórios,4,60.0
+2026-05-30,Suporte para Notebook,Acessórios,4,95.0
+2026-05-31,Teclado Mecânico,Periféricos,1,320.0
+2026-05-31,Mouse Gamer,Periféricos,4,150.0
+2026-05-31,Webcam Full HD,Periféricos,2,280.0
+2026-05-31,Headset USB,Áudio,3,210.0
+2026-05-31,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-05-31,Microfone Condensador,Áudio,1,390.0
+2026-05-31,Monitor 24 pol,Monitores,1,980.0
+2026-05-31,Monitor 27 pol,Monitores,1,1450.0
+2026-05-31,Hub USB-C,Acessórios,1,120.0
+2026-05-31,Cabo HDMI,Acessórios,4,35.0
+2026-05-31,Mousepad Grande,Acessórios,1,60.0
+2026-05-31,Suporte para Notebook,Acessórios,3,95.0
+2026-06-01,Teclado Mecânico,Periféricos,4,320.0
+2026-06-01,Mouse Gamer,Periféricos,3,150.0
+2026-06-01,Webcam Full HD,Periféricos,2,280.0
+2026-06-01,Headset USB,Áudio,5,210.0
+2026-06-01,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-06-01,Microfone Condensador,Áudio,1,390.0
+2026-06-01,Monitor 24 pol,Monitores,1,980.0
+2026-06-01,Monitor 27 pol,Monitores,1,1450.0
+2026-06-01,Hub USB-C,Acessórios,2,120.0
+2026-06-01,Cabo HDMI,Acessórios,5,35.0
+2026-06-01,Mousepad Grande,Acessórios,3,60.0
+2026-06-02,Teclado Mecânico,Periféricos,4,320.0
+2026-06-02,Mouse Gamer,Periféricos,4,150.0
+2026-06-02,Webcam Full HD,Periféricos,2,280.0
+2026-06-02,Headset USB,Áudio,2,210.0
+2026-06-02,Caixa de Som Bluetooth,Áudio,4,180.0
+2026-06-02,Monitor 24 pol,Monitores,1,980.0
+2026-06-02,Monitor 27 pol,Monitores,1,1450.0
+2026-06-02,Hub USB-C,Acessórios,8,120.0
+2026-06-02,Cabo HDMI,Acessórios,4,35.0
+2026-06-02,Mousepad Grande,Acessórios,6,60.0
+2026-06-02,Suporte para Notebook,Acessórios,1,95.0
+2026-06-03,Teclado Mecânico,Periféricos,5,320.0
+2026-06-03,Mouse Gamer,Periféricos,5,150.0
+2026-06-03,Webcam Full HD,Periféricos,3,280.0
+2026-06-03,Headset USB,Áudio,4,210.0
+2026-06-03,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-06-03,Microfone Condensador,Áudio,2,390.0
+2026-06-03,Monitor 24 pol,Monitores,1,980.0
+2026-06-03,Monitor 27 pol,Monitores,1,1450.0
+2026-06-03,Hub USB-C,Acessórios,7,120.0
+2026-06-03,Cabo HDMI,Acessórios,4,35.0
+2026-06-03,Mousepad Grande,Acessórios,3,60.0
+2026-06-03,Suporte para Notebook,Acessórios,2,95.0
+2026-06-04,Teclado Mecânico,Periféricos,4,320.0
+2026-06-04,Mouse Gamer,Periféricos,6,150.0
+2026-06-04,Webcam Full HD,Periféricos,1,280.0
+2026-06-04,Headset USB,Áudio,3,210.0
+2026-06-04,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-06-04,Microfone Condensador,Áudio,1,390.0
+2026-06-04,Monitor 24 pol,Monitores,1,980.0
+2026-06-04,Hub USB-C,Acessórios,4,120.0
+2026-06-04,Cabo HDMI,Acessórios,5,35.0
+2026-06-04,Mousepad Grande,Acessórios,5,60.0
+2026-06-04,Suporte para Notebook,Acessórios,1,95.0
+2026-06-05,Teclado Mecânico,Periféricos,4,320.0
+2026-06-05,Mouse Gamer,Periféricos,3,150.0
+2026-06-05,Webcam Full HD,Periféricos,2,280.0
+2026-06-05,Headset USB,Áudio,3,210.0
+2026-06-05,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-06-05,Microfone Condensador,Áudio,1,390.0
+2026-06-05,Monitor 24 pol,Monitores,1,980.0
+2026-06-05,Monitor 27 pol,Monitores,1,1450.0
+2026-06-05,Hub USB-C,Acessórios,4,120.0
+2026-06-05,Cabo HDMI,Acessórios,8,35.0
+2026-06-05,Mousepad Grande,Acessórios,4,60.0
+2026-06-06,Teclado Mecânico,Periféricos,2,320.0
+2026-06-06,Mouse Gamer,Periféricos,8,150.0
+2026-06-06,Webcam Full HD,Periféricos,2,280.0
+2026-06-06,Headset USB,Áudio,3,210.0
+2026-06-06,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-06-06,Microfone Condensador,Áudio,1,390.0
+2026-06-06,Monitor 24 pol,Monitores,2,980.0
+2026-06-06,Monitor 27 pol,Monitores,1,1450.0
+2026-06-06,Hub USB-C,Acessórios,2,120.0
+2026-06-06,Cabo HDMI,Acessórios,8,35.0
+2026-06-06,Mousepad Grande,Acessórios,5,60.0
+2026-06-06,Suporte para Notebook,Acessórios,1,95.0
+2026-06-07,Teclado Mecânico,Periféricos,3,320.0
+2026-06-07,Mouse Gamer,Periféricos,6,150.0
+2026-06-07,Webcam Full HD,Periféricos,2,280.0
+2026-06-07,Headset USB,Áudio,2,210.0
+2026-06-07,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-06-07,Microfone Condensador,Áudio,1,390.0
+2026-06-07,Monitor 24 pol,Monitores,1,980.0
+2026-06-07,Monitor 27 pol,Monitores,1,1450.0
+2026-06-07,Hub USB-C,Acessórios,4,120.0
+2026-06-07,Cabo HDMI,Acessórios,3,35.0
+2026-06-07,Mousepad Grande,Acessórios,2,60.0
+2026-06-07,Suporte para Notebook,Acessórios,3,95.0
+2026-06-08,Teclado Mecânico,Periféricos,2,320.0
+2026-06-08,Mouse Gamer,Periféricos,5,150.0
+2026-06-08,Webcam Full HD,Periféricos,1,280.0
+2026-06-08,Headset USB,Áudio,2,210.0
+2026-06-08,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-06-08,Microfone Condensador,Áudio,1,390.0
+2026-06-08,Monitor 24 pol,Monitores,1,980.0
+2026-06-08,Monitor 27 pol,Monitores,1,1450.0
+2026-06-08,Hub USB-C,Acessórios,2,120.0
+2026-06-08,Cabo HDMI,Acessórios,7,35.0
+2026-06-08,Mousepad Grande,Acessórios,5,60.0
+2026-06-08,Suporte para Notebook,Acessórios,3,95.0
+2026-06-09,Teclado Mecânico,Periféricos,4,320.0
+2026-06-09,Mouse Gamer,Periféricos,6,150.0
+2026-06-09,Webcam Full HD,Periféricos,1,280.0
+2026-06-09,Headset USB,Áudio,2,210.0
+2026-06-09,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-06-09,Microfone Condensador,Áudio,1,390.0
+2026-06-09,Monitor 24 pol,Monitores,1,980.0
+2026-06-09,Monitor 27 pol,Monitores,1,1450.0
+2026-06-09,Hub USB-C,Acessórios,5,120.0
+2026-06-09,Cabo HDMI,Acessórios,9,35.0
+2026-06-09,Mousepad Grande,Acessórios,5,60.0
+2026-06-09,Suporte para Notebook,Acessórios,3,95.0
+2026-06-10,Teclado Mecânico,Periféricos,3,320.0
+2026-06-10,Mouse Gamer,Periféricos,3,150.0
+2026-06-10,Webcam Full HD,Periféricos,1,280.0
+2026-06-10,Headset USB,Áudio,2,210.0
+2026-06-10,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-06-10,Microfone Condensador,Áudio,1,390.0
+2026-06-10,Monitor 24 pol,Monitores,1,980.0
+2026-06-10,Hub USB-C,Acessórios,2,120.0
+2026-06-10,Cabo HDMI,Acessórios,9,35.0
+2026-06-10,Mousepad Grande,Acessórios,3,60.0
+2026-06-10,Suporte para Notebook,Acessórios,1,95.0
+2026-06-11,Teclado Mecânico,Periféricos,4,320.0
+2026-06-11,Mouse Gamer,Periféricos,6,150.0
+2026-06-11,Webcam Full HD,Periféricos,3,280.0
+2026-06-11,Headset USB,Áudio,4,210.0
+2026-06-11,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-06-11,Microfone Condensador,Áudio,1,390.0
+2026-06-11,Monitor 24 pol,Monitores,1,980.0
+2026-06-11,Monitor 27 pol,Monitores,1,1450.0
+2026-06-11,Hub USB-C,Acessórios,2,120.0
+2026-06-11,Cabo HDMI,Acessórios,8,35.0
+2026-06-11,Mousepad Grande,Acessórios,4,60.0
+2026-06-12,Teclado Mecânico,Periféricos,2,320.0
+2026-06-12,Mouse Gamer,Periféricos,3,150.0
+2026-06-12,Webcam Full HD,Periféricos,2,280.0
+2026-06-12,Headset USB,Áudio,2,210.0
+2026-06-12,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-06-12,Monitor 24 pol,Monitores,1,980.0
+2026-06-12,Monitor 27 pol,Monitores,1,1450.0
+2026-06-12,Hub USB-C,Acessórios,3,120.0
+2026-06-12,Cabo HDMI,Acessórios,3,35.0
+2026-06-12,Mousepad Grande,Acessórios,3,60.0
+2026-06-12,Suporte para Notebook,Acessórios,2,95.0
+2026-06-13,Teclado Mecânico,Periféricos,4,320.0
+2026-06-13,Mouse Gamer,Periféricos,7,150.0
+2026-06-13,Webcam Full HD,Periféricos,1,280.0
+2026-06-13,Headset USB,Áudio,2,210.0
+2026-06-13,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-06-13,Microfone Condensador,Áudio,1,390.0
+2026-06-13,Monitor 24 pol,Monitores,2,980.0
+2026-06-13,Monitor 27 pol,Monitores,1,1450.0
+2026-06-13,Hub USB-C,Acessórios,3,120.0
+2026-06-13,Cabo HDMI,Acessórios,3,35.0
+2026-06-13,Mousepad Grande,Acessórios,1,60.0
+2026-06-13,Suporte para Notebook,Acessórios,2,95.0
+2026-06-14,Teclado Mecânico,Periféricos,3,320.0
+2026-06-14,Mouse Gamer,Periféricos,7,150.0
+2026-06-14,Webcam Full HD,Periféricos,1,280.0
+2026-06-14,Headset USB,Áudio,5,210.0
+2026-06-14,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-06-14,Microfone Condensador,Áudio,1,390.0
+2026-06-14,Monitor 24 pol,Monitores,1,980.0
+2026-06-14,Hub USB-C,Acessórios,4,120.0
+2026-06-14,Cabo HDMI,Acessórios,1,35.0
+2026-06-14,Mousepad Grande,Acessórios,4,60.0
+2026-06-14,Suporte para Notebook,Acessórios,2,95.0
+2026-06-15,Teclado Mecânico,Periféricos,3,320.0
+2026-06-15,Mouse Gamer,Periféricos,5,150.0
+2026-06-15,Webcam Full HD,Periféricos,1,280.0
+2026-06-15,Headset USB,Áudio,2,210.0
+2026-06-15,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-06-15,Microfone Condensador,Áudio,1,390.0
+2026-06-15,Monitor 24 pol,Monitores,1,980.0
+2026-06-15,Monitor 27 pol,Monitores,1,1450.0
+2026-06-15,Hub USB-C,Acessórios,5,120.0
+2026-06-15,Cabo HDMI,Acessórios,11,35.0
+2026-06-15,Mousepad Grande,Acessórios,5,60.0
+2026-06-15,Suporte para Notebook,Acessórios,3,95.0
+2026-06-16,Teclado Mecânico,Periféricos,2,320.0
+2026-06-16,Mouse Gamer,Periféricos,9,150.0
+2026-06-16,Webcam Full HD,Periféricos,1,280.0
+2026-06-16,Headset USB,Áudio,2,210.0
+2026-06-16,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-06-16,Microfone Condensador,Áudio,1,390.0
+2026-06-16,Monitor 24 pol,Monitores,1,980.0
+2026-06-16,Monitor 27 pol,Monitores,1,1450.0
+2026-06-16,Hub USB-C,Acessórios,5,120.0
+2026-06-16,Cabo HDMI,Acessórios,9,35.0
+2026-06-16,Mousepad Grande,Acessórios,4,60.0
+2026-06-16,Suporte para Notebook,Acessórios,3,95.0
+2026-06-17,Teclado Mecânico,Periféricos,6,320.0
+2026-06-17,Mouse Gamer,Periféricos,7,150.0
+2026-06-17,Webcam Full HD,Periféricos,2,280.0
+2026-06-17,Headset USB,Áudio,1,210.0
+2026-06-17,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-06-17,Microfone Condensador,Áudio,1,390.0
+2026-06-17,Monitor 27 pol,Monitores,1,1450.0
+2026-06-17,Hub USB-C,Acessórios,6,120.0
+2026-06-17,Cabo HDMI,Acessórios,5,35.0
+2026-06-17,Mousepad Grande,Acessórios,4,60.0
+2026-06-17,Suporte para Notebook,Acessórios,1,95.0
+2026-06-18,Teclado Mecânico,Periféricos,2,320.0
+2026-06-18,Mouse Gamer,Periféricos,6,150.0
+2026-06-18,Webcam Full HD,Periféricos,1,280.0
+2026-06-18,Headset USB,Áudio,4,210.0
+2026-06-18,Microfone Condensador,Áudio,1,390.0
+2026-06-18,Monitor 24 pol,Monitores,1,980.0
+2026-06-18,Monitor 27 pol,Monitores,1,1450.0
+2026-06-18,Hub USB-C,Acessórios,5,120.0
+2026-06-18,Cabo HDMI,Acessórios,1,35.0
+2026-06-18,Suporte para Notebook,Acessórios,1,95.0
+2026-06-19,Teclado Mecânico,Periféricos,2,320.0
+2026-06-19,Mouse Gamer,Periféricos,5,150.0
+2026-06-19,Webcam Full HD,Periféricos,2,280.0
+2026-06-19,Headset USB,Áudio,3,210.0
+2026-06-19,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-06-19,Monitor 24 pol,Monitores,1,980.0
+2026-06-19,Monitor 27 pol,Monitores,1,1450.0
+2026-06-19,Hub USB-C,Acessórios,4,120.0
+2026-06-19,Cabo HDMI,Acessórios,4,35.0
+2026-06-19,Mousepad Grande,Acessórios,3,60.0
+2026-06-19,Suporte para Notebook,Acessórios,4,95.0
+2026-06-20,Teclado Mecânico,Periféricos,1,320.0
+2026-06-20,Mouse Gamer,Periféricos,3,150.0
+2026-06-20,Webcam Full HD,Periféricos,2,280.0
+2026-06-20,Headset USB,Áudio,4,210.0
+2026-06-20,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-06-20,Monitor 27 pol,Monitores,1,1450.0
+2026-06-20,Hub USB-C,Acessórios,2,120.0
+2026-06-20,Cabo HDMI,Acessórios,11,35.0
+2026-06-20,Mousepad Grande,Acessórios,7,60.0
+2026-06-20,Suporte para Notebook,Acessórios,2,95.0
+2026-06-21,Teclado Mecânico,Periféricos,4,320.0
+2026-06-21,Mouse Gamer,Periféricos,5,150.0
+2026-06-21,Webcam Full HD,Periféricos,2,280.0
+2026-06-21,Headset USB,Áudio,2,210.0
+2026-06-21,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-06-21,Microfone Condensador,Áudio,1,390.0
+2026-06-21,Monitor 24 pol,Monitores,2,980.0
+2026-06-21,Monitor 27 pol,Monitores,1,1450.0
+2026-06-21,Hub USB-C,Acessórios,1,120.0
+2026-06-21,Cabo HDMI,Acessórios,5,35.0
+2026-06-21,Mousepad Grande,Acessórios,2,60.0
+2026-06-21,Suporte para Notebook,Acessórios,3,95.0
+2026-06-22,Teclado Mecânico,Periféricos,2,320.0
+2026-06-22,Mouse Gamer,Periféricos,6,150.0
+2026-06-22,Webcam Full HD,Periféricos,1,280.0
+2026-06-22,Headset USB,Áudio,2,210.0
+2026-06-22,Caixa de Som Bluetooth,Áudio,4,180.0
+2026-06-22,Microfone Condensador,Áudio,1,390.0
+2026-06-22,Monitor 27 pol,Monitores,1,1450.0
+2026-06-22,Hub USB-C,Acessórios,5,120.0
+2026-06-22,Cabo HDMI,Acessórios,5,35.0
+2026-06-22,Mousepad Grande,Acessórios,2,60.0
+2026-06-22,Suporte para Notebook,Acessórios,3,95.0
+2026-06-23,Teclado Mecânico,Periféricos,3,320.0
+2026-06-23,Mouse Gamer,Periféricos,6,150.0
+2026-06-23,Webcam Full HD,Periféricos,1,280.0
+2026-06-23,Headset USB,Áudio,5,210.0
+2026-06-23,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-06-23,Microfone Condensador,Áudio,1,390.0
+2026-06-23,Monitor 24 pol,Monitores,1,980.0
+2026-06-23,Monitor 27 pol,Monitores,1,1450.0
+2026-06-23,Hub USB-C,Acessórios,2,120.0
+2026-06-23,Cabo HDMI,Acessórios,9,35.0
+2026-06-23,Mousepad Grande,Acessórios,1,60.0
+2026-06-23,Suporte para Notebook,Acessórios,2,95.0
+2026-06-24,Teclado Mecânico,Periféricos,3,320.0
+2026-06-24,Mouse Gamer,Periféricos,4,150.0
+2026-06-24,Webcam Full HD,Periféricos,2,280.0
+2026-06-24,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-06-24,Microfone Condensador,Áudio,1,390.0
+2026-06-24,Monitor 24 pol,Monitores,2,980.0
+2026-06-24,Monitor 27 pol,Monitores,1,1450.0
+2026-06-24,Hub USB-C,Acessórios,5,120.0
+2026-06-24,Cabo HDMI,Acessórios,9,35.0
+2026-06-24,Suporte para Notebook,Acessórios,2,95.0
+2026-06-25,Teclado Mecânico,Periféricos,1,320.0
+2026-06-25,Mouse Gamer,Periféricos,4,150.0
+2026-06-25,Webcam Full HD,Periféricos,2,280.0
+2026-06-25,Headset USB,Áudio,3,210.0
+2026-06-25,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-06-25,Monitor 24 pol,Monitores,1,980.0
+2026-06-25,Hub USB-C,Acessórios,1,120.0
+2026-06-25,Cabo HDMI,Acessórios,8,35.0
+2026-06-25,Mousepad Grande,Acessórios,4,60.0
+2026-06-25,Suporte para Notebook,Acessórios,4,95.0
+2026-06-26,Teclado Mecânico,Periféricos,4,320.0
+2026-06-26,Mouse Gamer,Periféricos,5,150.0
+2026-06-26,Webcam Full HD,Periféricos,1,280.0
+2026-06-26,Headset USB,Áudio,3,210.0
+2026-06-26,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-06-26,Monitor 24 pol,Monitores,1,980.0
+2026-06-26,Monitor 27 pol,Monitores,1,1450.0
+2026-06-26,Hub USB-C,Acessórios,6,120.0
+2026-06-26,Cabo HDMI,Acessórios,6,35.0
+2026-06-26,Mousepad Grande,Acessórios,5,60.0
+2026-06-26,Suporte para Notebook,Acessórios,2,95.0
+2026-06-27,Teclado Mecânico,Periféricos,2,320.0
+2026-06-27,Mouse Gamer,Periféricos,10,150.0
+2026-06-27,Webcam Full HD,Periféricos,3,280.0
+2026-06-27,Headset USB,Áudio,3,210.0
+2026-06-27,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-06-27,Monitor 24 pol,Monitores,1,980.0
+2026-06-27,Monitor 27 pol,Monitores,1,1450.0
+2026-06-27,Hub USB-C,Acessórios,5,120.0
+2026-06-27,Cabo HDMI,Acessórios,7,35.0
+2026-06-27,Mousepad Grande,Acessórios,4,60.0
+2026-06-27,Suporte para Notebook,Acessórios,3,95.0
+2026-06-28,Teclado Mecânico,Periféricos,3,320.0
+2026-06-28,Mouse Gamer,Periféricos,4,150.0
+2026-06-28,Webcam Full HD,Periféricos,1,280.0
+2026-06-28,Headset USB,Áudio,3,210.0
+2026-06-28,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-06-28,Microfone Condensador,Áudio,1,390.0
+2026-06-28,Monitor 24 pol,Monitores,2,980.0
+2026-06-28,Monitor 27 pol,Monitores,1,1450.0
+2026-06-28,Hub USB-C,Acessórios,3,120.0
+2026-06-28,Cabo HDMI,Acessórios,2,35.0
+2026-06-28,Mousepad Grande,Acessórios,2,60.0
+2026-06-28,Suporte para Notebook,Acessórios,1,95.0
+2026-06-29,Teclado Mecânico,Periféricos,3,320.0
+2026-06-29,Mouse Gamer,Periféricos,4,150.0
+2026-06-29,Webcam Full HD,Periféricos,1,280.0
+2026-06-29,Headset USB,Áudio,3,210.0
+2026-06-29,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-06-29,Microfone Condensador,Áudio,1,390.0
+2026-06-29,Monitor 24 pol,Monitores,1,980.0
+2026-06-29,Monitor 27 pol,Monitores,1,1450.0
+2026-06-29,Hub USB-C,Acessórios,1,120.0
+2026-06-29,Cabo HDMI,Acessórios,8,35.0
+2026-06-29,Mousepad Grande,Acessórios,1,60.0
+2026-06-29,Suporte para Notebook,Acessórios,2,95.0
+2026-06-30,Teclado Mecânico,Periféricos,4,320.0
+2026-06-30,Mouse Gamer,Periféricos,6,150.0
+2026-06-30,Webcam Full HD,Periféricos,2,280.0
+2026-06-30,Headset USB,Áudio,3,210.0
+2026-06-30,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-06-30,Monitor 24 pol,Monitores,1,980.0
+2026-06-30,Monitor 27 pol,Monitores,1,1450.0
+2026-06-30,Hub USB-C,Acessórios,7,120.0
+2026-06-30,Cabo HDMI,Acessórios,8,35.0
+2026-06-30,Mousepad Grande,Acessórios,5,60.0
+2026-06-30,Suporte para Notebook,Acessórios,2,95.0
+2026-07-01,Teclado Mecânico,Periféricos,6,320.0
+2026-07-01,Mouse Gamer,Periféricos,6,150.0
+2026-07-01,Webcam Full HD,Periféricos,1,280.0
+2026-07-01,Headset USB,Áudio,5,210.0
+2026-07-01,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-07-01,Microfone Condensador,Áudio,1,390.0
+2026-07-01,Monitor 24 pol,Monitores,1,980.0
+2026-07-01,Hub USB-C,Acessórios,5,120.0
+2026-07-01,Cabo HDMI,Acessórios,7,35.0
+2026-07-01,Mousepad Grande,Acessórios,4,60.0
+2026-07-01,Suporte para Notebook,Acessórios,4,95.0
+2026-07-02,Teclado Mecânico,Periféricos,1,320.0
+2026-07-02,Mouse Gamer,Periféricos,8,150.0
+2026-07-02,Webcam Full HD,Periféricos,1,280.0
+2026-07-02,Headset USB,Áudio,4,210.0
+2026-07-02,Caixa de Som Bluetooth,Áudio,4,180.0
+2026-07-02,Microfone Condensador,Áudio,2,390.0
+2026-07-02,Monitor 24 pol,Monitores,1,980.0
+2026-07-02,Hub USB-C,Acessórios,5,120.0
+2026-07-02,Cabo HDMI,Acessórios,6,35.0
+2026-07-02,Mousepad Grande,Acessórios,1,60.0
+2026-07-02,Suporte para Notebook,Acessórios,3,95.0
+2026-07-03,Teclado Mecânico,Periféricos,2,320.0
+2026-07-03,Mouse Gamer,Periféricos,8,150.0
+2026-07-03,Webcam Full HD,Periféricos,2,280.0
+2026-07-03,Headset USB,Áudio,2,210.0
+2026-07-03,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-07-03,Microfone Condensador,Áudio,1,390.0
+2026-07-03,Monitor 24 pol,Monitores,1,980.0
+2026-07-03,Monitor 27 pol,Monitores,2,1450.0
+2026-07-03,Hub USB-C,Acessórios,3,120.0
+2026-07-03,Cabo HDMI,Acessórios,6,35.0
+2026-07-03,Mousepad Grande,Acessórios,5,60.0
+2026-07-03,Suporte para Notebook,Acessórios,2,95.0
+2026-07-04,Teclado Mecânico,Periféricos,2,320.0
+2026-07-04,Mouse Gamer,Periféricos,2,150.0
+2026-07-04,Webcam Full HD,Periféricos,2,280.0
+2026-07-04,Headset USB,Áudio,3,210.0
+2026-07-04,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-07-04,Monitor 24 pol,Monitores,1,980.0
+2026-07-04,Monitor 27 pol,Monitores,1,1450.0
+2026-07-04,Hub USB-C,Acessórios,3,120.0
+2026-07-04,Cabo HDMI,Acessórios,3,35.0
+2026-07-04,Mousepad Grande,Acessórios,3,60.0
+2026-07-04,Suporte para Notebook,Acessórios,1,95.0
+2026-07-05,Teclado Mecânico,Periféricos,3,320.0
+2026-07-05,Mouse Gamer,Periféricos,5,150.0
+2026-07-05,Webcam Full HD,Periféricos,1,280.0
+2026-07-05,Headset USB,Áudio,3,210.0
+2026-07-05,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-07-05,Microfone Condensador,Áudio,1,390.0
+2026-07-05,Monitor 24 pol,Monitores,1,980.0
+2026-07-05,Monitor 27 pol,Monitores,1,1450.0
+2026-07-05,Hub USB-C,Acessórios,2,120.0
+2026-07-05,Cabo HDMI,Acessórios,5,35.0
+2026-07-05,Mousepad Grande,Acessórios,5,60.0
+2026-07-05,Suporte para Notebook,Acessórios,2,95.0
+2026-07-06,Teclado Mecânico,Periféricos,4,320.0
+2026-07-06,Mouse Gamer,Periféricos,6,150.0
+2026-07-06,Webcam Full HD,Periféricos,1,280.0
+2026-07-06,Headset USB,Áudio,3,210.0
+2026-07-06,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-07-06,Microfone Condensador,Áudio,1,390.0
+2026-07-06,Monitor 24 pol,Monitores,2,980.0
+2026-07-06,Monitor 27 pol,Monitores,1,1450.0
+2026-07-06,Hub USB-C,Acessórios,8,120.0
+2026-07-06,Cabo HDMI,Acessórios,2,35.0
+2026-07-06,Mousepad Grande,Acessórios,3,60.0
+2026-07-06,Suporte para Notebook,Acessórios,2,95.0
+2026-07-07,Teclado Mecânico,Periféricos,3,320.0
+2026-07-07,Mouse Gamer,Periféricos,6,150.0
+2026-07-07,Webcam Full HD,Periféricos,1,280.0
+2026-07-07,Headset USB,Áudio,4,210.0
+2026-07-07,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-07-07,Microfone Condensador,Áudio,1,390.0
+2026-07-07,Monitor 24 pol,Monitores,1,980.0
+2026-07-07,Monitor 27 pol,Monitores,1,1450.0
+2026-07-07,Hub USB-C,Acessórios,5,120.0
+2026-07-07,Cabo HDMI,Acessórios,7,35.0
+2026-07-07,Mousepad Grande,Acessórios,4,60.0
+2026-07-07,Suporte para Notebook,Acessórios,3,95.0
+2026-07-08,Teclado Mecânico,Periféricos,2,320.0
+2026-07-08,Mouse Gamer,Periféricos,4,150.0
+2026-07-08,Webcam Full HD,Periféricos,2,280.0
+2026-07-08,Headset USB,Áudio,3,210.0
+2026-07-08,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-07-08,Microfone Condensador,Áudio,1,390.0
+2026-07-08,Monitor 24 pol,Monitores,1,980.0
+2026-07-08,Hub USB-C,Acessórios,3,120.0
+2026-07-08,Cabo HDMI,Acessórios,8,35.0
+2026-07-08,Mousepad Grande,Acessórios,5,60.0
+2026-07-08,Suporte para Notebook,Acessórios,1,95.0
+2026-07-09,Teclado Mecânico,Periféricos,4,320.0
+2026-07-09,Mouse Gamer,Periféricos,5,150.0
+2026-07-09,Webcam Full HD,Periféricos,1,280.0
+2026-07-09,Headset USB,Áudio,5,210.0
+2026-07-09,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-07-09,Microfone Condensador,Áudio,1,390.0
+2026-07-09,Monitor 24 pol,Monitores,2,980.0
+2026-07-09,Monitor 27 pol,Monitores,1,1450.0
+2026-07-09,Hub USB-C,Acessórios,3,120.0
+2026-07-09,Cabo HDMI,Acessórios,10,35.0
+2026-07-09,Mousepad Grande,Acessórios,2,60.0
+2026-07-09,Suporte para Notebook,Acessórios,2,95.0
+2026-07-10,Teclado Mecânico,Periféricos,3,320.0
+2026-07-10,Mouse Gamer,Periféricos,7,150.0
+2026-07-10,Webcam Full HD,Periféricos,2,280.0
+2026-07-10,Headset USB,Áudio,2,210.0
+2026-07-10,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-07-10,Microfone Condensador,Áudio,1,390.0
+2026-07-10,Monitor 24 pol,Monitores,1,980.0
+2026-07-10,Monitor 27 pol,Monitores,1,1450.0
+2026-07-10,Hub USB-C,Acessórios,3,120.0
+2026-07-10,Cabo HDMI,Acessórios,3,35.0
+2026-07-10,Mousepad Grande,Acessórios,5,60.0
+2026-07-10,Suporte para Notebook,Acessórios,2,95.0
+2026-07-11,Teclado Mecânico,Periféricos,3,320.0
+2026-07-11,Mouse Gamer,Periféricos,3,150.0
+2026-07-11,Webcam Full HD,Periféricos,1,280.0
+2026-07-11,Headset USB,Áudio,4,210.0
+2026-07-11,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-07-11,Monitor 24 pol,Monitores,1,980.0
+2026-07-11,Monitor 27 pol,Monitores,1,1450.0
+2026-07-11,Hub USB-C,Acessórios,3,120.0
+2026-07-11,Cabo HDMI,Acessórios,5,35.0
+2026-07-11,Mousepad Grande,Acessórios,2,60.0
+2026-07-11,Suporte para Notebook,Acessórios,1,95.0
+2026-07-12,Teclado Mecânico,Periféricos,3,320.0
+2026-07-12,Mouse Gamer,Periféricos,4,150.0
+2026-07-12,Webcam Full HD,Periféricos,2,280.0
+2026-07-12,Headset USB,Áudio,2,210.0
+2026-07-12,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-07-12,Microfone Condensador,Áudio,1,390.0
+2026-07-12,Monitor 24 pol,Monitores,2,980.0
+2026-07-12,Hub USB-C,Acessórios,1,120.0
+2026-07-12,Cabo HDMI,Acessórios,5,35.0
+2026-07-12,Mousepad Grande,Acessórios,2,60.0
+2026-07-12,Suporte para Notebook,Acessórios,4,95.0
+2026-07-13,Teclado Mecânico,Periféricos,1,320.0
+2026-07-13,Mouse Gamer,Periféricos,4,150.0
+2026-07-13,Webcam Full HD,Periféricos,2,280.0
+2026-07-13,Headset USB,Áudio,3,210.0
+2026-07-13,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-07-13,Microfone Condensador,Áudio,1,390.0
+2026-07-13,Monitor 24 pol,Monitores,1,980.0
+2026-07-13,Monitor 27 pol,Monitores,1,1450.0
+2026-07-13,Hub USB-C,Acessórios,6,120.0
+2026-07-13,Cabo HDMI,Acessórios,6,35.0
+2026-07-13,Mousepad Grande,Acessórios,2,60.0
+2026-07-13,Suporte para Notebook,Acessórios,3,95.0
+2026-07-14,Teclado Mecânico,Periféricos,4,320.0
+2026-07-14,Mouse Gamer,Periféricos,5,150.0
+2026-07-14,Webcam Full HD,Periféricos,2,280.0
+2026-07-14,Headset USB,Áudio,3,210.0
+2026-07-14,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-07-14,Microfone Condensador,Áudio,1,390.0
+2026-07-14,Monitor 24 pol,Monitores,1,980.0
+2026-07-14,Monitor 27 pol,Monitores,1,1450.0
+2026-07-14,Hub USB-C,Acessórios,2,120.0
+2026-07-14,Cabo HDMI,Acessórios,7,35.0
+2026-07-14,Mousepad Grande,Acessórios,4,60.0
+2026-07-14,Suporte para Notebook,Acessórios,1,95.0
+2026-07-15,Teclado Mecânico,Periféricos,2,320.0
+2026-07-15,Mouse Gamer,Periféricos,5,150.0
+2026-07-15,Webcam Full HD,Periféricos,2,280.0
+2026-07-15,Headset USB,Áudio,3,210.0
+2026-07-15,Microfone Condensador,Áudio,1,390.0
+2026-07-15,Monitor 24 pol,Monitores,2,980.0
+2026-07-15,Monitor 27 pol,Monitores,1,1450.0
+2026-07-15,Hub USB-C,Acessórios,5,120.0
+2026-07-15,Cabo HDMI,Acessórios,8,35.0
+2026-07-15,Mousepad Grande,Acessórios,3,60.0
+2026-07-15,Suporte para Notebook,Acessórios,2,95.0
+2026-07-16,Teclado Mecânico,Periféricos,2,320.0
+2026-07-16,Mouse Gamer,Periféricos,5,150.0
+2026-07-16,Webcam Full HD,Periféricos,1,280.0
+2026-07-16,Headset USB,Áudio,3,210.0
+2026-07-16,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-07-16,Microfone Condensador,Áudio,1,390.0
+2026-07-16,Monitor 24 pol,Monitores,1,980.0
+2026-07-16,Monitor 27 pol,Monitores,1,1450.0
+2026-07-16,Hub USB-C,Acessórios,5,120.0
+2026-07-16,Cabo HDMI,Acessórios,3,35.0
+2026-07-16,Mousepad Grande,Acessórios,3,60.0
+2026-07-16,Suporte para Notebook,Acessórios,2,95.0
+2026-07-17,Teclado Mecânico,Periféricos,4,320.0
+2026-07-17,Mouse Gamer,Periféricos,5,150.0
+2026-07-17,Webcam Full HD,Periféricos,2,280.0
+2026-07-17,Headset USB,Áudio,3,210.0
+2026-07-17,Microfone Condensador,Áudio,1,390.0
+2026-07-17,Monitor 24 pol,Monitores,1,980.0
+2026-07-17,Monitor 27 pol,Monitores,1,1450.0
+2026-07-17,Hub USB-C,Acessórios,5,120.0
+2026-07-17,Cabo HDMI,Acessórios,9,35.0
+2026-07-17,Mousepad Grande,Acessórios,3,60.0
+2026-07-17,Suporte para Notebook,Acessórios,2,95.0
+2026-07-18,Teclado Mecânico,Periféricos,2,320.0
+2026-07-18,Mouse Gamer,Periféricos,4,150.0
+2026-07-18,Webcam Full HD,Periféricos,1,280.0
+2026-07-18,Headset USB,Áudio,2,210.0
+2026-07-18,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-07-18,Microfone Condensador,Áudio,1,390.0
+2026-07-18,Monitor 24 pol,Monitores,1,980.0
+2026-07-18,Hub USB-C,Acessórios,5,120.0
+2026-07-18,Cabo HDMI,Acessórios,6,35.0
+2026-07-18,Mousepad Grande,Acessórios,4,60.0
+2026-07-18,Suporte para Notebook,Acessórios,2,95.0
+2026-07-19,Teclado Mecânico,Periféricos,2,320.0
+2026-07-19,Mouse Gamer,Periféricos,7,150.0
+2026-07-19,Webcam Full HD,Periféricos,1,280.0
+2026-07-19,Headset USB,Áudio,4,210.0
+2026-07-19,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-07-19,Microfone Condensador,Áudio,1,390.0
+2026-07-19,Monitor 24 pol,Monitores,1,980.0
+2026-07-19,Hub USB-C,Acessórios,3,120.0
+2026-07-19,Cabo HDMI,Acessórios,5,35.0
+2026-07-19,Mousepad Grande,Acessórios,5,60.0
+2026-07-19,Suporte para Notebook,Acessórios,1,95.0
+2026-07-20,Teclado Mecânico,Periféricos,4,320.0
+2026-07-20,Mouse Gamer,Periféricos,2,150.0
+2026-07-20,Webcam Full HD,Periféricos,1,280.0
+2026-07-20,Headset USB,Áudio,4,210.0
+2026-07-20,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-07-20,Microfone Condensador,Áudio,1,390.0
+2026-07-20,Monitor 24 pol,Monitores,2,980.0
+2026-07-20,Monitor 27 pol,Monitores,1,1450.0
+2026-07-20,Hub USB-C,Acessórios,5,120.0
+2026-07-20,Cabo HDMI,Acessórios,9,35.0
+2026-07-20,Mousepad Grande,Acessórios,2,60.0
+2026-07-20,Suporte para Notebook,Acessórios,2,95.0
+2026-07-21,Teclado Mecânico,Periféricos,4,320.0
+2026-07-21,Mouse Gamer,Periféricos,6,150.0
+2026-07-21,Webcam Full HD,Periféricos,2,280.0
+2026-07-21,Headset USB,Áudio,4,210.0
+2026-07-21,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-07-21,Monitor 24 pol,Monitores,2,980.0
+2026-07-21,Monitor 27 pol,Monitores,1,1450.0
+2026-07-21,Hub USB-C,Acessórios,3,120.0
+2026-07-21,Cabo HDMI,Acessórios,6,35.0
+2026-07-21,Mousepad Grande,Acessórios,3,60.0
+2026-07-21,Suporte para Notebook,Acessórios,3,95.0
+2026-07-22,Teclado Mecânico,Periféricos,4,320.0
+2026-07-22,Mouse Gamer,Periféricos,6,150.0
+2026-07-22,Webcam Full HD,Periféricos,2,280.0
+2026-07-22,Headset USB,Áudio,3,210.0
+2026-07-22,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-07-22,Monitor 24 pol,Monitores,1,980.0
+2026-07-22,Monitor 27 pol,Monitores,1,1450.0
+2026-07-22,Hub USB-C,Acessórios,3,120.0
+2026-07-22,Cabo HDMI,Acessórios,4,35.0
+2026-07-22,Mousepad Grande,Acessórios,4,60.0
+2026-07-22,Suporte para Notebook,Acessórios,1,95.0
+2026-07-23,Teclado Mecânico,Periféricos,3,320.0
+2026-07-23,Mouse Gamer,Periféricos,5,150.0
+2026-07-23,Webcam Full HD,Periféricos,2,280.0
+2026-07-23,Headset USB,Áudio,2,210.0
+2026-07-23,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-07-23,Microfone Condensador,Áudio,1,390.0
+2026-07-23,Monitor 24 pol,Monitores,1,980.0
+2026-07-23,Monitor 27 pol,Monitores,1,1450.0
+2026-07-23,Hub USB-C,Acessórios,4,120.0
+2026-07-23,Cabo HDMI,Acessórios,2,35.0
+2026-07-23,Mousepad Grande,Acessórios,3,60.0
+2026-07-23,Suporte para Notebook,Acessórios,2,95.0
+2026-07-24,Teclado Mecânico,Periféricos,5,320.0
+2026-07-24,Mouse Gamer,Periféricos,7,150.0
+2026-07-24,Webcam Full HD,Periféricos,2,280.0
+2026-07-24,Headset USB,Áudio,2,210.0
+2026-07-24,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-07-24,Microfone Condensador,Áudio,1,390.0
+2026-07-24,Monitor 24 pol,Monitores,1,980.0
+2026-07-24,Hub USB-C,Acessórios,5,120.0
+2026-07-24,Cabo HDMI,Acessórios,6,35.0
+2026-07-24,Mousepad Grande,Acessórios,5,60.0
+2026-07-24,Suporte para Notebook,Acessórios,1,95.0
+2026-07-25,Teclado Mecânico,Periféricos,2,320.0
+2026-07-25,Mouse Gamer,Periféricos,12,150.0
+2026-07-25,Webcam Full HD,Periféricos,1,280.0
+2026-07-25,Headset USB,Áudio,3,210.0
+2026-07-25,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-07-25,Monitor 24 pol,Monitores,2,980.0
+2026-07-25,Monitor 27 pol,Monitores,1,1450.0
+2026-07-25,Hub USB-C,Acessórios,4,120.0
+2026-07-25,Cabo HDMI,Acessórios,10,35.0
+2026-07-25,Mousepad Grande,Acessórios,2,60.0
+2026-07-25,Suporte para Notebook,Acessórios,2,95.0
+2026-07-26,Teclado Mecânico,Periféricos,3,320.0
+2026-07-26,Mouse Gamer,Periféricos,2,150.0
+2026-07-26,Webcam Full HD,Periféricos,2,280.0
+2026-07-26,Headset USB,Áudio,3,210.0
+2026-07-26,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-07-26,Microfone Condensador,Áudio,1,390.0
+2026-07-26,Monitor 24 pol,Monitores,2,980.0
+2026-07-26,Monitor 27 pol,Monitores,1,1450.0
+2026-07-26,Hub USB-C,Acessórios,4,120.0
+2026-07-26,Cabo HDMI,Acessórios,9,35.0
+2026-07-26,Mousepad Grande,Acessórios,3,60.0
+2026-07-26,Suporte para Notebook,Acessórios,3,95.0
+2026-07-27,Teclado Mecânico,Periféricos,3,320.0
+2026-07-27,Mouse Gamer,Periféricos,7,150.0
+2026-07-27,Webcam Full HD,Periféricos,3,280.0
+2026-07-27,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-07-27,Microfone Condensador,Áudio,1,390.0
+2026-07-27,Monitor 24 pol,Monitores,2,980.0
+2026-07-27,Monitor 27 pol,Monitores,1,1450.0
+2026-07-27,Hub USB-C,Acessórios,8,120.0
+2026-07-27,Cabo HDMI,Acessórios,2,35.0
+2026-07-27,Mousepad Grande,Acessórios,4,60.0
+2026-07-27,Suporte para Notebook,Acessórios,2,95.0
+2026-07-28,Teclado Mecânico,Periféricos,4,320.0
+2026-07-28,Mouse Gamer,Periféricos,4,150.0
+2026-07-28,Webcam Full HD,Periféricos,1,280.0
+2026-07-28,Headset USB,Áudio,1,210.0
+2026-07-28,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-07-28,Monitor 24 pol,Monitores,1,980.0
+2026-07-28,Monitor 27 pol,Monitores,1,1450.0
+2026-07-28,Hub USB-C,Acessórios,4,120.0
+2026-07-28,Cabo HDMI,Acessórios,8,35.0
+2026-07-28,Mousepad Grande,Acessórios,2,60.0
+2026-07-28,Suporte para Notebook,Acessórios,3,95.0
+2026-07-29,Teclado Mecânico,Periféricos,3,320.0
+2026-07-29,Mouse Gamer,Periféricos,4,150.0
+2026-07-29,Webcam Full HD,Periféricos,1,280.0
+2026-07-29,Headset USB,Áudio,2,210.0
+2026-07-29,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-07-29,Microfone Condensador,Áudio,1,390.0
+2026-07-29,Monitor 24 pol,Monitores,2,980.0
+2026-07-29,Monitor 27 pol,Monitores,1,1450.0
+2026-07-29,Hub USB-C,Acessórios,7,120.0
+2026-07-29,Cabo HDMI,Acessórios,6,35.0
+2026-07-29,Mousepad Grande,Acessórios,3,60.0
+2026-07-29,Suporte para Notebook,Acessórios,1,95.0
+2026-07-30,Teclado Mecânico,Periféricos,1,320.0
+2026-07-30,Mouse Gamer,Periféricos,6,150.0
+2026-07-30,Webcam Full HD,Periféricos,1,280.0
+2026-07-30,Headset USB,Áudio,3,210.0
+2026-07-30,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-07-30,Microfone Condensador,Áudio,1,390.0
+2026-07-30,Monitor 24 pol,Monitores,1,980.0
+2026-07-30,Monitor 27 pol,Monitores,1,1450.0
+2026-07-30,Hub USB-C,Acessórios,4,120.0
+2026-07-30,Cabo HDMI,Acessórios,10,35.0
+2026-07-30,Mousepad Grande,Acessórios,3,60.0
+2026-07-30,Suporte para Notebook,Acessórios,3,95.0
+2026-07-31,Teclado Mecânico,Periféricos,2,320.0
+2026-07-31,Mouse Gamer,Periféricos,4,150.0
+2026-07-31,Webcam Full HD,Periféricos,1,280.0
+2026-07-31,Headset USB,Áudio,4,210.0
+2026-07-31,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-07-31,Microfone Condensador,Áudio,1,390.0
+2026-07-31,Monitor 24 pol,Monitores,1,980.0
+2026-07-31,Hub USB-C,Acessórios,6,120.0
+2026-07-31,Cabo HDMI,Acessórios,9,35.0
+2026-07-31,Mousepad Grande,Acessórios,3,60.0
+2026-07-31,Suporte para Notebook,Acessórios,2,95.0
+2026-08-01,Teclado Mecânico,Periféricos,4,320.0
+2026-08-01,Mouse Gamer,Periféricos,5,150.0
+2026-08-01,Webcam Full HD,Periféricos,1,280.0
+2026-08-01,Headset USB,Áudio,2,210.0
+2026-08-01,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-08-01,Microfone Condensador,Áudio,1,390.0
+2026-08-01,Monitor 24 pol,Monitores,2,980.0
+2026-08-01,Monitor 27 pol,Monitores,1,1450.0
+2026-08-01,Hub USB-C,Acessórios,3,120.0
+2026-08-01,Cabo HDMI,Acessórios,4,35.0
+2026-08-01,Mousepad Grande,Acessórios,1,60.0
+2026-08-01,Suporte para Notebook,Acessórios,4,95.0
+2026-08-02,Teclado Mecânico,Periféricos,4,320.0
+2026-08-02,Mouse Gamer,Periféricos,7,150.0
+2026-08-02,Webcam Full HD,Periféricos,1,280.0
+2026-08-02,Headset USB,Áudio,4,210.0
+2026-08-02,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-08-02,Microfone Condensador,Áudio,1,390.0
+2026-08-02,Monitor 24 pol,Monitores,1,980.0
+2026-08-02,Monitor 27 pol,Monitores,1,1450.0
+2026-08-02,Hub USB-C,Acessórios,3,120.0
+2026-08-02,Cabo HDMI,Acessórios,6,35.0
+2026-08-02,Mousepad Grande,Acessórios,4,60.0
+2026-08-02,Suporte para Notebook,Acessórios,4,95.0
+2026-08-03,Teclado Mecânico,Periféricos,5,320.0
+2026-08-03,Mouse Gamer,Periféricos,5,150.0
+2026-08-03,Webcam Full HD,Periféricos,2,280.0
+2026-08-03,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-08-03,Microfone Condensador,Áudio,1,390.0
+2026-08-03,Monitor 24 pol,Monitores,2,980.0
+2026-08-03,Monitor 27 pol,Monitores,1,1450.0
+2026-08-03,Hub USB-C,Acessórios,4,120.0
+2026-08-03,Cabo HDMI,Acessórios,5,35.0
+2026-08-03,Mousepad Grande,Acessórios,2,60.0
+2026-08-03,Suporte para Notebook,Acessórios,4,95.0
+2026-08-04,Teclado Mecânico,Periféricos,4,320.0
+2026-08-04,Mouse Gamer,Periféricos,8,150.0
+2026-08-04,Webcam Full HD,Periféricos,2,280.0
+2026-08-04,Headset USB,Áudio,2,210.0
+2026-08-04,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-08-04,Microfone Condensador,Áudio,1,390.0
+2026-08-04,Monitor 24 pol,Monitores,1,980.0
+2026-08-04,Monitor 27 pol,Monitores,1,1450.0
+2026-08-04,Hub USB-C,Acessórios,3,120.0
+2026-08-04,Cabo HDMI,Acessórios,4,35.0
+2026-08-04,Mousepad Grande,Acessórios,3,60.0
+2026-08-04,Suporte para Notebook,Acessórios,1,95.0
+2026-08-05,Teclado Mecânico,Periféricos,4,320.0
+2026-08-05,Mouse Gamer,Periféricos,7,150.0
+2026-08-05,Webcam Full HD,Periféricos,1,280.0
+2026-08-05,Headset USB,Áudio,1,210.0
+2026-08-05,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-08-05,Microfone Condensador,Áudio,1,390.0
+2026-08-05,Monitor 24 pol,Monitores,1,980.0
+2026-08-05,Hub USB-C,Acessórios,1,120.0
+2026-08-05,Cabo HDMI,Acessórios,10,35.0
+2026-08-05,Mousepad Grande,Acessórios,3,60.0
+2026-08-05,Suporte para Notebook,Acessórios,3,95.0
+2026-08-06,Teclado Mecânico,Periféricos,3,320.0
+2026-08-06,Mouse Gamer,Periféricos,6,150.0
+2026-08-06,Webcam Full HD,Periféricos,1,280.0
+2026-08-06,Headset USB,Áudio,2,210.0
+2026-08-06,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-08-06,Monitor 24 pol,Monitores,1,980.0
+2026-08-06,Hub USB-C,Acessórios,3,120.0
+2026-08-06,Cabo HDMI,Acessórios,4,35.0
+2026-08-06,Mousepad Grande,Acessórios,2,60.0
+2026-08-06,Suporte para Notebook,Acessórios,2,95.0
+2026-08-07,Teclado Mecânico,Periféricos,3,320.0
+2026-08-07,Mouse Gamer,Periféricos,3,150.0
+2026-08-07,Webcam Full HD,Periféricos,3,280.0
+2026-08-07,Headset USB,Áudio,3,210.0
+2026-08-07,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-08-07,Microfone Condensador,Áudio,1,390.0
+2026-08-07,Monitor 24 pol,Monitores,2,980.0
+2026-08-07,Monitor 27 pol,Monitores,1,1450.0
+2026-08-07,Hub USB-C,Acessórios,2,120.0
+2026-08-07,Cabo HDMI,Acessórios,4,35.0
+2026-08-07,Mousepad Grande,Acessórios,8,60.0
+2026-08-07,Suporte para Notebook,Acessórios,2,95.0
+2026-08-08,Teclado Mecânico,Periféricos,4,320.0
+2026-08-08,Mouse Gamer,Periféricos,5,150.0
+2026-08-08,Webcam Full HD,Periféricos,2,280.0
+2026-08-08,Headset USB,Áudio,2,210.0
+2026-08-08,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-08-08,Microfone Condensador,Áudio,1,390.0
+2026-08-08,Monitor 24 pol,Monitores,1,980.0
+2026-08-08,Hub USB-C,Acessórios,4,120.0
+2026-08-08,Cabo HDMI,Acessórios,6,35.0
+2026-08-08,Mousepad Grande,Acessórios,4,60.0
+2026-08-08,Suporte para Notebook,Acessórios,2,95.0
+2026-08-09,Teclado Mecânico,Periféricos,3,320.0
+2026-08-09,Mouse Gamer,Periféricos,5,150.0
+2026-08-09,Webcam Full HD,Periféricos,2,280.0
+2026-08-09,Headset USB,Áudio,1,210.0
+2026-08-09,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-08-09,Microfone Condensador,Áudio,1,390.0
+2026-08-09,Monitor 24 pol,Monitores,1,980.0
+2026-08-09,Monitor 27 pol,Monitores,1,1450.0
+2026-08-09,Hub USB-C,Acessórios,6,120.0
+2026-08-09,Cabo HDMI,Acessórios,7,35.0
+2026-08-09,Mousepad Grande,Acessórios,3,60.0
+2026-08-09,Suporte para Notebook,Acessórios,2,95.0
+2026-08-10,Teclado Mecânico,Periféricos,2,320.0
+2026-08-10,Mouse Gamer,Periféricos,7,150.0
+2026-08-10,Webcam Full HD,Periféricos,2,280.0
+2026-08-10,Headset USB,Áudio,4,210.0
+2026-08-10,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-08-10,Microfone Condensador,Áudio,1,390.0
+2026-08-10,Monitor 24 pol,Monitores,1,980.0
+2026-08-10,Hub USB-C,Acessórios,4,120.0
+2026-08-10,Cabo HDMI,Acessórios,5,35.0
+2026-08-10,Mousepad Grande,Acessórios,3,60.0
+2026-08-10,Suporte para Notebook,Acessórios,1,95.0
+2026-08-11,Teclado Mecânico,Periféricos,3,320.0
+2026-08-11,Mouse Gamer,Periféricos,4,150.0
+2026-08-11,Webcam Full HD,Periféricos,2,280.0
+2026-08-11,Headset USB,Áudio,3,210.0
+2026-08-11,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-08-11,Microfone Condensador,Áudio,1,390.0
+2026-08-11,Monitor 24 pol,Monitores,1,980.0
+2026-08-11,Monitor 27 pol,Monitores,1,1450.0
+2026-08-11,Hub USB-C,Acessórios,4,120.0
+2026-08-11,Cabo HDMI,Acessórios,5,35.0
+2026-08-11,Mousepad Grande,Acessórios,3,60.0
+2026-08-11,Suporte para Notebook,Acessórios,1,95.0
+2026-08-12,Teclado Mecânico,Periféricos,5,320.0
+2026-08-12,Mouse Gamer,Periféricos,9,150.0
+2026-08-12,Headset USB,Áudio,2,210.0
+2026-08-12,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-08-12,Microfone Condensador,Áudio,1,390.0
+2026-08-12,Monitor 24 pol,Monitores,2,980.0
+2026-08-12,Monitor 27 pol,Monitores,1,1450.0
+2026-08-12,Hub USB-C,Acessórios,4,120.0
+2026-08-12,Cabo HDMI,Acessórios,11,35.0
+2026-08-12,Mousepad Grande,Acessórios,4,60.0
+2026-08-12,Suporte para Notebook,Acessórios,2,95.0
+2026-08-13,Teclado Mecânico,Periféricos,3,320.0
+2026-08-13,Mouse Gamer,Periféricos,4,150.0
+2026-08-13,Webcam Full HD,Periféricos,2,280.0
+2026-08-13,Headset USB,Áudio,3,210.0
+2026-08-13,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-08-13,Microfone Condensador,Áudio,1,390.0
+2026-08-13,Monitor 24 pol,Monitores,1,980.0
+2026-08-13,Monitor 27 pol,Monitores,1,1450.0
+2026-08-13,Hub USB-C,Acessórios,2,120.0
+2026-08-13,Cabo HDMI,Acessórios,6,35.0
+2026-08-13,Mousepad Grande,Acessórios,3,60.0
+2026-08-13,Suporte para Notebook,Acessórios,3,95.0
+2026-08-14,Teclado Mecânico,Periféricos,4,320.0
+2026-08-14,Mouse Gamer,Periféricos,7,150.0
+2026-08-14,Webcam Full HD,Periféricos,1,280.0
+2026-08-14,Headset USB,Áudio,2,210.0
+2026-08-14,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-08-14,Microfone Condensador,Áudio,1,390.0
+2026-08-14,Monitor 24 pol,Monitores,1,980.0
+2026-08-14,Monitor 27 pol,Monitores,1,1450.0
+2026-08-14,Hub USB-C,Acessórios,2,120.0
+2026-08-14,Cabo HDMI,Acessórios,6,35.0
+2026-08-14,Mousepad Grande,Acessórios,5,60.0
+2026-08-14,Suporte para Notebook,Acessórios,4,95.0
+2026-08-15,Teclado Mecânico,Periféricos,4,320.0
+2026-08-15,Mouse Gamer,Periféricos,3,150.0
+2026-08-15,Webcam Full HD,Periféricos,2,280.0
+2026-08-15,Headset USB,Áudio,2,210.0
+2026-08-15,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-08-15,Microfone Condensador,Áudio,1,390.0
+2026-08-15,Monitor 24 pol,Monitores,1,980.0
+2026-08-15,Monitor 27 pol,Monitores,1,1450.0
+2026-08-15,Hub USB-C,Acessórios,4,120.0
+2026-08-15,Cabo HDMI,Acessórios,7,35.0
+2026-08-15,Mousepad Grande,Acessórios,2,60.0
+2026-08-15,Suporte para Notebook,Acessórios,3,95.0
+2026-08-16,Teclado Mecânico,Periféricos,4,320.0
+2026-08-16,Mouse Gamer,Periféricos,4,150.0
+2026-08-16,Webcam Full HD,Periféricos,2,280.0
+2026-08-16,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-08-16,Microfone Condensador,Áudio,1,390.0
+2026-08-16,Monitor 24 pol,Monitores,1,980.0
+2026-08-16,Monitor 27 pol,Monitores,1,1450.0
+2026-08-16,Hub USB-C,Acessórios,5,120.0
+2026-08-16,Cabo HDMI,Acessórios,4,35.0
+2026-08-16,Mousepad Grande,Acessórios,3,60.0
+2026-08-16,Suporte para Notebook,Acessórios,2,95.0
+2026-08-17,Teclado Mecânico,Periféricos,3,320.0
+2026-08-17,Mouse Gamer,Periféricos,7,150.0
+2026-08-17,Webcam Full HD,Periféricos,1,280.0
+2026-08-17,Headset USB,Áudio,4,210.0
+2026-08-17,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-08-17,Microfone Condensador,Áudio,1,390.0
+2026-08-17,Monitor 27 pol,Monitores,1,1450.0
+2026-08-17,Hub USB-C,Acessórios,5,120.0
+2026-08-17,Cabo HDMI,Acessórios,11,35.0
+2026-08-17,Mousepad Grande,Acessórios,4,60.0
+2026-08-17,Suporte para Notebook,Acessórios,2,95.0
+2026-08-18,Teclado Mecânico,Periféricos,4,320.0
+2026-08-18,Mouse Gamer,Periféricos,5,150.0
+2026-08-18,Webcam Full HD,Periféricos,2,280.0
+2026-08-18,Headset USB,Áudio,3,210.0
+2026-08-18,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-08-18,Monitor 24 pol,Monitores,1,980.0
+2026-08-18,Monitor 27 pol,Monitores,1,1450.0
+2026-08-18,Hub USB-C,Acessórios,2,120.0
+2026-08-18,Cabo HDMI,Acessórios,2,35.0
+2026-08-18,Mousepad Grande,Acessórios,3,60.0
+2026-08-18,Suporte para Notebook,Acessórios,2,95.0
+2026-08-19,Teclado Mecânico,Periféricos,2,320.0
+2026-08-19,Mouse Gamer,Periféricos,5,150.0
+2026-08-19,Webcam Full HD,Periféricos,1,280.0
+2026-08-19,Headset USB,Áudio,3,210.0
+2026-08-19,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-08-19,Microfone Condensador,Áudio,1,390.0
+2026-08-19,Monitor 24 pol,Monitores,2,980.0
+2026-08-19,Monitor 27 pol,Monitores,1,1450.0
+2026-08-19,Hub USB-C,Acessórios,6,120.0
+2026-08-19,Cabo HDMI,Acessórios,4,35.0
+2026-08-19,Mousepad Grande,Acessórios,3,60.0
+2026-08-19,Suporte para Notebook,Acessórios,1,95.0
+2026-08-20,Teclado Mecânico,Periféricos,3,320.0
+2026-08-20,Mouse Gamer,Periféricos,5,150.0
+2026-08-20,Webcam Full HD,Periféricos,2,280.0
+2026-08-20,Headset USB,Áudio,3,210.0
+2026-08-20,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-08-20,Microfone Condensador,Áudio,1,390.0
+2026-08-20,Monitor 24 pol,Monitores,1,980.0
+2026-08-20,Monitor 27 pol,Monitores,1,1450.0
+2026-08-20,Hub USB-C,Acessórios,5,120.0
+2026-08-20,Cabo HDMI,Acessórios,6,35.0
+2026-08-20,Mousepad Grande,Acessórios,3,60.0
+2026-08-20,Suporte para Notebook,Acessórios,3,95.0
+2026-08-21,Teclado Mecânico,Periféricos,4,320.0
+2026-08-21,Mouse Gamer,Periféricos,2,150.0
+2026-08-21,Webcam Full HD,Periféricos,1,280.0
+2026-08-21,Headset USB,Áudio,2,210.0
+2026-08-21,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-08-21,Microfone Condensador,Áudio,1,390.0
+2026-08-21,Monitor 24 pol,Monitores,1,980.0
+2026-08-21,Monitor 27 pol,Monitores,1,1450.0
+2026-08-21,Hub USB-C,Acessórios,3,120.0
+2026-08-21,Cabo HDMI,Acessórios,5,35.0
+2026-08-21,Mousepad Grande,Acessórios,4,60.0
+2026-08-21,Suporte para Notebook,Acessórios,3,95.0
+2026-08-22,Teclado Mecânico,Periféricos,2,320.0
+2026-08-22,Mouse Gamer,Periféricos,6,150.0
+2026-08-22,Webcam Full HD,Periféricos,2,280.0
+2026-08-22,Headset USB,Áudio,2,210.0
+2026-08-22,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-08-22,Microfone Condensador,Áudio,1,390.0
+2026-08-22,Monitor 24 pol,Monitores,1,980.0
+2026-08-22,Monitor 27 pol,Monitores,1,1450.0
+2026-08-22,Hub USB-C,Acessórios,3,120.0
+2026-08-22,Cabo HDMI,Acessórios,2,35.0
+2026-08-22,Mousepad Grande,Acessórios,3,60.0
+2026-08-22,Suporte para Notebook,Acessórios,2,95.0
+2026-08-23,Teclado Mecânico,Periféricos,4,320.0
+2026-08-23,Mouse Gamer,Periféricos,3,150.0
+2026-08-23,Webcam Full HD,Periféricos,2,280.0
+2026-08-23,Headset USB,Áudio,3,210.0
+2026-08-23,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-08-23,Microfone Condensador,Áudio,1,390.0
+2026-08-23,Monitor 24 pol,Monitores,1,980.0
+2026-08-23,Monitor 27 pol,Monitores,1,1450.0
+2026-08-23,Hub USB-C,Acessórios,4,120.0
+2026-08-23,Cabo HDMI,Acessórios,6,35.0
+2026-08-23,Mousepad Grande,Acessórios,2,60.0
+2026-08-23,Suporte para Notebook,Acessórios,3,95.0
+2026-08-24,Teclado Mecânico,Periféricos,3,320.0
+2026-08-24,Mouse Gamer,Periféricos,3,150.0
+2026-08-24,Headset USB,Áudio,3,210.0
+2026-08-24,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-08-24,Microfone Condensador,Áudio,1,390.0
+2026-08-24,Monitor 24 pol,Monitores,2,980.0
+2026-08-24,Hub USB-C,Acessórios,6,120.0
+2026-08-24,Cabo HDMI,Acessórios,9,35.0
+2026-08-24,Mousepad Grande,Acessórios,2,60.0
+2026-08-24,Suporte para Notebook,Acessórios,3,95.0
+2026-08-25,Teclado Mecânico,Periféricos,2,320.0
+2026-08-25,Mouse Gamer,Periféricos,3,150.0
+2026-08-25,Webcam Full HD,Periféricos,1,280.0
+2026-08-25,Headset USB,Áudio,4,210.0
+2026-08-25,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-08-25,Microfone Condensador,Áudio,1,390.0
+2026-08-25,Monitor 24 pol,Monitores,2,980.0
+2026-08-25,Monitor 27 pol,Monitores,1,1450.0
+2026-08-25,Hub USB-C,Acessórios,6,120.0
+2026-08-25,Cabo HDMI,Acessórios,10,35.0
+2026-08-25,Mousepad Grande,Acessórios,4,60.0
+2026-08-25,Suporte para Notebook,Acessórios,2,95.0
+2026-08-26,Teclado Mecânico,Periféricos,4,320.0
+2026-08-26,Mouse Gamer,Periféricos,6,150.0
+2026-08-26,Webcam Full HD,Periféricos,2,280.0
+2026-08-26,Headset USB,Áudio,4,210.0
+2026-08-26,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-08-26,Microfone Condensador,Áudio,1,390.0
+2026-08-26,Monitor 24 pol,Monitores,2,980.0
+2026-08-26,Monitor 27 pol,Monitores,1,1450.0
+2026-08-26,Hub USB-C,Acessórios,5,120.0
+2026-08-26,Cabo HDMI,Acessórios,7,35.0
+2026-08-26,Mousepad Grande,Acessórios,4,60.0
+2026-08-26,Suporte para Notebook,Acessórios,3,95.0
+2026-08-27,Teclado Mecânico,Periféricos,3,320.0
+2026-08-27,Mouse Gamer,Periféricos,5,150.0
+2026-08-27,Webcam Full HD,Periféricos,1,280.0
+2026-08-27,Headset USB,Áudio,2,210.0
+2026-08-27,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-08-27,Microfone Condensador,Áudio,1,390.0
+2026-08-27,Monitor 24 pol,Monitores,1,980.0
+2026-08-27,Monitor 27 pol,Monitores,1,1450.0
+2026-08-27,Hub USB-C,Acessórios,4,120.0
+2026-08-27,Cabo HDMI,Acessórios,7,35.0
+2026-08-27,Mousepad Grande,Acessórios,4,60.0
+2026-08-27,Suporte para Notebook,Acessórios,4,95.0
+2026-08-28,Teclado Mecânico,Periféricos,1,320.0
+2026-08-28,Mouse Gamer,Periféricos,5,150.0
+2026-08-28,Webcam Full HD,Periféricos,2,280.0
+2026-08-28,Headset USB,Áudio,1,210.0
+2026-08-28,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-08-28,Microfone Condensador,Áudio,1,390.0
+2026-08-28,Monitor 24 pol,Monitores,1,980.0
+2026-08-28,Monitor 27 pol,Monitores,1,1450.0
+2026-08-28,Cabo HDMI,Acessórios,7,35.0
+2026-08-28,Mousepad Grande,Acessórios,2,60.0
+2026-08-28,Suporte para Notebook,Acessórios,2,95.0
+2026-08-29,Teclado Mecânico,Periféricos,3,320.0
+2026-08-29,Mouse Gamer,Periféricos,7,150.0
+2026-08-29,Webcam Full HD,Periféricos,2,280.0
+2026-08-29,Headset USB,Áudio,5,210.0
+2026-08-29,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-08-29,Microfone Condensador,Áudio,1,390.0
+2026-08-29,Monitor 24 pol,Monitores,2,980.0
+2026-08-29,Monitor 27 pol,Monitores,1,1450.0
+2026-08-29,Hub USB-C,Acessórios,5,120.0
+2026-08-29,Mousepad Grande,Acessórios,4,60.0
+2026-08-29,Suporte para Notebook,Acessórios,2,95.0
+2026-08-30,Teclado Mecânico,Periféricos,2,320.0
+2026-08-30,Mouse Gamer,Periféricos,4,150.0
+2026-08-30,Webcam Full HD,Periféricos,2,280.0
+2026-08-30,Caixa de Som Bluetooth,Áudio,5,180.0
+2026-08-30,Microfone Condensador,Áudio,1,390.0
+2026-08-30,Monitor 24 pol,Monitores,1,980.0
+2026-08-30,Monitor 27 pol,Monitores,1,1450.0
+2026-08-30,Hub USB-C,Acessórios,4,120.0
+2026-08-30,Cabo HDMI,Acessórios,4,35.0
+2026-08-30,Mousepad Grande,Acessórios,5,60.0
+2026-08-30,Suporte para Notebook,Acessórios,1,95.0
+2026-08-31,Teclado Mecânico,Periféricos,4,320.0
+2026-08-31,Mouse Gamer,Periféricos,7,150.0
+2026-08-31,Webcam Full HD,Periféricos,2,280.0
+2026-08-31,Headset USB,Áudio,1,210.0
+2026-08-31,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-08-31,Microfone Condensador,Áudio,1,390.0
+2026-08-31,Monitor 24 pol,Monitores,1,980.0
+2026-08-31,Hub USB-C,Acessórios,2,120.0
+2026-08-31,Cabo HDMI,Acessórios,5,35.0
+2026-08-31,Mousepad Grande,Acessórios,5,60.0
+2026-08-31,Suporte para Notebook,Acessórios,5,95.0
+2026-09-01,Teclado Mecânico,Periféricos,4,320.0
+2026-09-01,Mouse Gamer,Periféricos,3,150.0
+2026-09-01,Webcam Full HD,Periféricos,1,280.0
+2026-09-01,Headset USB,Áudio,4,210.0
+2026-09-01,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-09-01,Microfone Condensador,Áudio,1,390.0
+2026-09-01,Monitor 24 pol,Monitores,1,980.0
+2026-09-01,Monitor 27 pol,Monitores,1,1450.0
+2026-09-01,Hub USB-C,Acessórios,8,120.0
+2026-09-01,Cabo HDMI,Acessórios,6,35.0
+2026-09-01,Mousepad Grande,Acessórios,4,60.0
+2026-09-01,Suporte para Notebook,Acessórios,3,95.0
+2026-09-02,Teclado Mecânico,Periféricos,2,320.0
+2026-09-02,Mouse Gamer,Periféricos,1,150.0
+2026-09-02,Webcam Full HD,Periféricos,2,280.0
+2026-09-02,Headset USB,Áudio,2,210.0
+2026-09-02,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-09-02,Microfone Condensador,Áudio,1,390.0
+2026-09-02,Monitor 24 pol,Monitores,2,980.0
+2026-09-02,Hub USB-C,Acessórios,6,120.0
+2026-09-02,Cabo HDMI,Acessórios,2,35.0
+2026-09-02,Mousepad Grande,Acessórios,5,60.0
+2026-09-02,Suporte para Notebook,Acessórios,2,95.0
+2026-09-03,Teclado Mecânico,Periféricos,4,320.0
+2026-09-03,Mouse Gamer,Periféricos,4,150.0
+2026-09-03,Webcam Full HD,Periféricos,2,280.0
+2026-09-03,Headset USB,Áudio,3,210.0
+2026-09-03,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-09-03,Microfone Condensador,Áudio,1,390.0
+2026-09-03,Monitor 24 pol,Monitores,2,980.0
+2026-09-03,Monitor 27 pol,Monitores,1,1450.0
+2026-09-03,Hub USB-C,Acessórios,6,120.0
+2026-09-03,Cabo HDMI,Acessórios,5,35.0
+2026-09-03,Mousepad Grande,Acessórios,5,60.0
+2026-09-03,Suporte para Notebook,Acessórios,4,95.0
+2026-09-04,Teclado Mecânico,Periféricos,2,320.0
+2026-09-04,Mouse Gamer,Periféricos,1,150.0
+2026-09-04,Webcam Full HD,Periféricos,2,280.0
+2026-09-04,Headset USB,Áudio,2,210.0
+2026-09-04,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-09-04,Microfone Condensador,Áudio,1,390.0
+2026-09-04,Monitor 24 pol,Monitores,1,980.0
+2026-09-04,Monitor 27 pol,Monitores,1,1450.0
+2026-09-04,Hub USB-C,Acessórios,6,120.0
+2026-09-04,Cabo HDMI,Acessórios,9,35.0
+2026-09-04,Mousepad Grande,Acessórios,7,60.0
+2026-09-04,Suporte para Notebook,Acessórios,2,95.0
+2026-09-05,Mouse Gamer,Periféricos,9,150.0
+2026-09-05,Webcam Full HD,Periféricos,2,280.0
+2026-09-05,Headset USB,Áudio,2,210.0
+2026-09-05,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-09-05,Monitor 24 pol,Monitores,2,980.0
+2026-09-05,Monitor 27 pol,Monitores,1,1450.0
+2026-09-05,Hub USB-C,Acessórios,1,120.0
+2026-09-05,Cabo HDMI,Acessórios,4,35.0
+2026-09-05,Mousepad Grande,Acessórios,5,60.0
+2026-09-05,Suporte para Notebook,Acessórios,3,95.0
+2026-09-06,Teclado Mecânico,Periféricos,3,320.0
+2026-09-06,Mouse Gamer,Periféricos,11,150.0
+2026-09-06,Webcam Full HD,Periféricos,2,280.0
+2026-09-06,Headset USB,Áudio,4,210.0
+2026-09-06,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-09-06,Microfone Condensador,Áudio,1,390.0
+2026-09-06,Monitor 24 pol,Monitores,1,980.0
+2026-09-06,Hub USB-C,Acessórios,3,120.0
+2026-09-06,Cabo HDMI,Acessórios,7,35.0
+2026-09-06,Mousepad Grande,Acessórios,4,60.0
+2026-09-06,Suporte para Notebook,Acessórios,3,95.0
+2026-09-07,Teclado Mecânico,Periféricos,3,320.0
+2026-09-07,Mouse Gamer,Periféricos,6,150.0
+2026-09-07,Webcam Full HD,Periféricos,2,280.0
+2026-09-07,Headset USB,Áudio,3,210.0
+2026-09-07,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-09-07,Monitor 24 pol,Monitores,2,980.0
+2026-09-07,Hub USB-C,Acessórios,3,120.0
+2026-09-07,Cabo HDMI,Acessórios,8,35.0
+2026-09-07,Mousepad Grande,Acessórios,5,60.0
+2026-09-07,Suporte para Notebook,Acessórios,3,95.0
+2026-09-08,Teclado Mecânico,Periféricos,4,320.0
+2026-09-08,Mouse Gamer,Periféricos,3,150.0
+2026-09-08,Webcam Full HD,Periféricos,1,280.0
+2026-09-08,Headset USB,Áudio,2,210.0
+2026-09-08,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-09-08,Microfone Condensador,Áudio,1,390.0
+2026-09-08,Monitor 24 pol,Monitores,1,980.0
+2026-09-08,Monitor 27 pol,Monitores,1,1450.0
+2026-09-08,Hub USB-C,Acessórios,5,120.0
+2026-09-08,Cabo HDMI,Acessórios,6,35.0
+2026-09-08,Mousepad Grande,Acessórios,4,60.0
+2026-09-08,Suporte para Notebook,Acessórios,3,95.0
+2026-09-09,Teclado Mecânico,Periféricos,3,320.0
+2026-09-09,Mouse Gamer,Periféricos,2,150.0
+2026-09-09,Webcam Full HD,Periféricos,2,280.0
+2026-09-09,Headset USB,Áudio,2,210.0
+2026-09-09,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-09-09,Microfone Condensador,Áudio,1,390.0
+2026-09-09,Monitor 24 pol,Monitores,1,980.0
+2026-09-09,Monitor 27 pol,Monitores,1,1450.0
+2026-09-09,Hub USB-C,Acessórios,5,120.0
+2026-09-09,Cabo HDMI,Acessórios,5,35.0
+2026-09-09,Mousepad Grande,Acessórios,4,60.0
+2026-09-09,Suporte para Notebook,Acessórios,2,95.0
+2026-09-10,Teclado Mecânico,Periféricos,4,320.0
+2026-09-10,Mouse Gamer,Periféricos,6,150.0
+2026-09-10,Webcam Full HD,Periféricos,2,280.0
+2026-09-10,Headset USB,Áudio,4,210.0
+2026-09-10,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-09-10,Monitor 24 pol,Monitores,1,980.0
+2026-09-10,Monitor 27 pol,Monitores,1,1450.0
+2026-09-10,Hub USB-C,Acessórios,4,120.0
+2026-09-10,Cabo HDMI,Acessórios,7,35.0
+2026-09-10,Mousepad Grande,Acessórios,1,60.0
+2026-09-10,Suporte para Notebook,Acessórios,1,95.0
+2026-09-11,Teclado Mecânico,Periféricos,4,320.0
+2026-09-11,Mouse Gamer,Periféricos,7,150.0
+2026-09-11,Webcam Full HD,Periféricos,1,280.0
+2026-09-11,Headset USB,Áudio,3,210.0
+2026-09-11,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-09-11,Monitor 24 pol,Monitores,1,980.0
+2026-09-11,Monitor 27 pol,Monitores,1,1450.0
+2026-09-11,Hub USB-C,Acessórios,5,120.0
+2026-09-11,Cabo HDMI,Acessórios,8,35.0
+2026-09-11,Mousepad Grande,Acessórios,6,60.0
+2026-09-11,Suporte para Notebook,Acessórios,3,95.0
+2026-09-12,Teclado Mecânico,Periféricos,3,320.0
+2026-09-12,Mouse Gamer,Periféricos,7,150.0
+2026-09-12,Webcam Full HD,Periféricos,1,280.0
+2026-09-12,Headset USB,Áudio,3,210.0
+2026-09-12,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-09-12,Microfone Condensador,Áudio,1,390.0
+2026-09-12,Monitor 24 pol,Monitores,2,980.0
+2026-09-12,Monitor 27 pol,Monitores,1,1450.0
+2026-09-12,Hub USB-C,Acessórios,3,120.0
+2026-09-12,Cabo HDMI,Acessórios,8,35.0
+2026-09-12,Mousepad Grande,Acessórios,3,60.0
+2026-09-12,Suporte para Notebook,Acessórios,3,95.0
+2026-09-13,Teclado Mecânico,Periféricos,3,320.0
+2026-09-13,Mouse Gamer,Periféricos,7,150.0
+2026-09-13,Webcam Full HD,Periféricos,2,280.0
+2026-09-13,Headset USB,Áudio,3,210.0
+2026-09-13,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-09-13,Microfone Condensador,Áudio,1,390.0
+2026-09-13,Monitor 24 pol,Monitores,1,980.0
+2026-09-13,Monitor 27 pol,Monitores,1,1450.0
+2026-09-13,Hub USB-C,Acessórios,6,120.0
+2026-09-13,Cabo HDMI,Acessórios,5,35.0
+2026-09-13,Mousepad Grande,Acessórios,1,60.0
+2026-09-13,Suporte para Notebook,Acessórios,2,95.0
+2026-09-14,Teclado Mecânico,Periféricos,4,320.0
+2026-09-14,Mouse Gamer,Periféricos,3,150.0
+2026-09-14,Headset USB,Áudio,2,210.0
+2026-09-14,Microfone Condensador,Áudio,1,390.0
+2026-09-14,Monitor 24 pol,Monitores,1,980.0
+2026-09-14,Monitor 27 pol,Monitores,1,1450.0
+2026-09-14,Hub USB-C,Acessórios,6,120.0
+2026-09-14,Cabo HDMI,Acessórios,4,35.0
+2026-09-14,Suporte para Notebook,Acessórios,2,95.0
+2026-09-15,Teclado Mecânico,Periféricos,4,320.0
+2026-09-15,Mouse Gamer,Periféricos,2,150.0
+2026-09-15,Webcam Full HD,Periféricos,1,280.0
+2026-09-15,Headset USB,Áudio,2,210.0
+2026-09-15,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-09-15,Microfone Condensador,Áudio,1,390.0
+2026-09-15,Monitor 24 pol,Monitores,2,980.0
+2026-09-15,Monitor 27 pol,Monitores,1,1450.0
+2026-09-15,Hub USB-C,Acessórios,4,120.0
+2026-09-15,Cabo HDMI,Acessórios,5,35.0
+2026-09-15,Suporte para Notebook,Acessórios,3,95.0
+2026-09-16,Mouse Gamer,Periféricos,8,150.0
+2026-09-16,Webcam Full HD,Periféricos,1,280.0
+2026-09-16,Headset USB,Áudio,1,210.0
+2026-09-16,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-09-16,Microfone Condensador,Áudio,2,390.0
+2026-09-16,Monitor 24 pol,Monitores,1,980.0
+2026-09-16,Monitor 27 pol,Monitores,1,1450.0
+2026-09-16,Hub USB-C,Acessórios,3,120.0
+2026-09-16,Cabo HDMI,Acessórios,8,35.0
+2026-09-16,Mousepad Grande,Acessórios,3,60.0
+2026-09-16,Suporte para Notebook,Acessórios,3,95.0
+2026-09-17,Teclado Mecânico,Periféricos,1,320.0
+2026-09-17,Mouse Gamer,Periféricos,6,150.0
+2026-09-17,Webcam Full HD,Periféricos,2,280.0
+2026-09-17,Headset USB,Áudio,1,210.0
+2026-09-17,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-09-17,Microfone Condensador,Áudio,1,390.0
+2026-09-17,Monitor 24 pol,Monitores,1,980.0
+2026-09-17,Monitor 27 pol,Monitores,1,1450.0
+2026-09-17,Hub USB-C,Acessórios,2,120.0
+2026-09-17,Cabo HDMI,Acessórios,4,35.0
+2026-09-17,Mousepad Grande,Acessórios,6,60.0
+2026-09-17,Suporte para Notebook,Acessórios,1,95.0
+2026-09-18,Teclado Mecânico,Periféricos,2,320.0
+2026-09-18,Mouse Gamer,Periféricos,5,150.0
+2026-09-18,Webcam Full HD,Periféricos,1,280.0
+2026-09-18,Headset USB,Áudio,4,210.0
+2026-09-18,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-09-18,Microfone Condensador,Áudio,1,390.0
+2026-09-18,Monitor 24 pol,Monitores,1,980.0
+2026-09-18,Monitor 27 pol,Monitores,1,1450.0
+2026-09-18,Hub USB-C,Acessórios,4,120.0
+2026-09-18,Cabo HDMI,Acessórios,6,35.0
+2026-09-18,Mousepad Grande,Acessórios,3,60.0
+2026-09-18,Suporte para Notebook,Acessórios,3,95.0
+2026-09-19,Teclado Mecânico,Periféricos,2,320.0
+2026-09-19,Mouse Gamer,Periféricos,3,150.0
+2026-09-19,Webcam Full HD,Periféricos,3,280.0
+2026-09-19,Headset USB,Áudio,3,210.0
+2026-09-19,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-09-19,Microfone Condensador,Áudio,1,390.0
+2026-09-19,Monitor 24 pol,Monitores,1,980.0
+2026-09-19,Hub USB-C,Acessórios,4,120.0
+2026-09-19,Cabo HDMI,Acessórios,6,35.0
+2026-09-19,Mousepad Grande,Acessórios,4,60.0
+2026-09-19,Suporte para Notebook,Acessórios,2,95.0
+2026-09-20,Teclado Mecânico,Periféricos,3,320.0
+2026-09-20,Mouse Gamer,Periféricos,7,150.0
+2026-09-20,Webcam Full HD,Periféricos,1,280.0
+2026-09-20,Headset USB,Áudio,2,210.0
+2026-09-20,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-09-20,Microfone Condensador,Áudio,1,390.0
+2026-09-20,Monitor 24 pol,Monitores,2,980.0
+2026-09-20,Monitor 27 pol,Monitores,1,1450.0
+2026-09-20,Hub USB-C,Acessórios,5,120.0
+2026-09-20,Cabo HDMI,Acessórios,4,35.0
+2026-09-20,Mousepad Grande,Acessórios,2,60.0
+2026-09-20,Suporte para Notebook,Acessórios,3,95.0
+2026-09-21,Teclado Mecânico,Periféricos,3,320.0
+2026-09-21,Mouse Gamer,Periféricos,6,150.0
+2026-09-21,Webcam Full HD,Periféricos,2,280.0
+2026-09-21,Headset USB,Áudio,1,210.0
+2026-09-21,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-09-21,Monitor 24 pol,Monitores,1,980.0
+2026-09-21,Hub USB-C,Acessórios,5,120.0
+2026-09-21,Cabo HDMI,Acessórios,8,35.0
+2026-09-21,Mousepad Grande,Acessórios,3,60.0
+2026-09-21,Suporte para Notebook,Acessórios,2,95.0
+2026-09-22,Teclado Mecânico,Periféricos,4,320.0
+2026-09-22,Mouse Gamer,Periféricos,2,150.0
+2026-09-22,Webcam Full HD,Periféricos,2,280.0
+2026-09-22,Headset USB,Áudio,3,210.0
+2026-09-22,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-09-22,Monitor 24 pol,Monitores,1,980.0
+2026-09-22,Monitor 27 pol,Monitores,1,1450.0
+2026-09-22,Hub USB-C,Acessórios,6,120.0
+2026-09-22,Cabo HDMI,Acessórios,4,35.0
+2026-09-22,Mousepad Grande,Acessórios,3,60.0
+2026-09-22,Suporte para Notebook,Acessórios,4,95.0
+2026-09-23,Teclado Mecânico,Periféricos,1,320.0
+2026-09-23,Mouse Gamer,Periféricos,5,150.0
+2026-09-23,Webcam Full HD,Periféricos,2,280.0
+2026-09-23,Headset USB,Áudio,3,210.0
+2026-09-23,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-09-23,Microfone Condensador,Áudio,1,390.0
+2026-09-23,Monitor 24 pol,Monitores,2,980.0
+2026-09-23,Monitor 27 pol,Monitores,1,1450.0
+2026-09-23,Hub USB-C,Acessórios,3,120.0
+2026-09-23,Cabo HDMI,Acessórios,5,35.0
+2026-09-23,Mousepad Grande,Acessórios,5,60.0
+2026-09-23,Suporte para Notebook,Acessórios,4,95.0
+2026-09-24,Teclado Mecânico,Periféricos,3,320.0
+2026-09-24,Mouse Gamer,Periféricos,2,150.0
+2026-09-24,Webcam Full HD,Periféricos,1,280.0
+2026-09-24,Headset USB,Áudio,3,210.0
+2026-09-24,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-09-24,Microfone Condensador,Áudio,1,390.0
+2026-09-24,Monitor 24 pol,Monitores,2,980.0
+2026-09-24,Monitor 27 pol,Monitores,1,1450.0
+2026-09-24,Hub USB-C,Acessórios,3,120.0
+2026-09-24,Cabo HDMI,Acessórios,3,35.0
+2026-09-24,Mousepad Grande,Acessórios,3,60.0
+2026-09-24,Suporte para Notebook,Acessórios,3,95.0
+2026-09-25,Teclado Mecânico,Periféricos,5,320.0
+2026-09-25,Mouse Gamer,Periféricos,5,150.0
+2026-09-25,Webcam Full HD,Periféricos,2,280.0
+2026-09-25,Headset USB,Áudio,2,210.0
+2026-09-25,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-09-25,Microfone Condensador,Áudio,1,390.0
+2026-09-25,Monitor 24 pol,Monitores,1,980.0
+2026-09-25,Monitor 27 pol,Monitores,1,1450.0
+2026-09-25,Hub USB-C,Acessórios,4,120.0
+2026-09-25,Cabo HDMI,Acessórios,10,35.0
+2026-09-25,Mousepad Grande,Acessórios,2,60.0
+2026-09-25,Suporte para Notebook,Acessórios,4,95.0
+2026-09-26,Teclado Mecânico,Periféricos,2,320.0
+2026-09-26,Mouse Gamer,Periféricos,3,150.0
+2026-09-26,Webcam Full HD,Periféricos,1,280.0
+2026-09-26,Headset USB,Áudio,3,210.0
+2026-09-26,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-09-26,Microfone Condensador,Áudio,1,390.0
+2026-09-26,Monitor 24 pol,Monitores,1,980.0
+2026-09-26,Hub USB-C,Acessórios,3,120.0
+2026-09-26,Cabo HDMI,Acessórios,7,35.0
+2026-09-26,Mousepad Grande,Acessórios,1,60.0
+2026-09-26,Suporte para Notebook,Acessórios,2,95.0
+2026-09-27,Teclado Mecânico,Periféricos,4,320.0
+2026-09-27,Mouse Gamer,Periféricos,3,150.0
+2026-09-27,Webcam Full HD,Periféricos,1,280.0
+2026-09-27,Headset USB,Áudio,1,210.0
+2026-09-27,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-09-27,Microfone Condensador,Áudio,1,390.0
+2026-09-27,Monitor 24 pol,Monitores,3,980.0
+2026-09-27,Monitor 27 pol,Monitores,1,1450.0
+2026-09-27,Hub USB-C,Acessórios,2,120.0
+2026-09-27,Cabo HDMI,Acessórios,2,35.0
+2026-09-27,Mousepad Grande,Acessórios,3,60.0
+2026-09-27,Suporte para Notebook,Acessórios,4,95.0
+2026-09-28,Teclado Mecânico,Periféricos,4,320.0
+2026-09-28,Mouse Gamer,Periféricos,4,150.0
+2026-09-28,Webcam Full HD,Periféricos,2,280.0
+2026-09-28,Headset USB,Áudio,4,210.0
+2026-09-28,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-09-28,Monitor 24 pol,Monitores,1,980.0
+2026-09-28,Hub USB-C,Acessórios,3,120.0
+2026-09-28,Cabo HDMI,Acessórios,3,35.0
+2026-09-28,Mousepad Grande,Acessórios,3,60.0
+2026-09-28,Suporte para Notebook,Acessórios,1,95.0
+2026-09-29,Teclado Mecânico,Periféricos,4,320.0
+2026-09-29,Mouse Gamer,Periféricos,5,150.0
+2026-09-29,Webcam Full HD,Periféricos,1,280.0
+2026-09-29,Headset USB,Áudio,3,210.0
+2026-09-29,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-09-29,Microfone Condensador,Áudio,1,390.0
+2026-09-29,Monitor 24 pol,Monitores,1,980.0
+2026-09-29,Monitor 27 pol,Monitores,1,1450.0
+2026-09-29,Hub USB-C,Acessórios,4,120.0
+2026-09-29,Cabo HDMI,Acessórios,4,35.0
+2026-09-29,Mousepad Grande,Acessórios,1,60.0
+2026-09-29,Suporte para Notebook,Acessórios,2,95.0
+2026-09-30,Teclado Mecânico,Periféricos,4,320.0
+2026-09-30,Mouse Gamer,Periféricos,3,150.0
+2026-09-30,Headset USB,Áudio,2,210.0
+2026-09-30,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-09-30,Monitor 24 pol,Monitores,1,980.0
+2026-09-30,Monitor 27 pol,Monitores,1,1450.0
+2026-09-30,Hub USB-C,Acessórios,5,120.0
+2026-09-30,Cabo HDMI,Acessórios,7,35.0
+2026-09-30,Mousepad Grande,Acessórios,4,60.0
+2026-09-30,Suporte para Notebook,Acessórios,1,95.0
+2026-10-01,Teclado Mecânico,Periféricos,4,320.0
+2026-10-01,Mouse Gamer,Periféricos,8,150.0
+2026-10-01,Webcam Full HD,Periféricos,1,280.0
+2026-10-01,Headset USB,Áudio,3,210.0
+2026-10-01,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-10-01,Microfone Condensador,Áudio,1,390.0
+2026-10-01,Monitor 24 pol,Monitores,1,980.0
+2026-10-01,Monitor 27 pol,Monitores,1,1450.0
+2026-10-01,Hub USB-C,Acessórios,3,120.0
+2026-10-01,Cabo HDMI,Acessórios,8,35.0
+2026-10-01,Mousepad Grande,Acessórios,3,60.0
+2026-10-01,Suporte para Notebook,Acessórios,4,95.0
+2026-10-02,Teclado Mecânico,Periféricos,1,320.0
+2026-10-02,Mouse Gamer,Periféricos,6,150.0
+2026-10-02,Headset USB,Áudio,1,210.0
+2026-10-02,Caixa de Som Bluetooth,Áudio,4,180.0
+2026-10-02,Microfone Condensador,Áudio,1,390.0
+2026-10-02,Monitor 27 pol,Monitores,1,1450.0
+2026-10-02,Hub USB-C,Acessórios,3,120.0
+2026-10-02,Cabo HDMI,Acessórios,7,35.0
+2026-10-02,Mousepad Grande,Acessórios,6,60.0
+2026-10-02,Suporte para Notebook,Acessórios,3,95.0
+2026-10-03,Teclado Mecânico,Periféricos,4,320.0
+2026-10-03,Mouse Gamer,Periféricos,6,150.0
+2026-10-03,Webcam Full HD,Periféricos,1,280.0
+2026-10-03,Headset USB,Áudio,3,210.0
+2026-10-03,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-10-03,Microfone Condensador,Áudio,1,390.0
+2026-10-03,Monitor 24 pol,Monitores,1,980.0
+2026-10-03,Monitor 27 pol,Monitores,1,1450.0
+2026-10-03,Hub USB-C,Acessórios,4,120.0
+2026-10-03,Cabo HDMI,Acessórios,3,35.0
+2026-10-03,Mousepad Grande,Acessórios,3,60.0
+2026-10-03,Suporte para Notebook,Acessórios,2,95.0
+2026-10-04,Teclado Mecânico,Periféricos,3,320.0
+2026-10-04,Mouse Gamer,Periféricos,5,150.0
+2026-10-04,Webcam Full HD,Periféricos,1,280.0
+2026-10-04,Headset USB,Áudio,4,210.0
+2026-10-04,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-10-04,Microfone Condensador,Áudio,1,390.0
+2026-10-04,Monitor 27 pol,Monitores,1,1450.0
+2026-10-04,Hub USB-C,Acessórios,6,120.0
+2026-10-04,Cabo HDMI,Acessórios,8,35.0
+2026-10-04,Mousepad Grande,Acessórios,3,60.0
+2026-10-04,Suporte para Notebook,Acessórios,2,95.0
+2026-10-05,Teclado Mecânico,Periféricos,4,320.0
+2026-10-05,Mouse Gamer,Periféricos,5,150.0
+2026-10-05,Webcam Full HD,Periféricos,2,280.0
+2026-10-05,Headset USB,Áudio,3,210.0
+2026-10-05,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-10-05,Microfone Condensador,Áudio,1,390.0
+2026-10-05,Monitor 24 pol,Monitores,1,980.0
+2026-10-05,Monitor 27 pol,Monitores,1,1450.0
+2026-10-05,Hub USB-C,Acessórios,5,120.0
+2026-10-05,Cabo HDMI,Acessórios,9,35.0
+2026-10-05,Mousepad Grande,Acessórios,3,60.0
+2026-10-05,Suporte para Notebook,Acessórios,2,95.0
+2026-10-06,Teclado Mecânico,Periféricos,3,320.0
+2026-10-06,Mouse Gamer,Periféricos,3,150.0
+2026-10-06,Webcam Full HD,Periféricos,2,280.0
+2026-10-06,Headset USB,Áudio,3,210.0
+2026-10-06,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-10-06,Microfone Condensador,Áudio,1,390.0
+2026-10-06,Monitor 24 pol,Monitores,1,980.0
+2026-10-06,Hub USB-C,Acessórios,3,120.0
+2026-10-06,Cabo HDMI,Acessórios,10,35.0
+2026-10-06,Mousepad Grande,Acessórios,2,60.0
+2026-10-06,Suporte para Notebook,Acessórios,2,95.0
+2026-10-07,Teclado Mecânico,Periféricos,6,320.0
+2026-10-07,Mouse Gamer,Periféricos,1,150.0
+2026-10-07,Webcam Full HD,Periféricos,1,280.0
+2026-10-07,Headset USB,Áudio,4,210.0
+2026-10-07,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-10-07,Microfone Condensador,Áudio,1,390.0
+2026-10-07,Monitor 24 pol,Monitores,2,980.0
+2026-10-07,Hub USB-C,Acessórios,3,120.0
+2026-10-07,Cabo HDMI,Acessórios,7,35.0
+2026-10-07,Mousepad Grande,Acessórios,3,60.0
+2026-10-07,Suporte para Notebook,Acessórios,2,95.0
+2026-10-08,Teclado Mecânico,Periféricos,3,320.0
+2026-10-08,Mouse Gamer,Periféricos,2,150.0
+2026-10-08,Webcam Full HD,Periféricos,2,280.0
+2026-10-08,Headset USB,Áudio,3,210.0
+2026-10-08,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-10-08,Microfone Condensador,Áudio,1,390.0
+2026-10-08,Monitor 24 pol,Monitores,1,980.0
+2026-10-08,Monitor 27 pol,Monitores,1,1450.0
+2026-10-08,Hub USB-C,Acessórios,4,120.0
+2026-10-08,Cabo HDMI,Acessórios,6,35.0
+2026-10-08,Mousepad Grande,Acessórios,6,60.0
+2026-10-08,Suporte para Notebook,Acessórios,2,95.0
+2026-10-09,Teclado Mecânico,Periféricos,3,320.0
+2026-10-09,Mouse Gamer,Periféricos,5,150.0
+2026-10-09,Webcam Full HD,Periféricos,1,280.0
+2026-10-09,Headset USB,Áudio,2,210.0
+2026-10-09,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-10-09,Microfone Condensador,Áudio,1,390.0
+2026-10-09,Monitor 24 pol,Monitores,1,980.0
+2026-10-09,Monitor 27 pol,Monitores,1,1450.0
+2026-10-09,Hub USB-C,Acessórios,3,120.0
+2026-10-09,Cabo HDMI,Acessórios,3,35.0
+2026-10-09,Mousepad Grande,Acessórios,3,60.0
+2026-10-09,Suporte para Notebook,Acessórios,3,95.0
+2026-10-10,Teclado Mecânico,Periféricos,3,320.0
+2026-10-10,Mouse Gamer,Periféricos,4,150.0
+2026-10-10,Webcam Full HD,Periféricos,1,280.0
+2026-10-10,Headset USB,Áudio,2,210.0
+2026-10-10,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-10-10,Microfone Condensador,Áudio,1,390.0
+2026-10-10,Monitor 24 pol,Monitores,1,980.0
+2026-10-10,Monitor 27 pol,Monitores,1,1450.0
+2026-10-10,Hub USB-C,Acessórios,5,120.0
+2026-10-10,Cabo HDMI,Acessórios,7,35.0
+2026-10-10,Mousepad Grande,Acessórios,4,60.0
+2026-10-10,Suporte para Notebook,Acessórios,3,95.0
+2026-10-11,Teclado Mecânico,Periféricos,3,320.0
+2026-10-11,Mouse Gamer,Periféricos,7,150.0
+2026-10-11,Webcam Full HD,Periféricos,2,280.0
+2026-10-11,Headset USB,Áudio,4,210.0
+2026-10-11,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-10-11,Microfone Condensador,Áudio,1,390.0
+2026-10-11,Monitor 24 pol,Monitores,1,980.0
+2026-10-11,Monitor 27 pol,Monitores,1,1450.0
+2026-10-11,Hub USB-C,Acessórios,5,120.0
+2026-10-11,Cabo HDMI,Acessórios,5,35.0
+2026-10-11,Mousepad Grande,Acessórios,6,60.0
+2026-10-11,Suporte para Notebook,Acessórios,2,95.0
+2026-10-12,Teclado Mecânico,Periféricos,5,320.0
+2026-10-12,Mouse Gamer,Periféricos,3,150.0
+2026-10-12,Webcam Full HD,Periféricos,1,280.0
+2026-10-12,Headset USB,Áudio,2,210.0
+2026-10-12,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-10-12,Microfone Condensador,Áudio,1,390.0
+2026-10-12,Monitor 24 pol,Monitores,1,980.0
+2026-10-12,Monitor 27 pol,Monitores,1,1450.0
+2026-10-12,Hub USB-C,Acessórios,4,120.0
+2026-10-12,Cabo HDMI,Acessórios,8,35.0
+2026-10-12,Mousepad Grande,Acessórios,5,60.0
+2026-10-12,Suporte para Notebook,Acessórios,2,95.0
+2026-10-13,Teclado Mecânico,Periféricos,2,320.0
+2026-10-13,Mouse Gamer,Periféricos,5,150.0
+2026-10-13,Webcam Full HD,Periféricos,2,280.0
+2026-10-13,Headset USB,Áudio,3,210.0
+2026-10-13,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-10-13,Microfone Condensador,Áudio,1,390.0
+2026-10-13,Monitor 24 pol,Monitores,1,980.0
+2026-10-13,Monitor 27 pol,Monitores,1,1450.0
+2026-10-13,Hub USB-C,Acessórios,6,120.0
+2026-10-13,Cabo HDMI,Acessórios,8,35.0
+2026-10-13,Mousepad Grande,Acessórios,6,60.0
+2026-10-13,Suporte para Notebook,Acessórios,3,95.0
+2026-10-14,Teclado Mecânico,Periféricos,3,320.0
+2026-10-14,Mouse Gamer,Periféricos,4,150.0
+2026-10-14,Webcam Full HD,Periféricos,1,280.0
+2026-10-14,Headset USB,Áudio,3,210.0
+2026-10-14,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-10-14,Monitor 24 pol,Monitores,2,980.0
+2026-10-14,Monitor 27 pol,Monitores,1,1450.0
+2026-10-14,Hub USB-C,Acessórios,5,120.0
+2026-10-14,Cabo HDMI,Acessórios,8,35.0
+2026-10-14,Mousepad Grande,Acessórios,5,60.0
+2026-10-14,Suporte para Notebook,Acessórios,2,95.0
+2026-10-15,Teclado Mecânico,Periféricos,1,320.0
+2026-10-15,Mouse Gamer,Periféricos,8,150.0
+2026-10-15,Webcam Full HD,Periféricos,2,280.0
+2026-10-15,Headset USB,Áudio,1,210.0
+2026-10-15,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-10-15,Microfone Condensador,Áudio,1,390.0
+2026-10-15,Monitor 24 pol,Monitores,1,980.0
+2026-10-15,Monitor 27 pol,Monitores,1,1450.0
+2026-10-15,Hub USB-C,Acessórios,5,120.0
+2026-10-15,Cabo HDMI,Acessórios,5,35.0
+2026-10-15,Mousepad Grande,Acessórios,2,60.0
+2026-10-15,Suporte para Notebook,Acessórios,3,95.0
+2026-10-16,Teclado Mecânico,Periféricos,4,320.0
+2026-10-16,Mouse Gamer,Periféricos,2,150.0
+2026-10-16,Webcam Full HD,Periféricos,2,280.0
+2026-10-16,Headset USB,Áudio,3,210.0
+2026-10-16,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-10-16,Microfone Condensador,Áudio,1,390.0
+2026-10-16,Monitor 24 pol,Monitores,1,980.0
+2026-10-16,Hub USB-C,Acessórios,5,120.0
+2026-10-16,Cabo HDMI,Acessórios,6,35.0
+2026-10-16,Mousepad Grande,Acessórios,4,60.0
+2026-10-16,Suporte para Notebook,Acessórios,2,95.0
+2026-10-17,Teclado Mecânico,Periféricos,3,320.0
+2026-10-17,Mouse Gamer,Periféricos,5,150.0
+2026-10-17,Webcam Full HD,Periféricos,1,280.0
+2026-10-17,Headset USB,Áudio,3,210.0
+2026-10-17,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-10-17,Monitor 24 pol,Monitores,1,980.0
+2026-10-17,Cabo HDMI,Acessórios,3,35.0
+2026-10-17,Mousepad Grande,Acessórios,3,60.0
+2026-10-17,Suporte para Notebook,Acessórios,1,95.0
+2026-10-18,Teclado Mecânico,Periféricos,1,320.0
+2026-10-18,Mouse Gamer,Periféricos,5,150.0
+2026-10-18,Webcam Full HD,Periféricos,2,280.0
+2026-10-18,Headset USB,Áudio,3,210.0
+2026-10-18,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-10-18,Microfone Condensador,Áudio,1,390.0
+2026-10-18,Monitor 24 pol,Monitores,1,980.0
+2026-10-18,Hub USB-C,Acessórios,5,120.0
+2026-10-18,Cabo HDMI,Acessórios,3,35.0
+2026-10-18,Mousepad Grande,Acessórios,4,60.0
+2026-10-18,Suporte para Notebook,Acessórios,2,95.0
+2026-10-19,Teclado Mecânico,Periféricos,3,320.0
+2026-10-19,Mouse Gamer,Periféricos,4,150.0
+2026-10-19,Webcam Full HD,Periféricos,2,280.0
+2026-10-19,Headset USB,Áudio,1,210.0
+2026-10-19,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-10-19,Microfone Condensador,Áudio,1,390.0
+2026-10-19,Monitor 24 pol,Monitores,1,980.0
+2026-10-19,Monitor 27 pol,Monitores,1,1450.0
+2026-10-19,Hub USB-C,Acessórios,5,120.0
+2026-10-19,Cabo HDMI,Acessórios,6,35.0
+2026-10-19,Mousepad Grande,Acessórios,4,60.0
+2026-10-19,Suporte para Notebook,Acessórios,3,95.0
+2026-10-20,Teclado Mecânico,Periféricos,2,320.0
+2026-10-20,Mouse Gamer,Periféricos,6,150.0
+2026-10-20,Headset USB,Áudio,3,210.0
+2026-10-20,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-10-20,Microfone Condensador,Áudio,1,390.0
+2026-10-20,Monitor 24 pol,Monitores,1,980.0
+2026-10-20,Monitor 27 pol,Monitores,1,1450.0
+2026-10-20,Hub USB-C,Acessórios,2,120.0
+2026-10-20,Cabo HDMI,Acessórios,6,35.0
+2026-10-20,Mousepad Grande,Acessórios,5,60.0
+2026-10-20,Suporte para Notebook,Acessórios,3,95.0
+2026-10-21,Teclado Mecânico,Periféricos,3,320.0
+2026-10-21,Mouse Gamer,Periféricos,5,150.0
+2026-10-21,Webcam Full HD,Periféricos,2,280.0
+2026-10-21,Headset USB,Áudio,3,210.0
+2026-10-21,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-10-21,Microfone Condensador,Áudio,1,390.0
+2026-10-21,Monitor 24 pol,Monitores,1,980.0
+2026-10-21,Monitor 27 pol,Monitores,1,1450.0
+2026-10-21,Hub USB-C,Acessórios,2,120.0
+2026-10-21,Cabo HDMI,Acessórios,1,35.0
+2026-10-21,Mousepad Grande,Acessórios,3,60.0
+2026-10-21,Suporte para Notebook,Acessórios,2,95.0
+2026-10-22,Teclado Mecânico,Periféricos,3,320.0
+2026-10-22,Mouse Gamer,Periféricos,7,150.0
+2026-10-22,Webcam Full HD,Periféricos,1,280.0
+2026-10-22,Headset USB,Áudio,2,210.0
+2026-10-22,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-10-22,Microfone Condensador,Áudio,1,390.0
+2026-10-22,Monitor 24 pol,Monitores,1,980.0
+2026-10-22,Monitor 27 pol,Monitores,1,1450.0
+2026-10-22,Hub USB-C,Acessórios,4,120.0
+2026-10-22,Cabo HDMI,Acessórios,4,35.0
+2026-10-22,Mousepad Grande,Acessórios,2,60.0
+2026-10-22,Suporte para Notebook,Acessórios,4,95.0
+2026-10-23,Teclado Mecânico,Periféricos,4,320.0
+2026-10-23,Mouse Gamer,Periféricos,5,150.0
+2026-10-23,Webcam Full HD,Periféricos,1,280.0
+2026-10-23,Headset USB,Áudio,2,210.0
+2026-10-23,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-10-23,Microfone Condensador,Áudio,1,390.0
+2026-10-23,Monitor 24 pol,Monitores,2,980.0
+2026-10-23,Monitor 27 pol,Monitores,1,1450.0
+2026-10-23,Hub USB-C,Acessórios,4,120.0
+2026-10-23,Cabo HDMI,Acessórios,5,35.0
+2026-10-23,Mousepad Grande,Acessórios,3,60.0
+2026-10-23,Suporte para Notebook,Acessórios,2,95.0
+2026-10-24,Teclado Mecânico,Periféricos,4,320.0
+2026-10-24,Mouse Gamer,Periféricos,4,150.0
+2026-10-24,Headset USB,Áudio,3,210.0
+2026-10-24,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-10-24,Microfone Condensador,Áudio,1,390.0
+2026-10-24,Monitor 27 pol,Monitores,1,1450.0
+2026-10-24,Hub USB-C,Acessórios,5,120.0
+2026-10-24,Cabo HDMI,Acessórios,3,35.0
+2026-10-24,Mousepad Grande,Acessórios,4,60.0
+2026-10-24,Suporte para Notebook,Acessórios,1,95.0
+2026-10-25,Teclado Mecânico,Periféricos,1,320.0
+2026-10-25,Mouse Gamer,Periféricos,1,150.0
+2026-10-25,Webcam Full HD,Periféricos,2,280.0
+2026-10-25,Headset USB,Áudio,3,210.0
+2026-10-25,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-10-25,Microfone Condensador,Áudio,1,390.0
+2026-10-25,Monitor 24 pol,Monitores,2,980.0
+2026-10-25,Hub USB-C,Acessórios,2,120.0
+2026-10-25,Cabo HDMI,Acessórios,6,35.0
+2026-10-25,Mousepad Grande,Acessórios,4,60.0
+2026-10-25,Suporte para Notebook,Acessórios,2,95.0
+2026-10-26,Teclado Mecânico,Periféricos,1,320.0
+2026-10-26,Mouse Gamer,Periféricos,3,150.0
+2026-10-26,Webcam Full HD,Periféricos,2,280.0
+2026-10-26,Headset USB,Áudio,3,210.0
+2026-10-26,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-10-26,Monitor 24 pol,Monitores,1,980.0
+2026-10-26,Monitor 27 pol,Monitores,1,1450.0
+2026-10-26,Hub USB-C,Acessórios,8,120.0
+2026-10-26,Cabo HDMI,Acessórios,5,35.0
+2026-10-26,Mousepad Grande,Acessórios,4,60.0
+2026-10-26,Suporte para Notebook,Acessórios,1,95.0
+2026-10-27,Teclado Mecânico,Periféricos,6,320.0
+2026-10-27,Mouse Gamer,Periféricos,4,150.0
+2026-10-27,Webcam Full HD,Periféricos,1,280.0
+2026-10-27,Headset USB,Áudio,3,210.0
+2026-10-27,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-10-27,Microfone Condensador,Áudio,1,390.0
+2026-10-27,Monitor 24 pol,Monitores,1,980.0
+2026-10-27,Hub USB-C,Acessórios,3,120.0
+2026-10-27,Cabo HDMI,Acessórios,1,35.0
+2026-10-27,Mousepad Grande,Acessórios,3,60.0
+2026-10-28,Teclado Mecânico,Periféricos,2,320.0
+2026-10-28,Mouse Gamer,Periféricos,4,150.0
+2026-10-28,Webcam Full HD,Periféricos,1,280.0
+2026-10-28,Headset USB,Áudio,2,210.0
+2026-10-28,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-10-28,Microfone Condensador,Áudio,1,390.0
+2026-10-28,Monitor 24 pol,Monitores,2,980.0
+2026-10-28,Monitor 27 pol,Monitores,1,1450.0
+2026-10-28,Hub USB-C,Acessórios,6,120.0
+2026-10-28,Cabo HDMI,Acessórios,5,35.0
+2026-10-28,Mousepad Grande,Acessórios,3,60.0
+2026-10-28,Suporte para Notebook,Acessórios,1,95.0
+2026-10-29,Teclado Mecânico,Periféricos,4,320.0
+2026-10-29,Mouse Gamer,Periféricos,6,150.0
+2026-10-29,Webcam Full HD,Periféricos,1,280.0
+2026-10-29,Headset USB,Áudio,3,210.0
+2026-10-29,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-10-29,Microfone Condensador,Áudio,1,390.0
+2026-10-29,Monitor 24 pol,Monitores,1,980.0
+2026-10-29,Hub USB-C,Acessórios,3,120.0
+2026-10-29,Cabo HDMI,Acessórios,11,35.0
+2026-10-29,Mousepad Grande,Acessórios,4,60.0
+2026-10-29,Suporte para Notebook,Acessórios,1,95.0
+2026-10-30,Teclado Mecânico,Periféricos,4,320.0
+2026-10-30,Mouse Gamer,Periféricos,5,150.0
+2026-10-30,Webcam Full HD,Periféricos,1,280.0
+2026-10-30,Headset USB,Áudio,2,210.0
+2026-10-30,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-10-30,Microfone Condensador,Áudio,1,390.0
+2026-10-30,Monitor 24 pol,Monitores,1,980.0
+2026-10-30,Monitor 27 pol,Monitores,1,1450.0
+2026-10-30,Hub USB-C,Acessórios,5,120.0
+2026-10-30,Cabo HDMI,Acessórios,3,35.0
+2026-10-30,Mousepad Grande,Acessórios,3,60.0
+2026-10-30,Suporte para Notebook,Acessórios,4,95.0
+2026-10-31,Teclado Mecânico,Periféricos,5,320.0
+2026-10-31,Mouse Gamer,Periféricos,6,150.0
+2026-10-31,Webcam Full HD,Periféricos,2,280.0
+2026-10-31,Headset USB,Áudio,4,210.0
+2026-10-31,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-10-31,Monitor 24 pol,Monitores,1,980.0
+2026-10-31,Hub USB-C,Acessórios,4,120.0
+2026-10-31,Cabo HDMI,Acessórios,10,35.0
+2026-10-31,Mousepad Grande,Acessórios,4,60.0
+2026-10-31,Suporte para Notebook,Acessórios,2,95.0
+2026-11-01,Teclado Mecânico,Periféricos,2,320.0
+2026-11-01,Mouse Gamer,Periféricos,1,150.0
+2026-11-01,Headset USB,Áudio,4,210.0
+2026-11-01,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-11-01,Microfone Condensador,Áudio,1,390.0
+2026-11-01,Monitor 24 pol,Monitores,1,980.0
+2026-11-01,Monitor 27 pol,Monitores,1,1450.0
+2026-11-01,Hub USB-C,Acessórios,4,120.0
+2026-11-01,Cabo HDMI,Acessórios,9,35.0
+2026-11-01,Mousepad Grande,Acessórios,4,60.0
+2026-11-02,Teclado Mecânico,Periféricos,4,320.0
+2026-11-02,Mouse Gamer,Periféricos,1,150.0
+2026-11-02,Webcam Full HD,Periféricos,1,280.0
+2026-11-02,Headset USB,Áudio,1,210.0
+2026-11-02,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-11-02,Monitor 24 pol,Monitores,1,980.0
+2026-11-02,Hub USB-C,Acessórios,5,120.0
+2026-11-02,Cabo HDMI,Acessórios,6,35.0
+2026-11-02,Mousepad Grande,Acessórios,4,60.0
+2026-11-02,Suporte para Notebook,Acessórios,3,95.0
+2026-11-03,Teclado Mecânico,Periféricos,3,320.0
+2026-11-03,Mouse Gamer,Periféricos,6,150.0
+2026-11-03,Webcam Full HD,Periféricos,1,280.0
+2026-11-03,Headset USB,Áudio,2,210.0
+2026-11-03,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-11-03,Microfone Condensador,Áudio,1,390.0
+2026-11-03,Monitor 24 pol,Monitores,2,980.0
+2026-11-03,Monitor 27 pol,Monitores,1,1450.0
+2026-11-03,Hub USB-C,Acessórios,4,120.0
+2026-11-03,Cabo HDMI,Acessórios,8,35.0
+2026-11-03,Mousepad Grande,Acessórios,3,60.0
+2026-11-03,Suporte para Notebook,Acessórios,2,95.0
+2026-11-04,Teclado Mecânico,Periféricos,4,320.0
+2026-11-04,Mouse Gamer,Periféricos,6,150.0
+2026-11-04,Webcam Full HD,Periféricos,3,280.0
+2026-11-04,Headset USB,Áudio,3,210.0
+2026-11-04,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-11-04,Monitor 24 pol,Monitores,1,980.0
+2026-11-04,Monitor 27 pol,Monitores,1,1450.0
+2026-11-04,Hub USB-C,Acessórios,2,120.0
+2026-11-04,Cabo HDMI,Acessórios,9,35.0
+2026-11-04,Mousepad Grande,Acessórios,3,60.0
+2026-11-04,Suporte para Notebook,Acessórios,3,95.0
+2026-11-05,Teclado Mecânico,Periféricos,3,320.0
+2026-11-05,Mouse Gamer,Periféricos,6,150.0
+2026-11-05,Webcam Full HD,Periféricos,1,280.0
+2026-11-05,Headset USB,Áudio,2,210.0
+2026-11-05,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-11-05,Microfone Condensador,Áudio,1,390.0
+2026-11-05,Monitor 24 pol,Monitores,1,980.0
+2026-11-05,Monitor 27 pol,Monitores,1,1450.0
+2026-11-05,Hub USB-C,Acessórios,3,120.0
+2026-11-05,Cabo HDMI,Acessórios,8,35.0
+2026-11-05,Mousepad Grande,Acessórios,4,60.0
+2026-11-05,Suporte para Notebook,Acessórios,4,95.0
+2026-11-06,Mouse Gamer,Periféricos,4,150.0
+2026-11-06,Webcam Full HD,Periféricos,2,280.0
+2026-11-06,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-11-06,Microfone Condensador,Áudio,1,390.0
+2026-11-06,Monitor 27 pol,Monitores,1,1450.0
+2026-11-06,Hub USB-C,Acessórios,2,120.0
+2026-11-06,Cabo HDMI,Acessórios,4,35.0
+2026-11-06,Mousepad Grande,Acessórios,6,60.0
+2026-11-06,Suporte para Notebook,Acessórios,2,95.0
+2026-11-07,Teclado Mecânico,Periféricos,2,320.0
+2026-11-07,Mouse Gamer,Periféricos,9,150.0
+2026-11-07,Webcam Full HD,Periféricos,2,280.0
+2026-11-07,Headset USB,Áudio,2,210.0
+2026-11-07,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-11-07,Microfone Condensador,Áudio,1,390.0
+2026-11-07,Monitor 24 pol,Monitores,2,980.0
+2026-11-07,Hub USB-C,Acessórios,2,120.0
+2026-11-07,Cabo HDMI,Acessórios,9,35.0
+2026-11-07,Mousepad Grande,Acessórios,3,60.0
+2026-11-07,Suporte para Notebook,Acessórios,2,95.0
+2026-11-08,Teclado Mecânico,Periféricos,4,320.0
+2026-11-08,Mouse Gamer,Periféricos,4,150.0
+2026-11-08,Headset USB,Áudio,2,210.0
+2026-11-08,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-11-08,Microfone Condensador,Áudio,1,390.0
+2026-11-08,Monitor 24 pol,Monitores,1,980.0
+2026-11-08,Monitor 27 pol,Monitores,1,1450.0
+2026-11-08,Hub USB-C,Acessórios,6,120.0
+2026-11-08,Cabo HDMI,Acessórios,7,35.0
+2026-11-08,Mousepad Grande,Acessórios,4,60.0
+2026-11-09,Teclado Mecânico,Periféricos,3,320.0
+2026-11-09,Mouse Gamer,Periféricos,5,150.0
+2026-11-09,Webcam Full HD,Periféricos,1,280.0
+2026-11-09,Headset USB,Áudio,2,210.0
+2026-11-09,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-11-09,Microfone Condensador,Áudio,1,390.0
+2026-11-09,Monitor 24 pol,Monitores,1,980.0
+2026-11-09,Hub USB-C,Acessórios,4,120.0
+2026-11-09,Cabo HDMI,Acessórios,5,35.0
+2026-11-09,Mousepad Grande,Acessórios,2,60.0
+2026-11-09,Suporte para Notebook,Acessórios,2,95.0
+2026-11-10,Teclado Mecânico,Periféricos,3,320.0
+2026-11-10,Mouse Gamer,Periféricos,5,150.0
+2026-11-10,Webcam Full HD,Periféricos,2,280.0
+2026-11-10,Headset USB,Áudio,1,210.0
+2026-11-10,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-11-10,Microfone Condensador,Áudio,1,390.0
+2026-11-10,Monitor 24 pol,Monitores,1,980.0
+2026-11-10,Monitor 27 pol,Monitores,1,1450.0
+2026-11-10,Hub USB-C,Acessórios,3,120.0
+2026-11-10,Cabo HDMI,Acessórios,4,35.0
+2026-11-10,Mousepad Grande,Acessórios,6,60.0
+2026-11-10,Suporte para Notebook,Acessórios,2,95.0
+2026-11-11,Teclado Mecânico,Periféricos,1,320.0
+2026-11-11,Mouse Gamer,Periféricos,4,150.0
+2026-11-11,Webcam Full HD,Periféricos,1,280.0
+2026-11-11,Headset USB,Áudio,1,210.0
+2026-11-11,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-11-11,Microfone Condensador,Áudio,1,390.0
+2026-11-11,Monitor 24 pol,Monitores,2,980.0
+2026-11-11,Monitor 27 pol,Monitores,1,1450.0
+2026-11-11,Hub USB-C,Acessórios,6,120.0
+2026-11-11,Cabo HDMI,Acessórios,9,35.0
+2026-11-11,Mousepad Grande,Acessórios,3,60.0
+2026-11-11,Suporte para Notebook,Acessórios,3,95.0
+2026-11-12,Teclado Mecânico,Periféricos,3,320.0
+2026-11-12,Mouse Gamer,Periféricos,3,150.0
+2026-11-12,Webcam Full HD,Periféricos,1,280.0
+2026-11-12,Headset USB,Áudio,3,210.0
+2026-11-12,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-11-12,Microfone Condensador,Áudio,1,390.0
+2026-11-12,Monitor 24 pol,Monitores,2,980.0
+2026-11-12,Monitor 27 pol,Monitores,1,1450.0
+2026-11-12,Hub USB-C,Acessórios,5,120.0
+2026-11-12,Cabo HDMI,Acessórios,3,35.0
+2026-11-12,Mousepad Grande,Acessórios,4,60.0
+2026-11-12,Suporte para Notebook,Acessórios,2,95.0
+2026-11-13,Teclado Mecânico,Periféricos,2,320.0
+2026-11-13,Mouse Gamer,Periféricos,1,150.0
+2026-11-13,Webcam Full HD,Periféricos,2,280.0
+2026-11-13,Headset USB,Áudio,1,210.0
+2026-11-13,Caixa de Som Bluetooth,Áudio,1,180.0
+2026-11-13,Microfone Condensador,Áudio,1,390.0
+2026-11-13,Monitor 24 pol,Monitores,1,980.0
+2026-11-13,Monitor 27 pol,Monitores,1,1450.0
+2026-11-13,Hub USB-C,Acessórios,4,120.0
+2026-11-13,Cabo HDMI,Acessórios,6,35.0
+2026-11-13,Mousepad Grande,Acessórios,2,60.0
+2026-11-13,Suporte para Notebook,Acessórios,2,95.0
+2026-11-14,Teclado Mecânico,Periféricos,4,320.0
+2026-11-14,Mouse Gamer,Periféricos,4,150.0
+2026-11-14,Webcam Full HD,Periféricos,1,280.0
+2026-11-14,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-11-14,Microfone Condensador,Áudio,1,390.0
+2026-11-14,Monitor 24 pol,Monitores,1,980.0
+2026-11-14,Hub USB-C,Acessórios,5,120.0
+2026-11-14,Cabo HDMI,Acessórios,7,35.0
+2026-11-14,Mousepad Grande,Acessórios,4,60.0
+2026-11-14,Suporte para Notebook,Acessórios,2,95.0
+2026-11-15,Teclado Mecânico,Periféricos,4,320.0
+2026-11-15,Mouse Gamer,Periféricos,8,150.0
+2026-11-15,Webcam Full HD,Periféricos,2,280.0
+2026-11-15,Headset USB,Áudio,1,210.0
+2026-11-15,Caixa de Som Bluetooth,Áudio,4,180.0
+2026-11-15,Monitor 24 pol,Monitores,1,980.0
+2026-11-15,Monitor 27 pol,Monitores,1,1450.0
+2026-11-15,Hub USB-C,Acessórios,4,120.0
+2026-11-15,Cabo HDMI,Acessórios,7,35.0
+2026-11-15,Mousepad Grande,Acessórios,5,60.0
+2026-11-15,Suporte para Notebook,Acessórios,3,95.0
+2026-11-16,Teclado Mecânico,Periféricos,2,320.0
+2026-11-16,Mouse Gamer,Periféricos,5,150.0
+2026-11-16,Webcam Full HD,Periféricos,2,280.0
+2026-11-16,Headset USB,Áudio,4,210.0
+2026-11-16,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-11-16,Microfone Condensador,Áudio,1,390.0
+2026-11-16,Monitor 24 pol,Monitores,2,980.0
+2026-11-16,Monitor 27 pol,Monitores,1,1450.0
+2026-11-16,Hub USB-C,Acessórios,2,120.0
+2026-11-16,Cabo HDMI,Acessórios,7,35.0
+2026-11-16,Mousepad Grande,Acessórios,3,60.0
+2026-11-16,Suporte para Notebook,Acessórios,3,95.0
+2026-11-17,Teclado Mecânico,Periféricos,2,320.0
+2026-11-17,Mouse Gamer,Periféricos,4,150.0
+2026-11-17,Webcam Full HD,Periféricos,1,280.0
+2026-11-17,Headset USB,Áudio,3,210.0
+2026-11-17,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-11-17,Microfone Condensador,Áudio,1,390.0
+2026-11-17,Monitor 24 pol,Monitores,1,980.0
+2026-11-17,Monitor 27 pol,Monitores,1,1450.0
+2026-11-17,Hub USB-C,Acessórios,1,120.0
+2026-11-17,Cabo HDMI,Acessórios,8,35.0
+2026-11-17,Mousepad Grande,Acessórios,5,60.0
+2026-11-17,Suporte para Notebook,Acessórios,3,95.0
+2026-11-18,Teclado Mecânico,Periféricos,4,320.0
+2026-11-18,Mouse Gamer,Periféricos,3,150.0
+2026-11-18,Webcam Full HD,Periféricos,1,280.0
+2026-11-18,Headset USB,Áudio,3,210.0
+2026-11-18,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-11-18,Microfone Condensador,Áudio,1,390.0
+2026-11-18,Hub USB-C,Acessórios,5,120.0
+2026-11-18,Cabo HDMI,Acessórios,5,35.0
+2026-11-18,Mousepad Grande,Acessórios,2,60.0
+2026-11-18,Suporte para Notebook,Acessórios,2,95.0
+2026-11-19,Teclado Mecânico,Periféricos,3,320.0
+2026-11-19,Mouse Gamer,Periféricos,4,150.0
+2026-11-19,Webcam Full HD,Periféricos,2,280.0
+2026-11-19,Headset USB,Áudio,3,210.0
+2026-11-19,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-11-19,Microfone Condensador,Áudio,1,390.0
+2026-11-19,Monitor 24 pol,Monitores,1,980.0
+2026-11-19,Monitor 27 pol,Monitores,1,1450.0
+2026-11-19,Hub USB-C,Acessórios,1,120.0
+2026-11-19,Cabo HDMI,Acessórios,3,35.0
+2026-11-19,Mousepad Grande,Acessórios,2,60.0
+2026-11-19,Suporte para Notebook,Acessórios,2,95.0
+2026-11-20,Teclado Mecânico,Periféricos,7,320.0
+2026-11-20,Mouse Gamer,Periféricos,10,150.0
+2026-11-20,Webcam Full HD,Periféricos,3,280.0
+2026-11-20,Headset USB,Áudio,4,210.0
+2026-11-20,Caixa de Som Bluetooth,Áudio,4,180.0
+2026-11-20,Microfone Condensador,Áudio,2,390.0
+2026-11-20,Monitor 24 pol,Monitores,2,980.0
+2026-11-20,Monitor 27 pol,Monitores,1,1450.0
+2026-11-20,Hub USB-C,Acessórios,6,120.0
+2026-11-20,Cabo HDMI,Acessórios,13,35.0
+2026-11-20,Mousepad Grande,Acessórios,6,60.0
+2026-11-20,Suporte para Notebook,Acessórios,5,95.0
+2026-11-21,Teclado Mecânico,Periféricos,5,320.0
+2026-11-21,Mouse Gamer,Periféricos,7,150.0
+2026-11-21,Webcam Full HD,Periféricos,3,280.0
+2026-11-21,Headset USB,Áudio,4,210.0
+2026-11-21,Caixa de Som Bluetooth,Áudio,4,180.0
+2026-11-21,Microfone Condensador,Áudio,2,390.0
+2026-11-21,Monitor 24 pol,Monitores,2,980.0
+2026-11-21,Monitor 27 pol,Monitores,1,1450.0
+2026-11-21,Hub USB-C,Acessórios,10,120.0
+2026-11-21,Cabo HDMI,Acessórios,11,35.0
+2026-11-21,Mousepad Grande,Acessórios,9,60.0
+2026-11-21,Suporte para Notebook,Acessórios,4,95.0
+2026-11-22,Teclado Mecânico,Periféricos,5,320.0
+2026-11-22,Mouse Gamer,Periféricos,10,150.0
+2026-11-22,Webcam Full HD,Periféricos,3,280.0
+2026-11-22,Headset USB,Áudio,6,210.0
+2026-11-22,Caixa de Som Bluetooth,Áudio,5,180.0
+2026-11-22,Microfone Condensador,Áudio,2,390.0
+2026-11-22,Monitor 24 pol,Monitores,3,980.0
+2026-11-22,Monitor 27 pol,Monitores,1,1450.0
+2026-11-22,Hub USB-C,Acessórios,9,120.0
+2026-11-22,Cabo HDMI,Acessórios,11,35.0
+2026-11-22,Mousepad Grande,Acessórios,5,60.0
+2026-11-22,Suporte para Notebook,Acessórios,5,95.0
+2026-11-23,Teclado Mecânico,Periféricos,9,320.0
+2026-11-23,Mouse Gamer,Periféricos,12,150.0
+2026-11-23,Webcam Full HD,Periféricos,3,280.0
+2026-11-23,Headset USB,Áudio,6,210.0
+2026-11-23,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-11-23,Microfone Condensador,Áudio,2,390.0
+2026-11-23,Monitor 24 pol,Monitores,3,980.0
+2026-11-23,Monitor 27 pol,Monitores,1,1450.0
+2026-11-23,Hub USB-C,Acessórios,7,120.0
+2026-11-23,Cabo HDMI,Acessórios,12,35.0
+2026-11-23,Mousepad Grande,Acessórios,6,60.0
+2026-11-23,Suporte para Notebook,Acessórios,4,95.0
+2026-11-24,Teclado Mecânico,Periféricos,5,320.0
+2026-11-24,Mouse Gamer,Periféricos,7,150.0
+2026-11-24,Webcam Full HD,Periféricos,2,280.0
+2026-11-24,Headset USB,Áudio,5,210.0
+2026-11-24,Caixa de Som Bluetooth,Áudio,5,180.0
+2026-11-24,Microfone Condensador,Áudio,1,390.0
+2026-11-24,Monitor 24 pol,Monitores,2,980.0
+2026-11-24,Monitor 27 pol,Monitores,2,1450.0
+2026-11-24,Hub USB-C,Acessórios,6,120.0
+2026-11-24,Cabo HDMI,Acessórios,12,35.0
+2026-11-24,Mousepad Grande,Acessórios,6,60.0
+2026-11-24,Suporte para Notebook,Acessórios,4,95.0
+2026-11-25,Teclado Mecânico,Periféricos,6,320.0
+2026-11-25,Mouse Gamer,Periféricos,11,150.0
+2026-11-25,Webcam Full HD,Periféricos,4,280.0
+2026-11-25,Headset USB,Áudio,6,210.0
+2026-11-25,Caixa de Som Bluetooth,Áudio,4,180.0
+2026-11-25,Microfone Condensador,Áudio,2,390.0
+2026-11-25,Monitor 24 pol,Monitores,2,980.0
+2026-11-25,Monitor 27 pol,Monitores,2,1450.0
+2026-11-25,Hub USB-C,Acessórios,9,120.0
+2026-11-25,Cabo HDMI,Acessórios,13,35.0
+2026-11-25,Mousepad Grande,Acessórios,8,60.0
+2026-11-25,Suporte para Notebook,Acessórios,3,95.0
+2026-11-26,Teclado Mecânico,Periféricos,5,320.0
+2026-11-26,Mouse Gamer,Periféricos,10,150.0
+2026-11-26,Webcam Full HD,Periféricos,3,280.0
+2026-11-26,Headset USB,Áudio,6,210.0
+2026-11-26,Caixa de Som Bluetooth,Áudio,4,180.0
+2026-11-26,Microfone Condensador,Áudio,2,390.0
+2026-11-26,Monitor 24 pol,Monitores,3,980.0
+2026-11-26,Monitor 27 pol,Monitores,1,1450.0
+2026-11-26,Hub USB-C,Acessórios,9,120.0
+2026-11-26,Cabo HDMI,Acessórios,15,35.0
+2026-11-26,Mousepad Grande,Acessórios,9,60.0
+2026-11-26,Suporte para Notebook,Acessórios,5,95.0
+2026-11-27,Teclado Mecânico,Periféricos,7,320.0
+2026-11-27,Mouse Gamer,Periféricos,11,150.0
+2026-11-27,Webcam Full HD,Periféricos,4,280.0
+2026-11-27,Headset USB,Áudio,7,210.0
+2026-11-27,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-11-27,Microfone Condensador,Áudio,1,390.0
+2026-11-27,Monitor 24 pol,Monitores,3,980.0
+2026-11-27,Monitor 27 pol,Monitores,1,1450.0
+2026-11-27,Hub USB-C,Acessórios,7,120.0
+2026-11-27,Cabo HDMI,Acessórios,10,35.0
+2026-11-27,Mousepad Grande,Acessórios,8,60.0
+2026-11-27,Suporte para Notebook,Acessórios,5,95.0
+2026-11-28,Teclado Mecânico,Periféricos,8,320.0
+2026-11-28,Mouse Gamer,Periféricos,10,150.0
+2026-11-28,Webcam Full HD,Periféricos,4,280.0
+2026-11-28,Headset USB,Áudio,7,210.0
+2026-11-28,Caixa de Som Bluetooth,Áudio,3,180.0
+2026-11-28,Microfone Condensador,Áudio,1,390.0
+2026-11-28,Monitor 24 pol,Monitores,3,980.0
+2026-11-28,Monitor 27 pol,Monitores,1,1450.0
+2026-11-28,Hub USB-C,Acessórios,7,120.0
+2026-11-28,Cabo HDMI,Acessórios,10,35.0
+2026-11-28,Mousepad Grande,Acessórios,7,60.0
+2026-11-28,Suporte para Notebook,Acessórios,4,95.0
+2026-11-29,Teclado Mecânico,Periféricos,4,320.0
+2026-11-29,Mouse Gamer,Periféricos,11,150.0
+2026-11-29,Webcam Full HD,Periféricos,3,280.0
+2026-11-29,Headset USB,Áudio,6,210.0
+2026-11-29,Caixa de Som Bluetooth,Áudio,4,180.0
+2026-11-29,Microfone Condensador,Áudio,2,390.0
+2026-11-29,Monitor 24 pol,Monitores,3,980.0
+2026-11-29,Monitor 27 pol,Monitores,1,1450.0
+2026-11-29,Hub USB-C,Acessórios,7,120.0
+2026-11-29,Cabo HDMI,Acessórios,13,35.0
+2026-11-29,Mousepad Grande,Acessórios,8,60.0
+2026-11-29,Suporte para Notebook,Acessórios,5,95.0
+2026-11-30,Teclado Mecânico,Periféricos,6,320.0
+2026-11-30,Mouse Gamer,Periféricos,10,150.0
+2026-11-30,Webcam Full HD,Periféricos,3,280.0
+2026-11-30,Headset USB,Áudio,4,210.0
+2026-11-30,Caixa de Som Bluetooth,Áudio,5,180.0
+2026-11-30,Microfone Condensador,Áudio,2,390.0
+2026-11-30,Monitor 24 pol,Monitores,3,980.0
+2026-11-30,Monitor 27 pol,Monitores,2,1450.0
+2026-11-30,Hub USB-C,Acessórios,10,120.0
+2026-11-30,Cabo HDMI,Acessórios,7,35.0
+2026-11-30,Mousepad Grande,Acessórios,7,60.0
+2026-11-30,Suporte para Notebook,Acessórios,3,95.0
+2026-12-01,Teclado Mecânico,Periféricos,2,320.0
+2026-12-01,Mouse Gamer,Periféricos,5,150.0
+2026-12-01,Webcam Full HD,Periféricos,2,280.0
+2026-12-01,Headset USB,Áudio,3,210.0
+2026-12-01,Caixa de Som Bluetooth,Áudio,2,180.0
+2026-12-01,Microfone Condensador,Áudio,1,390.0
+2026-12-01,Monitor 24 pol,Monitores,1,980.0
+2026-12-01,Hub USB-C,Acessórios,2,120.0
+2026-12-01,Cabo HDMI,Acessórios,4,35.0
+2026-12-01,Mousepad Grande,Acessórios,4,60.0
+2026-12-01,Suporte para Notebook,Acessórios,1,95.0
